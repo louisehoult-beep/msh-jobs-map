@@ -1,61 +1,341 @@
 {
-  "refreshed": "2026-11-23",
+  "refreshed": "2026-11-30",
   "items": [
     {
-      "url": "https://www.nursingtimes.net/end-of-life-and-palliative-care/staffs-hospices-join-forces-on-pioneering-home-care-initiative-23-11-2026/",
-      "title": "Staffs hospices join forces on pioneering home care initiative",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "url": "https://www.nmc.org.uk/news/news-and-updates/joint-communication-from-the-nmc-and-cnos-for-england-northern-ireland-scotland-and-wales/",
+      "title": "Joint communication from the NMC and CNOs for England, Northern Ireland, Scotland and Wales",
+      "src": "nmc",
+      "label": "NMC",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
     },
     {
-      "url": "https://www.nursingtimes.net/policies-and-guidance/nurse-views-wanted-on-proposed-nhs-pension-scheme-changes-23-11-2026/",
-      "title": "Nurse views wanted on proposed NHS pension scheme changes",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-responds-to-cqc-maternity-survey-results-2026/",
+      "title": "NMC responds to CQC maternity survey results 2026",
+      "src": "nmc",
+      "label": "NMC",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
     },
     {
-      "url": "https://www.nursingtimes.net/social-care/nursing-times-awards-2026-nursing-in-social-care-winner-and-shortlist-23-11-2026/",
-      "title": "Nursing Times Awards 2026: Nursing in Social Care winner and shortlist",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "url": "https://www.cqc.org.uk/news/how-cqc-regulates-during-local-government-reorganisation-november-2026-update",
+      "title": "How CQC regulates during local government reorganisation – November 2026 update",
+      "src": "cqc",
+      "label": "CQC",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
     },
     {
-      "url": "https://www.nursingtimes.net/haematology/nurse-competencies-for-sickle-cell-and-thalassaemia-disorders-23-11-2026/",
-      "title": "Nurse competencies for sickle cell and thalassaemia disorders",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "url": "https://www.cqc.org.uk/news/maternity-survey-take-part",
+      "title": "Tell us what maternity care is like for you in 2027",
+      "src": "cqc",
+      "label": "CQC",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
     },
     {
-      "url": "https://www.nursinginpractice.com/latest-news/dedicated-staffing-budget-needed-to-make-general-practice-pay-rises-more-affordable/",
-      "title": "Dedicated staffing budget needed to make general practice pay rises ‘more affordable’",
+      "url": "https://www.nursingtimes.net/leadership/mental-health-provider-makes-acting-chief-nurse-permanent-30-11-2026/",
+      "title": "Mental health provider makes acting chief nurse permanent",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.nursingtimes.net/public-health/florence-nightingale-was-before-anything-else-a-public-health-activist-30-11-2026/",
+      "title": "‘Florence Nightingale was, before anything else, a public health activist’",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.nursingtimes.net/public-health/health-visiting-charity-backs-campaign-to-ban-ai-childrens-toys-30-11-2026/",
+      "title": "Health visiting charity backs campaign to ban AI children’s toys",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.nursingtimes.net/public-health/nursing-times-awards-2026-public-health-nursing-winner-and-shortlist-30-11-2026/",
+      "title": "Nursing Times Awards 2026: Public Health Nursing winner and shortlist",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.nursingtimes.net/students/we-sometimes-underestimate-the-impact-of-the-things-that-arent-clinical-30-11-2026/",
+      "title": "‘We sometimes underestimate the impact of the things that aren’t clinical’",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/just-a-third-of-healthcare-workers-vaccinated-against-flu-as-cases-surge/",
+      "title": "Just a third of healthcare workers vaccinated against flu as cases surge",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "iso": "2026-11-30",
+      "date": "30 Nov"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/elderly-care/district-nurse-support-helps-care-home-avoid-unnecessary-referrals/",
-      "title": "District nurse support helps Wolverhampton care home avoid unnecessary referrals",
+      "url": "https://www.nursinginpractice.com/latest-news/nmc-expects-7m-in-additional-income-from-fee-increase-in-first-six-months/",
+      "title": "NMC expects £7m in additional income from fee increase in first six months",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "iso": "2026-11-30",
+      "date": "30 Nov"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/cancer/ai-assisted-breast-cancer-screening-trial-hopes-to-free-up-staff-time/",
-      "title": "AI-assisted breast cancer screening trial hopes to ‘free up staff time’",
+      "url": "https://www.nursinginpractice.com/latest-news/community-nurses-to-see-mileage-reimbursement-rates-increase/",
+      "title": "Community nurses to see mileage reimbursement rates increase",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-11-23",
-      "date": "23 Nov"
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/pharmacists-given-new-powers-to-help-reduce-general-practice-workload-during-meds-shortages/",
+      "title": "Pharmacists given new powers to help reduce general practice workload during meds shortages",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/",
+      "title": "NHS rolls out world-first blood testing for ‘mystery’ cancers",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.careengland.org.uk/fairlie-healthcare-group-2/",
+      "title": "Fairlie Healthcare Group",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.careengland.org.uk/ashgate-house/",
+      "title": "Ashgate House",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-11-30",
+      "date": "30 Nov"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/11/parents-use-pharmacies-childrens-flu-vaccines/",
+      "title": "Parents urged to use high street pharmacies to catch up on children’s flu vaccines",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-11-28",
+      "date": "28 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
+      "title": "Pharmacy shake-up to save patients repeat trips for medicines",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-11-28",
+      "date": "28 Nov"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/parents-face-difficulties-with-childhood-vaccinations-without-familiar-practice-nurse/",
+      "title": "Parents ‘face difficulties’ with childhood vaccinations without familiar practice nurse",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-11-27",
+      "date": "27 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/just-a-third-of-people-with-long-term-health-conditions-vaccinated-against-flu",
+      "title": "Just a third of people with long-term health conditions vaccinated against flu",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-11-27",
+      "date": "27 Nov"
+    },
+    {
+      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-taking-forward-key-proposals-to-strengthen-practice-learning/",
+      "title": "NMC taking forward key proposals to strengthen practice learning",
+      "src": "nmc",
+      "label": "NMC",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://www.careengland.org.uk/liskeard-eventide-home/",
+      "title": "Liskeard Eventide Home",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://www.careengland.org.uk/small-changes-big-difference-launches-with-a-clear-message-for-care-providers/",
+      "title": "Small Changes. Big Difference. launches with a clear message for care providers",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://rcm.org.uk/media-releases/2026/11/staff-providing-improved-maternity-experience-for-women-but-spread-too-thinly/",
+      "title": "Staff providing improved maternity experience for women, but spread too thinly",
+      "src": "rcm",
+      "label": "RCM",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "title": "Latest weekly winter virus surveillance data",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/new-hiv-diagnoses-decrease-again-but-late-diagnosis-remains-a-concern",
+      "title": "New HIV diagnoses decrease again but late diagnosis remains a concern",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/speeches/improving-accountability-in-nhs-to-win-public-trust",
+      "title": "Improving accountability in NHS to win public trust",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-11-26",
+      "date": "26 Nov"
+    },
+    {
+      "url": "https://www.nmc.org.uk/news/news-and-updates/the-nursing-and-midwifery-councils-response-to-the-professional-standards-authoritys-closure-of-the-independent-oversight-group/",
+      "title": "The Nursing and Midwifery Council's response to the closure of the Independent Oversight Group",
+      "src": "nmc",
+      "label": "NMC",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://www.rcn.org.uk/news-and-events/news/uk-bring-your-voice-join-an-edi-member-network-251126",
+      "title": "Bring your voice: join an EDI member network",
+      "src": "rcn",
+      "label": "RCN",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://www.nice.org.uk/news/articles/cataract-lens-choice-could-mean-fewer-patients-needing-further-treatment",
+      "title": "Cataract lens choice could mean fewer patients needing further treatment",
+      "src": "nice",
+      "label": "NICE",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://www.nice.org.uk/news/articles/nice-and-launch-pioneering-partnership-with-manchester-university-nhs-foundation-trust-to-help-shape-the-future-of-evidence-based-care",
+      "title": "Pioneering partnership with Manchester University NHS Foundation Trust to help shape the future of evidence-based care",
+      "src": "nice",
+      "label": "NICE",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://socialcare.wales/news-stories/join-us-for-our-third-annual-well-being-week",
+      "title": "Join us for our third annual Well-being Week",
+      "src": "scw",
+      "label": "Social Care Wales",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://www.careengland.org.uk/nhs-funded-nursing-care-fnc-help-inform-the-2027-28-rate/",
+      "title": "NHS-funded Nursing Care (FNC): Help Inform the 2027/28 Rate",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/new-chair-to-lead-landmark-care-worker-pay-talks",
+      "title": "New chair to lead landmark care worker pay talks",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
+    },
+    {
+      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-sets-out-plans-to-strengthen-practice-learning-for-nursing-and-midwifery-students/",
+      "title": "NMC sets out plans to strengthen practice learning for nursing and midwifery students",
+      "src": "nmc",
+      "label": "NMC",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://www.rcn.org.uk/news-and-events/news/uk-conversion-practices-have-no-place-in-modern-health-care-241126",
+      "title": "Conversion practices have no place in modern health care",
+      "src": "rcn",
+      "label": "RCN",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://www.rcn.org.uk/news-and-events/news/nursing-staff-vote-overwhelmingly-for-industrial-action-in-pay-dispute",
+      "title": "Nursing staff vote overwhelmingly for industrial action in pay dispute",
+      "src": "rcn",
+      "label": "RCN",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-new-staff-training-to-crack-down-on-snooping/",
+      "title": "NHS rolls out new staff training to crack down on snooping",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://rcm.org.uk/media-releases/2026/11/rcm-members-in-northern-ireland-to-be-balloted-on-strike-action/",
+      "title": "RCM members in Northern Ireland to be balloted on strike action",
+      "src": "rcm",
+      "label": "RCM",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://rcm.org.uk/media-releases/2026/11/more-safety-issues-with-entonox-at-basildon-completely-unacceptable-says-rcm/",
+      "title": "More safety issues with Entonox at Basildon completely ‘unacceptable’ says RCM",
+      "src": "rcm",
+      "label": "RCM",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://www.scie.org.uk/news/people-with-lived-experience-must-remain-at-the-heart-of-pip-reform-says-scie/",
+      "title": "People with lived experience must remain at the heart of PIP reform, says SCIE",
+      "src": "scie",
+      "label": "SCIE",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/ukhsa-data-shows-full-impact-of-summer-heatwaves-and-heat-associated-deaths",
+      "title": "UKHSA data shows full impact of summer heatwaves and heat-associated deaths",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-11-24",
+      "date": "24 Nov"
     },
     {
       "url": "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/",
@@ -98,30 +378,6 @@
       "date": "20 Nov"
     },
     {
-      "url": "https://www.nursingtimes.net/policies-and-guidance/safeguarding-nurse-sees-trusts-defence-struck-out-in-3m-tribunal-20-11-2026/",
-      "title": "Safeguarding nurse sees trust’s defence struck out in £3m tribunal",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-11-20",
-      "date": "20 Nov"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/low-flu-vaccine-uptake-among-toddlers-as-gp-visits-for-flu-like-illness-rise/",
-      "title": "Low flu vaccine uptake among toddlers as GP visits for flu-like illness rise",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-11-20",
-      "date": "20 Nov"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/nmc-warns-ai-generated-referrals-are-complicating-fitness-to-practise-assessments/",
-      "title": "NMC warns AI-generated referrals are complicating fitness to practise assessments",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-11-20",
-      "date": "20 Nov"
-    },
-    {
       "url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627",
       "title": "UKHSA cold-health alerts winter 2026/27",
       "src": "ukhsa",
@@ -138,50 +394,10 @@
       "date": "20 Nov"
     },
     {
-      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-sets-out-plans-to-strengthen-practice-learning-for-nursing-and-midwifery-students/",
-      "title": "NMC sets out plans to strengthen practice learning for nursing and midwifery students",
-      "src": "nmc",
-      "label": "NMC",
-      "iso": "2026-11-19",
-      "date": "19 Nov"
-    },
-    {
-      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-welcomes-uk-wide-practice-framework-for-nursing-and-midwifery-professionals/",
-      "title": "NMC welcomes UK-wide practice framework for nursing and midwifery professionals",
-      "src": "nmc",
-      "label": "NMC",
-      "iso": "2026-11-19",
-      "date": "19 Nov"
-    },
-    {
       "url": "https://rcm.org.uk/media-releases/2026/11/a-deepening-crisis-unemployed-graduate-midwives-in-wales-set-to-rise/",
       "title": "‘A deepening crisis’: Unemployed graduate midwives in Wales set to rise",
       "src": "rcm",
       "label": "RCM",
-      "iso": "2026-11-19",
-      "date": "19 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/thousands-of-young-children-at-risk-from-flu-with-just-over-a-third-of-2-and-3-year-olds-vaccinated",
-      "title": "Thousands of young children at risk from flu with just over a third of 2-and-3-year olds vaccinated",
-      "src": "ukhsa",
-      "label": "UKHSA",
-      "iso": "2026-11-19",
-      "date": "19 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-      "title": "Latest weekly winter virus surveillance data",
-      "src": "ukhsa",
-      "label": "UKHSA",
-      "iso": "2026-11-19",
-      "date": "19 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/new-mens-health-ambassador-to-help-improve-mens-health",
-      "title": "New Men’s Health Ambassador to help improve men’s health",
-      "src": "dhsc",
-      "label": "DHSC",
       "iso": "2026-11-19",
       "date": "19 Nov"
     },
@@ -218,68 +434,12 @@
       "date": "18 Nov"
     },
     {
-      "url": "https://www.careengland.org.uk/abbey-healthcare/",
-      "title": "Abbey Healthcare",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-11-18",
-      "date": "18 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/new-champion-to-give-unpaid-carers-a-stronger-voice",
-      "title": "New champion to give unpaid carers a stronger voice",
-      "src": "dhsc",
-      "label": "DHSC",
-      "iso": "2026-11-18",
-      "date": "18 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/speeches/health-and-social-care-secretary-speech-at-kings-fund",
-      "title": "Using neighbourhood support teams to keep people out of hospital",
-      "src": "dhsc",
-      "label": "DHSC",
-      "iso": "2026-11-18",
-      "date": "18 Nov"
-    },
-    {
-      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-launches-new-strategy-to-strengthen-midwifery-regulation-and-improve-safety/",
-      "title": "NMC launches new strategy to strengthen midwifery regulation and improve safety",
-      "src": "nmc",
-      "label": "NMC",
-      "iso": "2026-11-17",
-      "date": "17 Nov"
-    },
-    {
-      "url": "https://www.nice.org.uk/news/articles/nice-and-launch-pioneering-partnership-with-manchester-university-nhs-foundation-trust-to-help-shape-the-future-of-evidence-based-care",
-      "title": "Pioneering partnership with Manchester University NHS Foundation Trust to help shape the future of evidence-based care",
-      "src": "nice",
-      "label": "NICE",
-      "iso": "2026-11-17",
-      "date": "17 Nov"
-    },
-    {
       "url": "https://www.nice.org.uk/news/articles/less-invasive-capsule-sponge-tests-could-help-detect-oesophageal-cancer-earlier",
       "title": "Less invasive capsule sponge tests could help detect oesophageal cancer earlier",
       "src": "nice",
       "label": "NICE",
       "iso": "2026-11-17",
       "date": "17 Nov"
-    },
-    {
-      "url": "https://www.rcn.org.uk/news-and-events/news/uk-rcn-renews-call-for-long-covid-recognition-161126",
-      "title": "RCN renews call for long COVID recognition",
-      "src": "rcn",
-      "label": "RCN",
-      "iso": "2026-11-16",
-      "date": "16 Nov"
-    },
-    {
-      "url": "https://www.cqc.org.uk/news/cqc-publishes-equality-objectives-annual-report-202526",
-      "title": "CQC publishes equality objectives annual report 2025/26",
-      "src": "cqc",
-      "label": "CQC",
-      "iso": "2026-11-16",
-      "date": "16 Nov"
     },
     {
       "url": "https://www.nice.org.uk/news/articles/hundreds-of-people-set-to-benefit-after-nice-gives-green-light-to-life-extending-advanced-anal-cancer-treatment",
@@ -306,14 +466,6 @@
       "date": "13 Nov"
     },
     {
-      "url": "https://www.england.nhs.uk/2026/11/nhs-statement-on-microsoft-outage/",
-      "title": "NHS statement on Microsoft outage",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-11-13",
-      "date": "13 Nov"
-    },
-    {
       "url": "https://socialcare.wales/news-stories/annabel-lloyd-appointed-director-of-service-support-and-improvement",
       "title": "Annabel Lloyd appointed Director of Service Support and Improvement",
       "src": "scw",
@@ -328,54 +480,6 @@
       "label": "RQIA",
       "iso": "2026-11-12",
       "date": "12 Nov"
-    },
-    {
-      "url": "https://www.england.nhs.uk/2026/11/nhs-elective-performance-at-5-year-high-amid-record-demand/",
-      "title": "NHS elective performance at 5-year high amid record demand",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-11-12",
-      "date": "12 Nov"
-    },
-    {
-      "url": "https://www.england.nhs.uk/2026/11/nhs-fast-tracks-rollout-of-first-ever-targeted-treatment-for-anal-cancer/",
-      "title": "NHS fast tracks rollout of first ever targeted treatment for anal cancer",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-11-12",
-      "date": "12 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/over-400-antibiotic-resistant-infections-each-week-in-2025",
-      "title": "Over 400 antibiotic-resistant infections each week in 2025",
-      "src": "ukhsa",
-      "label": "UKHSA",
-      "iso": "2026-11-12",
-      "date": "12 Nov"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/time-running-out-for-over-580000-young-people-to-get-1st-dose-of-menb",
-      "title": "Time running out for over 580,000 young people to get 1st dose of MenB",
-      "src": "ukhsa",
-      "label": "UKHSA",
-      "iso": "2026-11-12",
-      "date": "12 Nov"
-    },
-    {
-      "url": "https://www.careengland.org.uk/gp-services-in-care-homes-nhs-responsibilities-and-retainer-fees/",
-      "title": "GP services in care homes: NHS responsibilities and retainer fees",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-11-11",
-      "date": "11 Nov"
-    },
-    {
-      "url": "https://www.careengland.org.uk/largest-care-provider-representative-supports-new-research-commissioned-by-casey-review/",
-      "title": "Largest care provider representative supports new research commissioned by Casey Review",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-11-11",
-      "date": "11 Nov"
     },
     {
       "url": "https://www.scie.org.uk/news/scie-responds-to-new-report-on-governance-in-social-care/",
@@ -410,22 +514,6 @@
       "date": "09 Nov"
     },
     {
-      "url": "https://www.careengland.org.uk/inner-city-care-limited/",
-      "title": "Inner City Care Limited",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-11-09",
-      "date": "09 Nov"
-    },
-    {
-      "url": "https://www.careengland.org.uk/immigration-and-settlement-changes-affecting-international-care-workers/",
-      "title": "Immigration and Settlement: Changes affecting international care workers",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-11-09",
-      "date": "09 Nov"
-    },
-    {
       "url": "https://florence-nightingale-foundation.org.uk/test-news-story/",
       "title": "Become an individual member of the FNF Academy",
       "src": "fnf",
@@ -456,14 +544,6 @@
       "label": "SCIE",
       "iso": "2026-11-04",
       "date": "04 Nov"
-    },
-    {
-      "url": "https://www.nmc.org.uk/news/news-and-updates/black-history-month-dr-herbert-mwebe-on-recognising-the-contribution-of-diaspora-nursing-and-midwifery-associations/",
-      "title": "Black History Month: Dr Herbert Mwebe on Recognising the Contribution of Diaspora Nursing and Midwifery Associations",
-      "src": "nmc",
-      "label": "NMC",
-      "iso": "2026-11-03",
-      "date": "03 Nov"
     },
     {
       "url": "https://www.careinspectorate.wales/261103-we-would-hear-your-views-wrexham-county-borough-councils-childrens-social-services",
@@ -514,36 +594,12 @@
       "date": "02 Nov"
     },
     {
-      "url": "https://www.rcn.org.uk/news-and-events/news/uk-ilr-immigration-changes-announced-by-government-021126",
-      "title": "Immigration reforms scaled back after campaigning by nursing staff",
-      "src": "rcn",
-      "label": "RCN",
-      "iso": "2026-11-02",
-      "date": "02 Nov"
-    },
-    {
       "url": "https://www.careinspectorate.wales/261030-listening-learning-and-acting-our-progress-equality-diversity-and-inclusion",
       "title": "Listening, learning and acting: Our progress on equality, diversity and inclusion Healthcare Inspectorate Wales and Care Inspectorate Wales share the progress they are making to embed equality, diversity and inclusion across their work, and their priorities for creating fairer, more accessible health and social care services in Wales",
       "src": "ciw",
       "label": "CIW",
       "iso": "2026-11-02",
       "date": "02 Nov"
-    },
-    {
-      "url": "https://www.nmc.org.uk/news/news-and-updates/black-history-month-gamu-chirozva-on-finding-her-voice-challenging-injustice-and-supporting-others/",
-      "title": "Black History Month: Gamu Chirozva on finding her voice, challenging injustice and supporting others",
-      "src": "nmc",
-      "label": "NMC",
-      "iso": "2026-10-28",
-      "date": "28 Oct"
-    },
-    {
-      "url": "https://www.rcn.org.uk/news-and-events/news/uk-budget-2026-failure-to-deliver-change-for-nursing-281026",
-      "title": "Budget 2026: failure to deliver change for nursing",
-      "src": "rcn",
-      "label": "RCN",
-      "iso": "2026-10-28",
-      "date": "28 Oct"
     },
     {
       "url": "https://www.scie.org.uk/news/scie-responds-to-government-backing-stronger-public-voice-with-healthwatch-reforms/",
@@ -562,30 +618,6 @@
       "date": "26 Oct"
     },
     {
-      "url": "https://socialcare.wales/news-stories/our-commitment-to-supporting-the-national-care-service-programme-for-wales",
-      "title": "Our commitment to supporting the National Care Service Programme for Wales",
-      "src": "scw",
-      "label": "Social Care Wales",
-      "iso": "2026-10-26",
-      "date": "26 Oct"
-    },
-    {
-      "url": "https://www.nice.org.uk/news/articles/nice-recommends-enhertu-for-people-with-her2-low-advanced-breast-cancer",
-      "title": "NICE recommends Enhertu for people with HER2-low advanced breast cancer",
-      "src": "nice",
-      "label": "NICE",
-      "iso": "2026-10-23",
-      "date": "23 Oct"
-    },
-    {
-      "url": "https://www.scie.org.uk/news/scie-and-tlap-respond-to-cqc-state-of-care-report/",
-      "title": "SCIE and TLAP respond to CQC State of Care report",
-      "src": "scie",
-      "label": "SCIE",
-      "iso": "2026-10-23",
-      "date": "23 Oct"
-    },
-    {
       "url": "https://www.rqia.org.uk/chief-executive-recruitment",
       "title": "Chief Executive Recruitment – Lead the Future of Health and Social Care Regulation and Improvement in Northern Ireland",
       "src": "rqia",
@@ -600,30 +632,6 @@
       "label": "RCM",
       "iso": "2026-10-19",
       "date": "19 Oct"
-    },
-    {
-      "url": "https://www.cqc.org.uk/news/cqcs-annual-report-enforcement-ionising-radiation-medical-exposure-regulations-england",
-      "title": "CQC’s annual report on enforcement of the Ionising Radiation (Medical Exposure) Regulations in England published",
-      "src": "cqc",
-      "label": "CQC",
-      "iso": "2026-10-15",
-      "date": "15 Oct"
-    },
-    {
-      "url": "https://rcm.org.uk/media-releases/2026/10/graduate-midwives-are-being-left-on-the-sidelines-rcm-cymru-launches-petition-calling-for-end-to-job-crisis/",
-      "title": "‘Graduate midwives are being left on the sidelines’: RCM Cymru launches petition calling for end to job crisis",
-      "src": "rcm",
-      "label": "RCM",
-      "iso": "2026-10-14",
-      "date": "14 Oct"
-    },
-    {
-      "url": "https://rcm.org.uk/media-releases/2026/10/basildon-midwives-win-almost-750000-after-exposure-to-dangerous-levels-of-nitrous-oxide/",
-      "title": "Basildon midwives win almost £750,000 after exposure to dangerous levels of nitrous oxide",
-      "src": "rcm",
-      "label": "RCM",
-      "iso": "2026-10-13",
-      "date": "13 Oct"
     },
     {
       "url": "https://florence-nightingale-foundation.org.uk/baroness-audrey-emerton-dbe-memorial-service/",
@@ -656,14 +664,6 @@
       "label": "RQIA",
       "iso": "2026-09-15",
       "date": "15 Sep"
-    },
-    {
-      "url": "https://rcm.org.uk/media-releases/2026/09/rcm-urges-health-secretary-to-restart-nhs-pay-talks-or-risk-losing-more-midwives/",
-      "title": "RCM urges Health Secretary to restart NHS pay talks or risk losing more midwives",
-      "src": "rcm",
-      "label": "RCM",
-      "iso": "2026-09-11",
-      "date": "11 Sep"
     },
     {
       "url": "https://florence-nightingale-foundation.org.uk/remember-a-charity-week-2026/",
