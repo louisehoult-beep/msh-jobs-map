@@ -289,6 +289,7 @@ def main():
     prev_items = previous.get('items', [])
 
     collected, failed = [], []
+    blocked = set()  # runner IP refused (403/429): a warning, not a parser fault
 
     rcni = load_rcni()
     if rcni:
@@ -306,6 +307,8 @@ def main():
             got = scrape(s)
         except Exception as e:
             print('  %s: FETCH FAILED (%s)' % (s['label'], e))
+            if ' 403' in str(e) or ' 429' in str(e):
+                blocked.add(s['label'])
             got = []
         if got:
             print('  %s: %d items' % (s['label'], len(got)))
@@ -313,7 +316,10 @@ def main():
         else:
             kept = [i for i in prev_items if i.get('src') == s['key']]
             print('  %s: nothing parsed, keeping %d previous item(s)' % (s['label'], len(kept)))
-            failed.append(s['label'])
+            if s['label'] in blocked:
+                print('::warning::%s blocked this runner (HTTP 403/429); kept previous items.' % s['label'])
+            else:
+                failed.append(s['label'])
             collected += kept
 
     mail = load_mail()
@@ -329,6 +335,8 @@ def main():
             got = scrape_rss(s)
         except Exception as e:
             print('  %s: FETCH FAILED (%s)' % (s['label'], e))
+            if ' 403' in str(e) or ' 429' in str(e):
+                blocked.add(s['label'])
             got = []
         if got:
             print('  %s: %d items' % (s['label'], len(got)))
@@ -336,7 +344,10 @@ def main():
         else:
             kept = [i for i in prev_items if i.get('src') == s['key']]
             print('  %s: nothing parsed, keeping %d previous item(s)' % (s['label'], len(kept)))
-            failed.append(s['label'])
+            if s['label'] in blocked:
+                print('::warning::%s blocked this runner (HTTP 403/429); kept previous items.' % s['label'])
+            else:
+                failed.append(s['label'])
             collected += kept
 
     for s in GOVUK_API_SOURCES:
@@ -344,6 +355,8 @@ def main():
             got = scrape_govuk_api(s)
         except Exception as e:
             print('  %s: FETCH FAILED (%s)' % (s['label'], e))
+            if ' 403' in str(e) or ' 429' in str(e):
+                blocked.add(s['label'])
             got = []
         if got:
             print('  %s: %d items' % (s['label'], len(got)))
@@ -351,7 +364,10 @@ def main():
         else:
             kept = [i for i in prev_items if i.get('src') == s['key']]
             print('  %s: nothing parsed, keeping %d previous item(s)' % (s['label'], len(kept)))
-            failed.append(s['label'])
+            if s['label'] in blocked:
+                print('::warning::%s blocked this runner (HTTP 403/429); kept previous items.' % s['label'])
+            else:
+                failed.append(s['label'])
             collected += kept
 
     import html as _html
