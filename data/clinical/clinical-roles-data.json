@@ -4432,15 +4432,6 @@
       "specialty": "Research Development"
     },
     {
-      "title": "Staff Nurse",
-      "url": "https://www.healthjobsuk.com/job/UK/Northamptonshire/Kettering/Northamptonshire_Healthcare_NHS_Foundation_Trust/NISHH_Northants_Integrated_Sexual_Health_HIV/NISHH_Northants_Integrated_Sexual_Health_HIV-v8469255",
-      "source": "NHS Jobs",
-      "county": "Northamptonshire",
-      "town": "Kettering",
-      "employer": "Northamptonshire Healthcare NHS Foundation Trust",
-      "specialty": "NISHH Northants Integrated Sexual Health HIV"
-    },
-    {
       "title": "Staff Nurse (Plastics Dressing Clinic)",
       "url": "https://www.healthjobsuk.com/job/UK/London/London/Chelsea_Westminster_Hospital_NHS_Foundation_Trust/Plastic_Surgery/Plastic_Surgery-v8469312",
       "source": "NHS Jobs",
@@ -7816,15 +7807,6 @@
       "specialty": "Haematology"
     },
     {
-      "title": "Band 7 Waddington &amp; Matthew Whiting Ward Manager",
-      "url": "https://www.healthjobsuk.com/job/UK/London/London/Kings_College_Hospital_NHS_Foundation_Trust/Haematology/Haematology-v8443415",
-      "source": "NHS Jobs",
-      "county": "London",
-      "town": "London",
-      "employer": "Kings College Hospital NHS Foundation Trust",
-      "specialty": "Haematology"
-    },
-    {
       "title": "Registered Mental Health Nurse Inpatient Older People&#039;s Services",
       "url": "https://www.healthjobsuk.com/job/UK/East_Yorkshire/Hull/Humber_Teaching_NHS_Foundation_Trust/Registered_Nurse_Mental_Healthlearning_disability/Registered_Nurse_Mental_Healthlearning_disability-v8443673",
       "source": "NHS Jobs",
@@ -7994,15 +7976,6 @@
       "town": "Preston",
       "employer": "Lancashire South Cumbria NHS Foundation Trust",
       "specialty": "Mental Health"
-    },
-    {
-      "title": "Healthcare Assistant",
-      "url": "https://www.healthjobsuk.com/job/UK/Warwickshire/Shirley/Coventry_Warwickshire_Partnership_NHS_Trust/Healthcare_Assistant/Healthcare_Assistant-v8455241",
-      "source": "NHS Jobs",
-      "county": "Warwickshire",
-      "town": "Shirley",
-      "employer": "Coventry Warwickshire Partnership NHS Trust",
-      "specialty": "Healthcare Assistant"
     },
     {
       "title": "Community Children&#039;s Nurse",
@@ -8957,15 +8930,6 @@
       "town": "London",
       "employer": "East London NHS Foundation Trust",
       "specialty": "Childrens Mental Health"
-    },
-    {
-      "title": "Clinical Support Worker Higher Level – Workington *Internal*",
-      "url": "https://www.healthjobsuk.com/job/UK/Cumbria/Workington/North_Cumbria_Integrated_Care_NHS_Foundation_Trust/Community_Nursing_Healthcare_Assistant/Community_Nursing_Healthcare_Assistant-v8453193",
-      "source": "NHS Jobs",
-      "county": "Cumbria",
-      "town": "Workington",
-      "employer": "North Cumbria Integrated Care NHS Foundation Trust",
-      "specialty": "Community Nursing Healthcare Assistant"
     },
     {
       "title": "Clinical Support Worker Higher Level – Workington *Internal*",
@@ -10019,15 +9983,6 @@
       "town": "Dorchester",
       "employer": "Dorset HealthCare University NHS Foundation Trust",
       "specialty": "Children Care Care Leavers"
-    },
-    {
-      "title": "Staff Nurse, Endoscopy",
-      "url": "https://www.healthjobsuk.com/job/UK/Cumbria/Carlisle/North_Cumbria_Integrated_Care_NHS_Foundation_Trust/Endoscopy/Endoscopy-v8451202",
-      "source": "NHS Jobs",
-      "county": "Cumbria",
-      "town": "Carlisle",
-      "employer": "North Cumbria Integrated Care NHS Foundation Trust",
-      "specialty": "Endoscopy"
     },
     {
       "title": "Staff Nurse, Endoscopy",
@@ -11775,8 +11730,56 @@
       "source": "RCNi Jobs"
     },
     {
+      "title": "Registered Manager",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986660504?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Reed",
+      "town": "Belfast",
+      "county": "Belfast"
+    },
+    {
+      "title": "Registered Nurse",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986660501?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Healthcare Ireland Group",
+      "town": "Cookstown",
+      "county": "Cookstown"
+    },
+    {
+      "title": "Registered Nurse",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986660473?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Reactive Recruitment",
+      "town": "UK",
+      "county": ""
+    },
+    {
+      "title": "Lead Nurse (Fixed term)",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659472?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=93097C5319D4F282E365BE4BF4D8FEEF34D520B2",
+      "source": "Adzuna",
+      "employer": "Elysium Healthcare",
+      "town": "Crookham Common",
+      "county": "West Berkshire"
+    },
+    {
+      "title": "Registered Nurse (RGN) - Bank - Care Home",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659200?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=2D0DA64C5E1ABCBCD932260F460300EDB2FB424E",
+      "source": "Adzuna",
+      "employer": "Barchester Healthcare",
+      "town": "Burwash",
+      "county": "East Sussex"
+    },
+    {
+      "title": "Regional Bank Nurse",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986639959?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=6709387F8F40FEF5372CAC17E779C67D099CE157",
+      "source": "Adzuna",
+      "employer": "Elysium Healthcare",
+      "town": "UK",
+      "county": ""
+    },
+    {
       "title": "Occupational Health Nurse Advisor",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986625180?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=27764002397D5ED3730E12D4F81B908A58AFD9D1",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986625180?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=27764002397D5ED3730E12D4F81B908A58AFD9D1",
       "source": "Adzuna",
       "employer": "Ecruit",
       "town": "Cardiff County",
@@ -11784,7 +11787,7 @@
     },
     {
       "title": "Senior Occupational Health Advisor",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986624608?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=9D8983CF0577F9854F903A13CBEC5D6437D22C0B",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986624608?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=9D8983CF0577F9854F903A13CBEC5D6437D22C0B",
       "source": "Adzuna",
       "employer": "Ecruit",
       "town": "Manchester",
@@ -11792,7 +11795,7 @@
     },
     {
       "title": "Senior Staff Nurse - Wards",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986622120?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=F624201326CBDEFEF3A32BB7772FC550E88B3A4D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986622120?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Ramsay Health Care",
       "town": "Ashtead",
@@ -11800,7 +11803,7 @@
     },
     {
       "title": "Disability Assessor - PIP or WCA",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596944?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=043E143E8A4750527904B4112374F861A975845D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596944?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Everpool Recruitment",
       "town": "Stubbington",
@@ -11808,7 +11811,7 @@
     },
     {
       "title": "Clinical Deputy Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596943?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=9E501F82385B74408724A07BB17A84E8B1137AC3",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596943?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Bridge Healthcare Recruitment",
       "town": "Muswell Hill",
@@ -11816,7 +11819,7 @@
     },
     {
       "title": "Nursing Home Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596803?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=F02CFB9F87A7E91FF7A54EED96C29248E55CA52F",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596803?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Bridge Healthcare Recruitment",
       "town": "Muswell Hill",
@@ -11824,7 +11827,7 @@
     },
     {
       "title": "Clinical Lead - Community Complex Care",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596801?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=D5615B83877F28BEA14EAD1205D8C6186201D5DD",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596801?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Leaders in Care",
       "town": "Stoke-On-Trent",
@@ -11832,7 +11835,7 @@
     },
     {
       "title": "Clinical Deputy Manager - Nursing Home",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596809?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=0E818EA61297B4750C7CF212B5B59D9413CDD732",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596809?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Bridge Healthcare Recruitment",
       "town": "Arbirlot",
@@ -11840,15 +11843,7 @@
     },
     {
       "title": "Registered Learning Disability Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596521?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=535619EED9B7F3F675BEC3B015E370CF0B3786D0",
-      "source": "Adzuna",
-      "employer": "Elysium Healthcare",
-      "town": "Well End",
-      "county": "Hertfordshire"
-    },
-    {
-      "title": "Registered Learning Disability Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596518?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=F0C1E8870698CE0EA9AB34F6A2B2A48485488C89",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596518?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "UK",
@@ -11856,7 +11851,7 @@
     },
     {
       "title": "Nursing Home Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596119?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=9DE2A8B2359D6C053EAE9FB513E0455A59AA8484",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596119?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Bridge Healthcare Recruitment",
       "town": "Bargate",
@@ -11864,7 +11859,7 @@
     },
     {
       "title": "Disability Assessor - Lewes",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596107?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=9CB571AE418283A641CC7511753B36689BAD8E15",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596107?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Everpool Recruitment",
       "town": "Offham",
@@ -11872,7 +11867,7 @@
     },
     {
       "title": "Disability Assessor - Watford - £50,000",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596112?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=D9C52C1CB93C4B9F958831024FA970FBA5378638",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596112?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Everpool Recruitment",
       "town": "Leavesden",
@@ -11880,7 +11875,7 @@
     },
     {
       "title": "Clinical Lead - Community Complex Care",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986596153?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=9F5BC9E7BF2DA3BCAA9458FB414984DFC10CB9A8",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986596153?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Leaders in Care",
       "town": "Wolverley Village",
@@ -11912,7 +11907,7 @@
     },
     {
       "title": "Registered General Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569939?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=6874E128B26414809E8A67B9772679213EFB2212",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569939?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=6874E128B26414809E8A67B9772679213EFB2212",
       "source": "Adzuna",
       "employer": "MPA Recruitment",
       "town": "Dungannon",
@@ -11920,7 +11915,7 @@
     },
     {
       "title": "Staff Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569917?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=3B3BF607DB461BAF96C69D525B65F3EFB9C69381",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569917?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=3B3BF607DB461BAF96C69D525B65F3EFB9C69381",
       "source": "Adzuna",
       "employer": "MPA Recruitment",
       "town": "UK",
@@ -11928,7 +11923,7 @@
     },
     {
       "title": "Registered Staff Nurse - Nightshift",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569841?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=3B3447769750384AD88658B481133A8ECE1C6D1B",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569841?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=3B3447769750384AD88658B481133A8ECE1C6D1B",
       "source": "Adzuna",
       "employer": "Macklin Care Homes Ltd",
       "town": "Coleraine",
@@ -11936,7 +11931,7 @@
     },
     {
       "title": "Registered Staff Nurse - 8am to 12pm",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569837?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=D8467308241091FA2755A6E4AF3A2EC7838B3384",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569837?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=D8467308241091FA2755A6E4AF3A2EC7838B3384",
       "source": "Adzuna",
       "employer": "Macklin Care Homes Ltd",
       "town": "Belfast",
@@ -11944,7 +11939,7 @@
     },
     {
       "title": "Relief Registered Staff Nurse - Leabank",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569849?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=38D2DC5EDBE4788D9AE69CF78F3A3252AB953DB1",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569849?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=38D2DC5EDBE4788D9AE69CF78F3A3252AB953DB1",
       "source": "Adzuna",
       "employer": "Macklin Care Homes Ltd",
       "town": "Ballycastle",
@@ -11952,7 +11947,7 @@
     },
     {
       "title": "General Practice Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569644?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=18CEFB025691598FAEE29292CAF07B88BB19C13B",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569644?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=18CEFB025691598FAEE29292CAF07B88BB19C13B",
       "source": "Adzuna",
       "employer": "Strule Medical Practice",
       "town": "Omagh",
@@ -11960,7 +11955,7 @@
     },
     {
       "title": "Registered Nurse (Agency Shifts)- Ballymena",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569501?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=7DEB980B10DDACEDFD0F92A3CA6BF7AE4AE67205",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569501?se=zDyHwonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=7DEB980B10DDACEDFD0F92A3CA6BF7AE4AE67205",
       "source": "Adzuna",
       "employer": "MPA Recruitment",
       "town": "UK",
@@ -12128,7 +12123,7 @@
     },
     {
       "title": "Registered General Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986433504?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=0F64D0286B4E8C33CF9884B2CD7CA8147740642E",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986433504?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "G K Healthcare",
       "town": "Kings Heath",
@@ -12136,7 +12131,7 @@
     },
     {
       "title": "Practice Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986433458?se=fI8VU4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=A58867F36AD198384EEF91B56999BF2916891666",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986433458?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Staff Partners Business",
       "town": "Pampisford",
@@ -12584,7 +12579,7 @@
     },
     {
       "title": "Mental Health Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421671?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=0CC805FBDBEB1C3196EF0435104614C21D9A5BBE",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421671?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=0CC805FBDBEB1C3196EF0435104614C21D9A5BBE",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Well End",
@@ -12592,7 +12587,7 @@
     },
     {
       "title": "Newly Qualified Preceptee Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421666?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=187545CEC41AD3D8428C7D9CF3DAD120D9DA9F46",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421666?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=187545CEC41AD3D8428C7D9CF3DAD120D9DA9F46",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Hawton",
@@ -12600,7 +12595,7 @@
     },
     {
       "title": "Mental Health Nurse (RMN) – Flexible Agency Shifts",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419464?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=6B04C02D5D91E573F8637D146AE1643E82A2E309",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419464?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=6B04C02D5D91E573F8637D146AE1643E82A2E309",
       "source": "Adzuna",
       "employer": "Medicare4U Ltd",
       "town": "Bristol",
@@ -12608,7 +12603,7 @@
     },
     {
       "title": "Community Psychiatric Nurse (CPN / RMN) – Adult CMHT - East of England",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419462?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=23123A1DF5C3456252647DCD0934870E5DBB5E2C",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986419462?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=23123A1DF5C3456252647DCD0934870E5DBB5E2C",
       "source": "Adzuna",
       "employer": "Medicare4U Ltd",
       "town": "Hertford",
@@ -12712,6 +12707,14 @@
     },
     {
       "title": "Registered Nurse",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986329612?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Healthcare Ireland Group",
+      "town": "Ballymena",
+      "county": "Ballymena"
+    },
+    {
+      "title": "Registered Nurse",
       "url": "https://www.adzuna.co.uk/jobs/details/5986329627?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Healthcare Ireland Group",
@@ -12721,14 +12724,6 @@
     {
       "title": "Registered Nurse - Mental Health",
       "url": "https://www.adzuna.co.uk/jobs/details/5986329616?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Healthcare Ireland Group",
-      "town": "Ballymena",
-      "county": "Ballymena"
-    },
-    {
-      "title": "Registered Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986329612?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Healthcare Ireland Group",
       "town": "Ballymena",
@@ -12776,7 +12771,7 @@
     },
     {
       "title": "Registered Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986054819?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=F4D81F6B5086AECDFEB3CDB3CE194A1501708860",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986054819?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=F4D81F6B5086AECDFEB3CDB3CE194A1501708860",
       "source": "Adzuna",
       "employer": "Sanctuary",
       "town": "Houghton Le Spring",
@@ -12824,7 +12819,7 @@
     },
     {
       "title": "Registered Nurse/Paramedic - Abingdon - BANK",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986015416?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=F8CCB23FB2AD6DDEE2BDCA4A06248CE560FC3CE8",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986015416?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=F8CCB23FB2AD6DDEE2BDCA4A06248CE560FC3CE8",
       "source": "Adzuna",
       "employer": "Mountain Healthcare",
       "town": "Shippon",
@@ -12856,7 +12851,7 @@
     },
     {
       "title": "Bank Ward Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986014454?se=bukdVIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=25263D4A494562B704246BB3FAAF0B8F5BEC2607",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986014454?se=FOKdw4nu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=25263D4A494562B704246BB3FAAF0B8F5BEC2607",
       "source": "Adzuna",
       "employer": "Practice Plus Group",
       "town": "Little Heath",
@@ -12911,44 +12906,20 @@
       "county": "West Sussex"
     },
     {
-      "title": "Registered Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986012281?utm_medium=api&utm_source=85fd3d77",
+      "title": "Support Workers",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986660521?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
-      "employer": "Spire Healthcare",
-      "town": "Methley",
-      "county": "West Yorkshire"
+      "employer": "Autism Initiatives Northern Ireland",
+      "town": "Belfast",
+      "county": "Belfast"
     },
     {
-      "title": "Registered Veterinary Night Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986011924?utm_medium=api&utm_source=85fd3d77",
+      "title": "Support Worker | 16hrs per week | Foyle Mental Health and Stepdown Service",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986660388?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
-      "employer": "IVC",
-      "town": "Derby",
-      "county": "Derbyshire"
-    },
-    {
-      "title": "Senior Clinical Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986011709?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "University Hospitals of North Midlands NHS Trust",
-      "town": "Staffordshire Technology Park",
-      "county": "Staffordshire"
-    },
-    {
-      "title": "Registered Nurse - Bank",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986011328?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Avery Healthcare Group",
-      "town": "High Barnet",
-      "county": "Hertfordshire"
-    },
-    {
-      "title": "Registered Nurse FTC",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986011311?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Spire Healthcare",
-      "town": "Cheam",
-      "county": "Sutton"
+      "employer": "Praxis Care Group",
+      "town": "London",
+      "county": "UK"
     },
     {
       "title": "Care Coordinator Extra Care Scheme",
@@ -12960,7 +12931,7 @@
     },
     {
       "title": "Health Care Assistant/ Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986583354?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=73B8EADEC6734AFC2A6D74A52B5FA2D497E6682D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986583354?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Nani Recruitment",
       "town": "Norris Green",
@@ -12968,7 +12939,7 @@
     },
     {
       "title": "Health Care Assistant/ Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986582929?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=C68692C59F5E371665CD7C3B4D4DF9A5859062C0",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986582929?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Nani Recruitment",
       "town": "Melling",
@@ -12976,7 +12947,7 @@
     },
     {
       "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986582483?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=90232757F71702A9649367F57D3C0797E1070786",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986582483?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Charlton Abbotts",
@@ -13000,7 +12971,7 @@
     },
     {
       "title": "Transport Logistics and Risk Assessment Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569741?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=BF47B6B7BA1AE54FCF64E6192D9FB4DBED1D88E0",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569741?se=9AFNxInu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=BF47B6B7BA1AE54FCF64E6192D9FB4DBED1D88E0",
       "source": "Adzuna",
       "employer": "MPA Recruitment",
       "town": "Antrim",
@@ -13008,7 +12979,7 @@
     },
     {
       "title": "Day Centre Support (Band 3)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569577?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=3B8E18DBBE0CC51013F2DB6349E1BB2EFB64F491",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569577?se=9AFNxInu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=3B8E18DBBE0CC51013F2DB6349E1BB2EFB64F491",
       "source": "Adzuna",
       "employer": "MPA Recruitment",
       "town": "Belfast",
@@ -13016,7 +12987,7 @@
     },
     {
       "title": "Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569506?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=61DCD2E636658693F4B85F9D69E73D8DC594EB17",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569506?se=9AFNxInu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=61DCD2E636658693F4B85F9D69E73D8DC594EB17",
       "source": "Adzuna",
       "employer": "MPA Recruitment",
       "town": "UK",
@@ -13080,7 +13051,7 @@
     },
     {
       "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428978?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=85EDD520947745B17721B5B49BFB46FF100E6CBE",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428978?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Hilsea",
@@ -13088,7 +13059,7 @@
     },
     {
       "title": "Support Worker - Male",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428923?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=D67FB2A6750CD4C98A9B6116AF274A5AB7FDA589",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428923?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "CareTech UK",
       "town": "Ashford",
@@ -13096,7 +13067,7 @@
     },
     {
       "title": "Care Assistant/ Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428926?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=42BF0E2D1E7BE460CAACB4C7FA5343C4084DD544",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428926?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Chapelhay",
@@ -13104,7 +13075,7 @@
     },
     {
       "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428841?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=F40FF79AAD17F0F4D356023DA66BB9F55A8F22FB",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428841?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Cliddesden",
@@ -13112,7 +13083,7 @@
     },
     {
       "title": "Child Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428842?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=813DDA1FA6E90604C97313D253C10DA807E32BE7",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428842?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Resilience Personnel Ltd",
       "town": "Sutton",
@@ -13144,7 +13115,7 @@
     },
     {
       "title": "Senior Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986341692?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=5C1F3F785A2D41656B5025D740FBE3E6D78B057A",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986341692?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Voyage Care",
       "town": "Frieze Hill",
@@ -13152,7 +13123,7 @@
     },
     {
       "title": "Healthcare Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986339927?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=DF557F5E109B6E1DD71E9ABADFC9E5DB7178C9AD",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986339927?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "AA Euro Group",
       "town": "Liverpool",
@@ -13160,7 +13131,7 @@
     },
     {
       "title": "Rehabilitation Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986339854?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=20349EE3FE79F40AB34D58BA2DCF1A001AC59AE0",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986339854?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "AA Euro Group",
       "town": "Horsham",
@@ -13168,7 +13139,7 @@
     },
     {
       "title": "Relief Healthcare Support Worker / Portsmouth",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986339796?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=AF52081860994186E7B97D30562273AF09E8A70D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986339796?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "AA Euro Group",
       "town": "Hilsea",
@@ -13176,7 +13147,7 @@
     },
     {
       "title": "Care Assistant/Support Workers",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333370?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=3970859C2FA6B710B2CAA7C4D2898C47436A8D6F",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333370?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Ocean Village",
@@ -13184,7 +13155,7 @@
     },
     {
       "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333324?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=3E797FDC66B844EEEC650C3DE527C527D08A15DC",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333324?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Bristol",
@@ -13192,7 +13163,7 @@
     },
     {
       "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333287?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=FCF45FC63AF578B85CEEE04895737BF40101427B",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333287?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "R&V Recruitment Ltd",
       "town": "Ottershaw",
@@ -13224,19 +13195,27 @@
     },
     {
       "title": "Deputy Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986329081?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=3B9788B4E179C41FB86025E4B39290F8108A06C1",
-      "source": "Adzuna",
-      "employer": "Priory",
-      "town": "Brede",
-      "county": "East Sussex"
-    },
-    {
-      "title": "Deputy Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986329082?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=6FE37E5BDCD773C532DCA4AF2AF763E412F9BC4E",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986329082?se=9AFNxInu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=6FE37E5BDCD773C532DCA4AF2AF763E412F9BC4E",
       "source": "Adzuna",
       "employer": "Priory",
       "town": "Wennington",
       "county": "Kent"
+    },
+    {
+      "title": "Deputy Care Manager",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986329075?se=9AFNxInu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=A5A2B8941ABACC29EFA7E2D668118990AA2E4D65",
+      "source": "Adzuna",
+      "employer": "Priory",
+      "town": "Westfield",
+      "county": "East Sussex"
+    },
+    {
+      "title": "Deputy Care Manager",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986329081?se=9AFNxInu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=3B9788B4E179C41FB86025E4B39290F8108A06C1",
+      "source": "Adzuna",
+      "employer": "Priory",
+      "town": "Brede",
+      "county": "East Sussex"
     },
     {
       "title": "CARE ASSISTANT - NIGHTS - HALLIWELL",
@@ -13256,7 +13235,7 @@
     },
     {
       "title": "(REF 324) Support Worker – Pontarddulais, Swansea",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986264571?se=WK7IVIbu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=9D21C1762E537F98E4AC3A6D4633D3E7EC1EB762",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986264571?se=xmDBxInu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=9D21C1762E537F98E4AC3A6D4633D3E7EC1EB762",
       "source": "Adzuna",
       "employer": "Case Management Cymru",
       "town": "Pontarddulais",
@@ -13365,6 +13344,14 @@
       "employer": "Royal Cornwall Hospitals Trust",
       "town": "Treliske",
       "county": "Cornwall"
+    },
+    {
+      "title": "Senior Clinical Support Worker",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986011709?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "University Hospitals of North Midlands NHS Trust",
+      "town": "Staffordshire Technology Park",
+      "county": "Staffordshire"
     },
     {
       "title": "Healthcare Support Worker",
@@ -13856,7 +13843,7 @@
     },
     {
       "title": "Sonographer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985988345?se=9nQDVobu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=C9A760BA5F6AA81F6180F5FB865F3039DAA3C168",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985988345?se=aqZexYnu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=C9A760BA5F6AA81F6180F5FB865F3039DAA3C168",
       "source": "Adzuna",
       "employer": "Omnes Healthcare Limited",
       "town": "Upper Walthamstow",
@@ -14023,28 +14010,60 @@
       "county": "Cumbria"
     },
     {
-      "title": "Nursing Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985986516?utm_medium=api&utm_source=85fd3d77",
+      "title": "Health Care Assistant - days",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986663071?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
-      "employer": "Hywel Dda University Health Board",
-      "town": "Dafen",
-      "county": "Carmarthenshire"
+      "employer": "Exemplar Health Care",
+      "town": "Brimington",
+      "county": "Derbyshire"
     },
     {
-      "title": "Bank Nursing Student Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985986501?utm_medium=api&utm_source=85fd3d77",
+      "title": "Health Care Assistant - twilight shifts",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986662585?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
-      "employer": "Cardiff and Vale University Health Board",
-      "town": "Heath",
-      "county": "Cardiff County"
+      "employer": "Exemplar Health Care",
+      "town": "Beeston",
+      "county": "West Yorkshire"
     },
     {
-      "title": "Senior Clinical Fellow - Adult Critical Care and Transfer Services",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985985961?utm_medium=api&utm_source=85fd3d77",
+      "title": "Night Senior Carer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659438?se=6jYWxonu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=734C76AFDF8656BAF81E86B3B52CADC7029F2E88",
       "source": "Adzuna",
-      "employer": "Swansea Bay University Health Board",
-      "town": "Penrhosgarnedd",
-      "county": "Gwynedd"
+      "employer": "Barchester Healthcare",
+      "town": "Hopton",
+      "county": "Norfolk"
+    },
+    {
+      "title": "Care Assistant - Bank - Care Home",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659210?se=6jYWxonu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=26A8AF0B6C8BD01EC708A011B0E3F8E12C345D32",
+      "source": "Adzuna",
+      "employer": "Barchester Healthcare",
+      "town": "Southwick",
+      "county": "East Sussex"
+    },
+    {
+      "title": "Care Assistant - Bank - Care Home",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659201?se=6jYWxonu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=A8592961B8A5BD3092F4F88B23CDD2C6BF5EAEEA",
+      "source": "Adzuna",
+      "employer": "Barchester Healthcare",
+      "town": "Tandridge",
+      "county": "Surrey"
+    },
+    {
+      "title": "Care Assistant - Care Home",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659189?se=6jYWxonu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=31B6A5B8B6CCDF54E25EAED16CBC00A8CDE53D4D",
+      "source": "Adzuna",
+      "employer": "Barchester Healthcare",
+      "town": "Southwick",
+      "county": "Wiltshire"
+    },
+    {
+      "title": "Senior Carer - Residential Care Home",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986659163?se=6jYWxonu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=031833297CD54B8B60742EEF1CBDCE29C7B94092",
+      "source": "Adzuna",
+      "employer": "Barchester Healthcare",
+      "town": "Bumpers Farm",
+      "county": "Wiltshire"
     },
     {
       "title": "Senior Optical Assistant - Streatham",
@@ -14056,7 +14075,7 @@
     },
     {
       "title": "Care Assistant - Our Lady's",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569842?se=gD60Vobu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=C91B5855E5C2AB18A4CEE436D0E97F895CC93F18",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569842?se=6jYWxonu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=C91B5855E5C2AB18A4CEE436D0E97F895CC93F18",
       "source": "Adzuna",
       "employer": "Macklin Care Homes Ltd",
       "town": "Belfast",
@@ -14248,7 +14267,7 @@
     },
     {
       "title": "Deputy Home Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986435316?se=gD60Vobu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=5FDB0CD6CE487C5A18278B5B3E217DD295AF5462",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986435316?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Orchid Healthcare",
       "town": "Somerleyton",
@@ -14320,7 +14339,7 @@
     },
     {
       "title": "Health Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428928?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=9980086ABE95DEFC9919A04CA85EB51122274077",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428928?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Firgrove",
@@ -14328,7 +14347,7 @@
     },
     {
       "title": "Health Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428864?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=5437CF2BF04988C0AF45BC04693C391194C1B57D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428864?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Ledsham",
@@ -14336,7 +14355,7 @@
     },
     {
       "title": "Health Care Assistant - twilight",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428863?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=A687066B6ABBFB974B971DE8B44E2F6F5CCA69DA",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428863?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Healey",
@@ -14344,7 +14363,7 @@
     },
     {
       "title": "Senior Health Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986428835?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=F83FD2A8362988952F2191C9C6D00CF98A2D9371",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986428835?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Firgrove",
@@ -14352,7 +14371,7 @@
     },
     {
       "title": "Healthcare Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421741?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=E98D73D534CF6BAFE110BDD48F07EFED7922F8A3",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421741?se=JIKpxonu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=E98D73D534CF6BAFE110BDD48F07EFED7922F8A3",
       "source": "Adzuna",
       "employer": "Matrix Staffing Solutions",
       "town": "Bevendean",
@@ -14360,7 +14379,7 @@
     },
     {
       "title": "Senior Health Care Assistant - days",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421707?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=03F22476205650F5FD71813B28291A87A6DEE173",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986421707?se=JIKpxonu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=03F22476205650F5FD71813B28291A87A6DEE173",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Bramhall",
@@ -14368,7 +14387,7 @@
     },
     {
       "title": "Senior Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333329?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=3D5660EAD3527C8AF72C55B59142E086E216FE93",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333329?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "PSR Solutions",
       "town": "Lockerbie",
@@ -14376,7 +14395,7 @@
     },
     {
       "title": "Team Leader",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333327?se=xmxTV4bu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=22E83CF8B11D932DC4C3878DBF5C4B30B58AC46C",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333327?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Care First UK Recruitment Solutions",
       "town": "Parkstone",
@@ -14455,12 +14474,28 @@
       "county": ""
     },
     {
+      "title": "Registered Veterinary Night Nurse",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986011924?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "IVC",
+      "town": "Derby",
+      "county": "Derbyshire"
+    },
+    {
       "title": "Psychologist",
       "url": "https://www.adzuna.co.uk/jobs/details/5986011550?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Phg Elmo",
       "town": "UK",
       "county": ""
+    },
+    {
+      "title": "Registered Nurse FTC",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986011311?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Spire Healthcare",
+      "town": "Cheam",
+      "county": "Sutton"
     },
     {
       "title": "Health Care Assistant",
@@ -14498,199 +14533,7 @@
       "title": "Drug and Alcohol Aboriginal Health Worker",
       "url": "https://www.adzuna.co.uk/jobs/details/5986008320?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
-      "employer": "Buckinghamshire Healthcare NHS Trust",
-      "town": "Hughenden",
-      "county": "Buckinghamshire"
-    },
-    {
-      "title": "Registered Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982522886?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Agincare",
-      "town": "Cooden",
-      "county": "East Sussex"
-    },
-    {
-      "title": "Nursing Community Manager - General",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982522869?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Tandridge",
-      "county": "Surrey"
-    },
-    {
-      "title": "Registered Nurse - HMP Haverigg",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982522524?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Spectrum Community Health CIC",
-      "town": "Haverigg",
-      "county": "Cumbria"
-    },
-    {
-      "title": "Advanced Nurse Practitioner",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982522475?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Northumberland House Surgery",
-      "town": "Kidderminster",
-      "county": "Worcestershire"
-    },
-    {
-      "title": "Perioperative Practitioner",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982522449?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Spire Healthcare",
-      "town": "Durdham Park",
-      "county": "Bristol"
-    },
-    {
-      "title": "Senior Health Care Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982522416?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Haven House Children’s Hospice",
-      "town": "Hale End",
-      "county": "East London"
-    },
-    {
-      "title": "Early Days in Custody Practitioner",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982521758?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Health in Justice",
-      "town": "Fazakerley",
-      "county": "Merseyside"
-    },
-    {
-      "title": "Agency Registered Nurse – Warrington (Agency Work)",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982521616?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Servoca Nursing and Care",
-      "town": "Birchwood",
-      "county": "Cheshire"
-    },
-    {
-      "title": "Practice Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982521546?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Silton Surgery",
-      "town": "Zeals",
-      "county": "Wiltshire"
-    },
-    {
-      "title": "Cardiac Amyloid Nurse Specialist",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982521162?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Liverpool Heart and Chest Hospital",
-      "town": "Broadgreen",
-      "county": "Merseyside"
-    },
-    {
-      "title": "Dental Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982520998?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Community Dental Services CIC",
-      "town": "Rivenhall",
-      "county": "Essex"
-    },
-    {
-      "title": "Senior Primary Care Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982520854?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Health in Justice",
-      "town": "Clipsham",
-      "county": "Rutland"
-    },
-    {
-      "title": "Bank Registered Nurse - RMN/RNLD",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982520852?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Cygnet Health Care",
-      "town": "Pride Park",
-      "county": "Derbyshire"
-    },
-    {
-      "title": "Registered Nurse - Colwell - Internal Only",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982520821?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Isle of Wight NHS Trust",
-      "town": "Camp Hill",
-      "county": "Isle Of Wight"
-    },
-    {
-      "title": "Head Veterinary Nurse - Kent - £43,000",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982520581?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "DNA Vetcare",
-      "town": "Hawley",
-      "county": "Kent"
-    },
-    {
-      "title": "Registered Nurse (nights)",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982520519?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Royal British Legion",
-      "town": "St. Peters",
-      "county": "Kent"
-    },
-    {
-      "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5982520282?se=PDQU4fXs8RGs7__DVouI5A&utm_medium=api&utm_source=85fd3d77&v=339D56DB6244B62C9B1068863E4AF40F07AA0759",
-      "source": "Adzuna",
-      "employer": "HC-One",
-      "town": "Ferniegair",
-      "county": "South Lanarkshire"
-    },
-    {
-      "title": "Substance Misuse Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519921?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Health in Justice",
-      "town": "Fazakerley",
-      "county": "Merseyside"
-    },
-    {
-      "title": "Nursing Associate",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519916?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Livewell Southwest",
-      "town": "Yealmbridge",
-      "county": "Plymouth"
-    },
-    {
-      "title": "Registered Veterinary Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519834?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "IVC",
-      "town": "Loanhead",
-      "county": "Midlothian"
-    },
-    {
-      "title": "Anticoagulant Monitoring Nurse or Pharmacy Technician - North East",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519831?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Intrahealth",
-      "town": "Horden",
-      "county": "County Durham"
-    },
-    {
-      "title": "Integrated Care Clinician (Paramedic) Llangunnor",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519787?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Welsh Ambulance NHS Trust",
-      "town": "Pensarn",
-      "county": "Carmarthenshire"
-    },
-    {
-      "title": "Night Nurse (RGN)",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519699?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Pennygillam",
-      "county": "Cornwall"
-    },
-    {
-      "title": "Registered Nurse - Wards (Bank)",
-      "url": "https://www.adzuna.co.uk/jobs/details/5982519632?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Circle Health Group",
+      "employer": "NSW Health",
       "town": "UK",
       "county": ""
     },
@@ -14711,46 +14554,6 @@
       "county": "East Sussex"
     },
     {
-      "title": "Care Assistant - Bank - Care Home",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986004255?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Barepot",
-      "county": "Cumbria"
-    },
-    {
-      "title": "Care Coordinator – Domiciliary Care",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986004042?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Caremark",
-      "town": "Worthing",
-      "county": "West Sussex"
-    },
-    {
-      "title": "Peripatetic Deputy Manager & Clinical Lead",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986002701?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Osbaldwick",
-      "county": "North Yorkshire"
-    },
-    {
-      "title": "Activities Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985997533?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Care South",
-      "town": "Canford Cliffs",
-      "county": "Dorset"
-    },
-    {
-      "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985997515?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Bupa Occupational Health",
-      "town": "Thatcham",
-      "county": "West Berkshire"
-    },
-    {
       "title": "Registered Manager",
       "url": "https://www.adzuna.co.uk/jobs/details/5986596817?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
@@ -14768,7 +14571,7 @@
     },
     {
       "title": "Cook",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569918?se=oGN3WIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=1EEF36983B148B90AB1D24A8A888E9DA4CA21BE6",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569918?se=ELGXx4nu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=1EEF36983B148B90AB1D24A8A888E9DA4CA21BE6",
       "source": "Adzuna",
       "employer": "Macklin Care Homes Ltd",
       "town": "Magherafelt",
@@ -14776,7 +14579,7 @@
     },
     {
       "title": "Activities Therapist - Residential Unit - Our Lady's",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569909?se=oGN3WIbu8RGK3f19vRfb6g&utm_medium=api&utm_source=85fd3d77&v=C4D504FCE94F01BE2EB54502C1AD85FD9619869D",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986569909?se=ELGXx4nu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=C4D504FCE94F01BE2EB54502C1AD85FD9619869D",
       "source": "Adzuna",
       "employer": "Macklin Care Homes Ltd",
       "town": "Belfast",
@@ -14864,7 +14667,7 @@
     },
     {
       "title": "Clinical Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986423035?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=A779C3CC1F785135746F70E137F88735F05E2A44",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986423035?se=tiGPyInu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=A779C3CC1F785135746F70E137F88735F05E2A44",
       "source": "Adzuna",
       "employer": "Agincare Group",
       "town": "Cooden",
@@ -14872,7 +14675,7 @@
     },
     {
       "title": "Activities Coordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986422932?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=7B72BAEE7DD5052BF9AAA7BA0646DBF723F6D8D2",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986422932?se=tiGPyInu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=7B72BAEE7DD5052BF9AAA7BA0646DBF723F6D8D2",
       "source": "Adzuna",
       "employer": "Care Concern Group",
       "town": "Cleghorn",
@@ -14880,7 +14683,7 @@
     },
     {
       "title": "Wellbeing and Activities Coordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986342305?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=A310A272456E68E9C2381BA0D5E5006499D090C2",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986342305?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Avery Healthcare",
       "town": "Bexwell",
@@ -14888,7 +14691,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986342152?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=3688DA305172A9554D5AA0CADBA98B9CEF0DA3EF",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986342152?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Domus Recruitment",
       "town": "Lugg Bridge",
@@ -14904,7 +14707,7 @@
     },
     {
       "title": "Activities Coordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333323?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=16D81F3605C1AE5F8D7521633DF100723EF7C9F1",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333323?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Hire Ground",
       "town": "Morden",
@@ -14912,7 +14715,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986333213?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=9B3468892B876D21C5CAD58AE3822AB51DEFCEEC",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986333213?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Aiyara Partners",
       "town": "Stanley",
@@ -14933,38 +14736,6 @@
       "employer": "Activities",
       "town": "Lundy Bay",
       "county": "Cornwall"
-    },
-    {
-      "title": "Registered Home Manager (Clinical or Non-Clinical)",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986276451?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Harbour Healthcare",
-      "town": "Woolwell",
-      "county": "Plymouth"
-    },
-    {
-      "title": "Deputy Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986054828?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=412899C7667E67794DA677BB3BB5E5B167D803AC",
-      "source": "Adzuna",
-      "employer": "Sanctuary",
-      "town": "Yarnton",
-      "county": "Oxfordshire"
-    },
-    {
-      "title": "Deputy Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986054813?se=oAFlWYbu8RGtcPu9oXDRsg&utm_medium=api&utm_source=85fd3d77&v=25BD2156CCB61C08E9670F0446D5E2038D40B4CF",
-      "source": "Adzuna",
-      "employer": "Sanctuary",
-      "town": "Lanstephan",
-      "county": "Cornwall"
-    },
-    {
-      "title": "Physician Associate",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986042271?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "PartnersHealth",
-      "town": "UK",
-      "county": ""
     },
     {
       "title": "HCA/Phlebotomist",
@@ -15072,7 +14843,7 @@
     },
     {
       "title": "Health Care Assistant Dermatology",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985990907?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=72E73BC00187AAC8282D53AA7C7FDF14693B15B2",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985990907?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=72E73BC00187AAC8282D53AA7C7FDF14693B15B2",
       "source": "Adzuna",
       "employer": "Omnes Healthcare Limited",
       "town": "Enfield",
@@ -15208,7 +14979,7 @@
     },
     {
       "title": "Nurse Unit Manager - days",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985967539?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=211F83F3F3500174CFD69F44B5E61A968F2152BA",
+      "url": "https://www.adzuna.co.uk/jobs/details/5985967539?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Firgrove",
@@ -15232,7 +15003,7 @@
     },
     {
       "title": "Domestic Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781660?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=AE5C5287321C6D141C2EB96566130B760FB25490",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781660?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=AE5C5287321C6D141C2EB96566130B760FB25490",
       "source": "Adzuna",
       "employer": "Care Concern Group",
       "town": "Lennoxtown",
@@ -15240,7 +15011,7 @@
     },
     {
       "title": "Porter",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781648?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=F68E45632E49D17CF36BF1BDBE351DD8947D6504",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781648?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=F68E45632E49D17CF36BF1BDBE351DD8947D6504",
       "source": "Adzuna",
       "employer": "Compass UK & Ireland",
       "town": "Denmark Hill",
@@ -15248,7 +15019,7 @@
     },
     {
       "title": "Health Care Assistant - days",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781589?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=EC8ABDF2C9DC5E9F03A9FC519BE436AC178A9AD5",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781589?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=EC8ABDF2C9DC5E9F03A9FC519BE436AC178A9AD5",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Stockbridge Village",
@@ -15256,7 +15027,7 @@
     },
     {
       "title": "Salaried GP",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781416?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=D730975916CFBBB12F59BC117746C66A806B63F1",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781416?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=D730975916CFBBB12F59BC117746C66A806B63F1",
       "source": "Adzuna",
       "employer": "DHU Healthcare",
       "town": "Belgrave",
@@ -15264,7 +15035,7 @@
     },
     {
       "title": "Mental Health Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780629?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=A15F04326A9A0B47873370487AAB3B8793485C8F",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780629?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=A15F04326A9A0B47873370487AAB3B8793485C8F",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Pendean",
@@ -15272,7 +15043,7 @@
     },
     {
       "title": "Health Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780622?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=0A3AD8CD061BF18D1A56E1A4BC7374D9143297A1",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780622?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=0A3AD8CD061BF18D1A56E1A4BC7374D9143297A1",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Doncaster",
@@ -15280,7 +15051,7 @@
     },
     {
       "title": "Healthcare Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780603?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=18D06D7695160546851938E2CB0B3961A1ECDDC3",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780603?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=18D06D7695160546851938E2CB0B3961A1ECDDC3",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Catley",
@@ -15288,7 +15059,7 @@
     },
     {
       "title": "Bank Maintenance Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780535?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=8A8A293FA47C356350565374EA86BA9F610A0582",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780535?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=8A8A293FA47C356350565374EA86BA9F610A0582",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Hawton",
@@ -15296,7 +15067,7 @@
     },
     {
       "title": "Complex Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780351?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=CF649943F94A269DAD27394369AF71C26953CB32",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780351?se=KO-AyYnu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=CF649943F94A269DAD27394369AF71C26953CB32",
       "source": "Adzuna",
       "employer": "Routes Healthcare",
       "town": "Snatchems",
@@ -15304,7 +15075,7 @@
     },
     {
       "title": "Bank Healthcare Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985779006?se=ZHmlWobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=1BF150D4CE63D284482329D3CC9CBDA0F579FB07",
+      "url": "https://www.adzuna.co.uk/jobs/details/5985779006?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Wellington",
@@ -15408,7 +15179,7 @@
     },
     {
       "title": "Health Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985605013?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=B80B81DBA9810450D0BEF4D00D6BD1CC102EA176",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985605013?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=B80B81DBA9810450D0BEF4D00D6BD1CC102EA176",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Greasbrough",
@@ -15416,7 +15187,7 @@
     },
     {
       "title": "Healthcare Assistant Male Only",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985605014?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=C3991DECCE3989A0FF718E2B984753FBCB79AD54",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985605014?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=C3991DECCE3989A0FF718E2B984753FBCB79AD54",
       "source": "Adzuna",
       "employer": "Elysium Healthcare",
       "town": "Birchwood",
@@ -15688,7 +15459,7 @@
     },
     {
       "title": "Supervisor",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533822?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=AF790D09A8AFC4A717785A0B820CD77BAFAE4EA0",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533822?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=AF790D09A8AFC4A717785A0B820CD77BAFAE4EA0",
       "source": "Adzuna",
       "employer": "Compass UK & Ireland",
       "town": "Brighton Marina Village",
@@ -15696,7 +15467,7 @@
     },
     {
       "title": "Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533637?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=478CDD2A49160D87D7CE22FA6547C8290B6BFABD",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533637?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=478CDD2A49160D87D7CE22FA6547C8290B6BFABD",
       "source": "Adzuna",
       "employer": "Runwood Care Homes",
       "town": "Plaistow Green",
@@ -15704,7 +15475,7 @@
     },
     {
       "title": "Health Care Assistant - days",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533633?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=3B063DDBE6A305E8E798DF8412A47495F916A758",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533633?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=3B063DDBE6A305E8E798DF8412A47495F916A758",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Frickley",
@@ -15712,7 +15483,7 @@
     },
     {
       "title": "Health Care Assistant - nights",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533634?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=E5F30B0031E9B397630FC20D46CE9F2A1FCBACC3",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984533634?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=E5F30B0031E9B397630FC20D46CE9F2A1FCBACC3",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Frickley",
@@ -15720,7 +15491,7 @@
     },
     {
       "title": "Senior Health Care Assistant - days",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984532938?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=292CE6EF573F6D37DB597B118B0A7F1538271C4A",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984532938?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=292CE6EF573F6D37DB597B118B0A7F1538271C4A",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Fazakerley",
@@ -15728,7 +15499,7 @@
     },
     {
       "title": "Bank Registered Nurse - days and nights",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984531771?se=xDYtW4bu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=1527E2991F0E77D1512BF9B2B998918B622E0BC5",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984531771?se=disFyonu8RGae8sIyluaHA&utm_medium=api&utm_source=85fd3d77&v=1527E2991F0E77D1512BF9B2B998918B622E0BC5",
       "source": "Adzuna",
       "employer": "Agincare Group",
       "town": "Whiteway",
@@ -15767,24 +15538,8 @@
       "county": ""
     },
     {
-      "title": "Equipment Library Support Worker",
-      "url": "https://www.adzuna.co.uk/jobs/details/5984427125?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Somerset NHS Foundation Trust",
-      "town": "UK",
-      "county": ""
-    },
-    {
-      "title": "Healthcare Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/details/5984400956?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Coventry and Warwickshire Partnership Trust",
-      "town": "Dickens Heath",
-      "county": "Solihull"
-    },
-    {
       "title": "Care Coordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986339804?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=491F11E026C4045ADEBC435D133C7F364B866B5E",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986339804?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Leaders in Care",
       "town": "Chasetown",
@@ -15799,8 +15554,16 @@
       "county": ""
     },
     {
+      "title": "Care Coordinator – Domiciliary Care",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986004042?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Caremark",
+      "town": "Worthing",
+      "county": "West Sussex"
+    },
+    {
       "title": "Complex care assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781414?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=C2A1C22BCBB28E923A8E53900762908E946F4B9C",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985781414?se=UC2Syonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=C2A1C22BCBB28E923A8E53900762908E946F4B9C",
       "source": "Adzuna",
       "employer": "Routes Healthcare",
       "town": "West Denton",
@@ -15808,7 +15571,7 @@
     },
     {
       "title": "Complex care assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780363?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=58AF4727AD25D85E7E28563D39E9AE33BBD20509",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985780363?se=UC2Syonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=58AF4727AD25D85E7E28563D39E9AE33BBD20509",
       "source": "Adzuna",
       "employer": "Routes Healthcare",
       "town": "Hendon",
@@ -15832,7 +15595,7 @@
     },
     {
       "title": "Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984977011?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=DEC68EAD6A345C156D42C9532525ABDDF898628C",
+      "url": "https://www.adzuna.co.uk/jobs/details/5984977011?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Domus Recruitment",
       "town": "Ashton-Under-Lyne",
@@ -15848,7 +15611,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984849417?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=E55CC5A69089BA01106E5A8543CD3B3AEC68159D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5984849417?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Nurseplus UK Ltd",
       "town": "Plymouth",
@@ -15952,7 +15715,7 @@
     },
     {
       "title": "Registered Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984112735?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=2741A6B0040A5B3FC7A532548A78CC668972B207",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984112735?se=UC2Syonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=2741A6B0040A5B3FC7A532548A78CC668972B207",
       "source": "Adzuna",
       "employer": "Talent Finder",
       "town": "UK",
@@ -15984,7 +15747,7 @@
     },
     {
       "title": "Domiciliary Care Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983614518?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=2EFDECC19385FA2E37981DADF4FF1ABA6471D2AA",
+      "url": "https://www.adzuna.co.uk/jobs/details/5983614518?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "PlusConnect Ltd",
       "town": "Pound Hill",
@@ -16000,7 +15763,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983468374?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=F3CFE425A24AE4CDEE8CDD1DF5FBC01A7F8619F0",
+      "url": "https://www.adzuna.co.uk/jobs/details/5983468374?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Healthcare",
       "town": "Denner Hill",
@@ -16016,7 +15779,7 @@
     },
     {
       "title": "GP Practice Governance Officer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5982943202?se=tIfSW4bu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=98DD5F50A48DBBDE6F3FCF7719FE57DDC3DD1CD7",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5982943202?se=UC2Syonu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=98DD5F50A48DBBDE6F3FCF7719FE57DDC3DD1CD7",
       "source": "Adzuna",
       "employer": "Equals One Ltd",
       "town": "Roundhay",
@@ -16112,7 +15875,7 @@
     },
     {
       "title": "Care Coordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5981108361?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=B8042EA0E70CB68364E4E25FE51B36F2A00F2E98",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981108361?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Work Wales",
       "town": "Colwyn Bay",
@@ -16128,7 +15891,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5981034656?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=82D6717BA0ED53E84E9755BF309838C7A3ACDE90",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981034656?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Domus Recruitment",
       "town": "Bath",
@@ -16136,7 +15899,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5981034443?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=84CC055DD7C46FF74720E6C9FB74CD7F757BD51D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981034443?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Domus Recruitment",
       "town": "Ocean Village",
@@ -16144,7 +15907,7 @@
     },
     {
       "title": "Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980921698?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=DD0E4C1A6453C9727AA6B0D53C2CCCB01237A5C2",
+      "url": "https://www.adzuna.co.uk/jobs/details/5980921698?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Buttons Recruitment Ltd",
       "town": "Penn Fields",
@@ -16160,7 +15923,7 @@
     },
     {
       "title": "Registered Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980859464?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=15238A173761C9495610E84446AA10B16CD9E8A4",
+      "url": "https://www.adzuna.co.uk/jobs/details/5980859464?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Healthcare",
       "town": "Arlingham",
@@ -16168,7 +15931,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980858591?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=F5C0C86E32D9F1A59237A35830F5C550A559A716",
+      "url": "https://www.adzuna.co.uk/jobs/details/5980858591?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Domus Recruitment",
       "town": "Denton",
@@ -16256,7 +16019,7 @@
     },
     {
       "title": "Domiciliary Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979790376?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=76F3FF961A79B86D25C4C70181558BBEC81AC056",
+      "url": "https://www.adzuna.co.uk/jobs/details/5979790376?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Auriens Group",
       "town": "Farringdon",
@@ -16264,7 +16027,7 @@
     },
     {
       "title": "Care Support Professional (Nights)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979790380?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=937F076465A3F8604084A8C990DC11254255F768",
+      "url": "https://www.adzuna.co.uk/jobs/details/5979790380?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Auriens Group",
       "town": "London",
@@ -16272,7 +16035,7 @@
     },
     {
       "title": "Live-In Carer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979790349?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=9EF25FD7DE45BF38FAAFE14212B39EE77861824E",
+      "url": "https://www.adzuna.co.uk/jobs/details/5979790349?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Auriens Group",
       "town": "Farringdon",
@@ -16280,7 +16043,7 @@
     },
     {
       "title": "Registered Care Branch Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979551055?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=34ACCB6BA096FAA4FAFED5055B7D12CE724637F9",
+      "url": "https://www.adzuna.co.uk/jobs/details/5979551055?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Meridian Health and Social Care",
       "town": "Ashton-Under-Lyne",
@@ -16288,7 +16051,7 @@
     },
     {
       "title": "Community Care Assistant - Roles across Hertfordshire",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979518917?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=83772D855E5F258E7DAA655221D6859120A9C359",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979518917?se=9tsAy4nu8RGGrIfKJujS2Q&utm_medium=api&utm_source=85fd3d77&v=83772D855E5F258E7DAA655221D6859120A9C359",
       "source": "Adzuna",
       "employer": "City and County Healthcare Group - Care By Us",
       "town": "Hertfordshire",
@@ -16376,7 +16139,7 @@
     },
     {
       "title": "Live In Carer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5978820707?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=36C23ED1B03EB3A0F512753F5362FB143685598D",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978820707?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "CareBrix Solutions",
       "town": "Oakengates",
@@ -16392,7 +16155,7 @@
     },
     {
       "title": "Community Nurse (Complex)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5978648060?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=D64501DBA1E061F9278AD5AB3613AD2455EA64C9",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978648060?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "PS Recruits Ltd",
       "town": "Herodsfoot",
@@ -16400,7 +16163,7 @@
     },
     {
       "title": "Domiciliary Care Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5978644302?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=BB625A9A4CA849CA5E8CC383279EC2ED8F55C523",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978644302?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "CareBrix Solutions",
       "town": "Charlton Kings",
@@ -16424,7 +16187,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5978307403?se=xEdhXIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=4DA4289BFBE6D639EB4CB592D5D03ADEE16117B6",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978307403?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Domus Recruitment",
       "town": "Sunderland",
@@ -16487,16 +16250,16 @@
       "county": "Lancashire"
     },
     {
-      "title": "Head of Care",
-      "url": "https://www.adzuna.co.uk/jobs/details/5977689120?utm_medium=api&utm_source=85fd3d77",
+      "title": "Care Manager",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977689123?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Recruitment Solutions",
       "town": "Aylesbury",
       "county": "Buckinghamshire"
     },
     {
-      "title": "Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/details/5977689123?utm_medium=api&utm_source=85fd3d77",
+      "title": "Head of Care",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977689120?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Recruitment Solutions",
       "town": "Aylesbury",
@@ -16528,7 +16291,7 @@
     },
     {
       "title": "Care Coordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977336836?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=F1C42B61BD975392C5371D1D1BBA1B777BF80B0F",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977336836?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Healthcare",
       "town": "Ford",
@@ -16536,7 +16299,7 @@
     },
     {
       "title": "Domiciliary Care Worker",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977336845?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=BCD9EFF439F269385F6B4EF918D501D16EDC4FAD",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977336845?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Resilience Personnel Ltd",
       "town": "Gumfreston",
@@ -16544,7 +16307,7 @@
     },
     {
       "title": "Head of Care",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977336695?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=F2CDAA0C10E9D3A499E9033430C47062AD0CC0EB",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977336695?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Healthcare",
       "town": "Ford",
@@ -16552,7 +16315,7 @@
     },
     {
       "title": "Care Cooridantor",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977336693?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=43BC888D48B2BE982B276D170CF83F0DB6442350",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977336693?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Invest Solutions Limited",
       "town": "Lugg Bridge",
@@ -16560,7 +16323,7 @@
     },
     {
       "title": "Care Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977336599?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=8A1FF97BFB820A221D6590B8986D990B8F38C7DA",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977336599?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Premier Healthcare",
       "town": "Ford",
@@ -16576,7 +16339,7 @@
     },
     {
       "title": "Team Leader",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977254583?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=A58887B43F1BDD2DB29CBC3785F647E16ECC0E34",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977254583?se=unR7y4nu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=A58887B43F1BDD2DB29CBC3785F647E16ECC0E34",
       "source": "Adzuna",
       "employer": "Balmoral Health and Social Care",
       "town": "Glasgow",
@@ -16600,7 +16363,7 @@
     },
     {
       "title": "Complex Care Co-ordinator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5977050992?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=2F50DDB592F672189FC3A04FF60065EF13803FF4",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977050992?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "RJS Resourcing Ltd",
       "town": "Wolverhampton",
@@ -16616,7 +16379,7 @@
     },
     {
       "title": "Care Coordniator",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5976463236?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=F2262F356D2D1EBDD6EAF8534B734584C0CFA181",
+      "url": "https://www.adzuna.co.uk/jobs/details/5976463236?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Brayson Consulting Ltd",
       "town": "UK",
@@ -16640,7 +16403,7 @@
     },
     {
       "title": "Home Care Field Supervisor",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5976212361?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=FFA1942863B2E4F34A814C58402CA922AF7CE169",
+      "url": "https://www.adzuna.co.uk/jobs/details/5976212361?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "ASL Technical Ltd",
       "town": "Cuckfield",
@@ -16648,7 +16411,7 @@
     },
     {
       "title": "Registered Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5975374299?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=03F0F84BE07F64CD5457800BB1DFA6A3C0E138DC",
+      "url": "https://www.adzuna.co.uk/jobs/details/5975374299?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Black Horse Care Ltd",
       "town": "Hyde Park",
@@ -16656,7 +16419,7 @@
     },
     {
       "title": "Clinical Respiratory Physiologist",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5974916973?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=5AC752A47D827981A3A46A473CE11608921705D9",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5974916973?se=unR7y4nu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=5AC752A47D827981A3A46A473CE11608921705D9",
       "source": "Adzuna",
       "employer": "NHS Professionals Limited",
       "town": "Lenton",
@@ -16680,7 +16443,7 @@
     },
     {
       "title": "PCN Clinical Pharmacist (Maternity Cover)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5973940694?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=7A7C3B39C936775AB89CDBC9DC059257FF62C423",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5973940694?se=unR7y4nu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=7A7C3B39C936775AB89CDBC9DC059257FF62C423",
       "source": "Adzuna",
       "employer": "The Confederation, Hillingdon CIC",
       "town": "Harlington",
@@ -16696,7 +16459,7 @@
     },
     {
       "title": "PCN Clinical Pharmacist (Maternity Cover)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5973936289?se=OPoRXYbu8RG3Kay0ZIGMkQ&utm_medium=api&utm_source=85fd3d77&v=B4BE493C3F570623D4E6420578AE6966D89D9F74",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5973936289?se=unR7y4nu8RGpAZXEVQMH6g&utm_medium=api&utm_source=85fd3d77&v=B4BE493C3F570623D4E6420578AE6966D89D9F74",
       "source": "Adzuna",
       "employer": "The Confederation, Hillingdon CIC",
       "town": "South Ruislip",
@@ -16989,14 +16752,6 @@
       "employer": "Barchester Healthcare Homes Limited",
       "town": "Ashington",
       "county": "Northumberland"
-    },
-    {
-      "title": "Senior Carer - Residential Care Home",
-      "url": "https://www.adzuna.co.uk/jobs/details/5973244210?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Bulwell",
-      "county": "Nottinghamshire"
     },
     {
       "title": "Senior Care Assistant - Care Home",
@@ -17672,7 +17427,7 @@
     },
     {
       "title": "Senior Carer - Residential Care Home",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984163347?se=rL7cXobu8RGhjIb9uasLBQ&utm_medium=api&utm_source=85fd3d77&v=BFE7D61AC59A38401D058A5CD2B1970A0C472FFE",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984163347?se=rIPdzInu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=BFE7D61AC59A38401D058A5CD2B1970A0C472FFE",
       "source": "Adzuna",
       "employer": "Barchester Healthcare",
       "town": "Woodhorn",
@@ -17903,22 +17658,6 @@
       "county": "Lancashire"
     },
     {
-      "title": "Senior Carer - Residential Care Home",
-      "url": "https://www.adzuna.co.uk/jobs/details/5983862736?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Ponsharden",
-      "county": "Cornwall"
-    },
-    {
-      "title": "Senior Carer - Residential Care Home - Bank",
-      "url": "https://www.adzuna.co.uk/jobs/details/5983862742?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Barchester Healthcare",
-      "town": "Downside",
-      "county": "Surrey"
-    },
-    {
       "title": "Staff Nurse - Renal Home Dialysis (Kendal)",
       "url": "https://www.adzuna.co.uk/jobs/details/5986522721?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
@@ -17933,6 +17672,38 @@
       "employer": "Croydon Health Services NHS Foundation Trust",
       "town": "UK",
       "county": ""
+    },
+    {
+      "title": "Registered Home Manager (Clinical or Non-Clinical)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986276451?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Harbour Healthcare",
+      "town": "Woolwell",
+      "county": "Plymouth"
+    },
+    {
+      "title": "Deputy Manager",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986054828?se=tMbIzYnu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=412899C7667E67794DA677BB3BB5E5B167D803AC",
+      "source": "Adzuna",
+      "employer": "Sanctuary",
+      "town": "Yarnton",
+      "county": "Oxfordshire"
+    },
+    {
+      "title": "Deputy Manager",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986054813?se=tMbIzYnu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=25BD2156CCB61C08E9670F0446D5E2038D40B4CF",
+      "source": "Adzuna",
+      "employer": "Sanctuary",
+      "town": "Lanstephan",
+      "county": "Cornwall"
+    },
+    {
+      "title": "Registered Nurse - Bank",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986011328?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Avery Healthcare Group",
+      "town": "High Barnet",
+      "county": "Hertfordshire"
     },
     {
       "title": "Decontamination Technician",
@@ -17983,6 +17754,14 @@
       "county": "Essex"
     },
     {
+      "title": "Peripatetic Deputy Manager & Clinical Lead",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986002701?utm_medium=api&utm_source=85fd3d77",
+      "source": "Adzuna",
+      "employer": "Barchester Healthcare",
+      "town": "Osbaldwick",
+      "county": "North Yorkshire"
+    },
+    {
       "title": "Clinical Deputy Manager HCC625484",
       "url": "https://www.adzuna.co.uk/jobs/details/5985996856?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
@@ -18008,7 +17787,7 @@
     },
     {
       "title": "Housekeeping Assistant",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985994159?se=1LYBYIbu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=50BDED19E02AA4756516367A3CFD47D10C2FDCA9",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985994159?se=tMbIzYnu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=50BDED19E02AA4756516367A3CFD47D10C2FDCA9",
       "source": "Adzuna",
       "employer": "HC-One",
       "town": "The Docks",
@@ -18048,7 +17827,7 @@
     },
     {
       "title": "Community Visiting Support Officer (CVSO)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985984277?se=1LYBYIbu8RG0JvLV3JWEJQ&utm_medium=api&utm_source=85fd3d77&v=886C7C1638BF780902EB267A07FE1AD15EAC9090",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985984277?se=tMbIzYnu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=886C7C1638BF780902EB267A07FE1AD15EAC9090",
       "source": "Adzuna",
       "employer": "Taurus Healthcare Limited",
       "town": "Tram Inn",
@@ -18120,7 +17899,7 @@
     },
     {
       "title": "Registered Care Home Manager",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985974734?se=5sySYIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=4A7B7937C893C1A72A8F871FA3399083471AC469",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985974734?se=Zs9Ezonu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=4A7B7937C893C1A72A8F871FA3399083471AC469",
       "source": "Adzuna",
       "employer": "Exemplar Health Care",
       "town": "Failsworth",
@@ -18128,7 +17907,7 @@
     },
     {
       "title": "Registered Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985972658?se=5sySYIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=EC6D7C2DFB46D10940260AFEDDAD22CBC70CB8E2",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985972658?se=Zs9Ezonu8RG4a62oOMSizQ&utm_medium=api&utm_source=85fd3d77&v=EC6D7C2DFB46D10940260AFEDDAD22CBC70CB8E2",
       "source": "Adzuna",
       "employer": "Care Concern Group",
       "town": "Patna",
@@ -18136,7 +17915,7 @@
     },
     {
       "title": "Deputy Manager (Clinical)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985970390?se=5sySYIbu8RGXsqKoX1vctA&utm_medium=api&utm_source=85fd3d77&v=59CE14922B4AF32482C2459B05B105735CEC5E6E",
+      "url": "https://www.adzuna.co.uk/jobs/details/5985970390?utm_medium=api&utm_source=85fd3d77",
       "source": "Adzuna",
       "employer": "Hamberley Care Management Limited",
       "town": "Verwood",
@@ -18469,22 +18248,6 @@
       "employer": "Jupiter Recruitment",
       "town": "Weymouth",
       "county": "Dorset"
-    },
-    {
-      "title": "RNLD",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985816941?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Jupiter Recruitment",
-      "town": "Workington",
-      "county": "Cumbria"
-    },
-    {
-      "title": "Registered Mental Health Nurse",
-      "url": "https://www.adzuna.co.uk/jobs/details/5985816942?utm_medium=api&utm_source=85fd3d77",
-      "source": "Adzuna",
-      "employer": "Jupiter Recruitment",
-      "town": "Workington",
-      "county": "Cumbria"
     }
   ]
 }
