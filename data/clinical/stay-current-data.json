@@ -26,6 +26,14 @@
       "date": "07 Dec"
     },
     {
+      "url": "https://www.cqc.org.uk/news/how-cqc-regulates-during-local-government-reorganisation-november-2026-update",
+      "title": "How CQC regulates during local government reorganisation – November 2026 update",
+      "src": "cqc",
+      "label": "CQC",
+      "iso": "2026-12-07",
+      "date": "07 Dec"
+    },
+    {
       "url": "https://www.nursingtimes.net/hospital-nursing/ministers-bring-forward-deadline-to-end-corridor-care-in-england-07-12-2026/",
       "title": "Ministers bring forward deadline to end ‘corridor care’ in England",
       "src": "nt",
@@ -42,8 +50,48 @@
       "date": "07 Dec"
     },
     {
+      "url": "https://www.nursinginpractice.com/latest-news/concern-as-corridor-care-eradication-plans-barely-mention-community-nursing/",
+      "title": "Concern as corridor care eradication plans ‘barely mention community nursing’",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-07",
+      "date": "07 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/police-making-enquiries-into-one-aspect-of-original-lucy-letby-investigation/",
+      "title": "Police making enquiries into ‘one aspect’ of original Lucy Letby investigation",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-07",
+      "date": "07 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/uber-offers-discounted-rides-and-food-for-nhs-nurses-this-christmas/",
+      "title": "Uber offers discounted rides and food for NHS nurses this Christmas",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-07",
+      "date": "07 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/nursing-team-of-the-year-crowned-at-general-practice-awards-2026/",
+      "title": "Nursing Team of the Year crowned at General Practice Awards 2026",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-07",
+      "date": "07 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/nhs-trusts-given-one-month-to-set-out-plans-for-tackling-corridor-care/",
+      "title": "NHS trusts given one month to set out plans for tackling corridor care",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-07",
+      "date": "07 Dec"
+    },
+    {
       "url": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
-      "title": "Health Secretary sets plan for NHS to eradicate corridor care",
+      "title": "Health Secretary sets out plan for NHS to eradicate corridor care",
       "src": "dhsc",
       "label": "DHSC",
       "iso": "2026-12-06",
@@ -90,14 +138,6 @@
       "date": "04 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/corridor-care-set-to-exceed-one-million-instances-as-rcn-calls-for-more-community-capacity/",
-      "title": "Corridor care set to exceed one million instances as RCN calls for more community capacity",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-04",
-      "date": "04 Dec"
-    },
-    {
       "url": "https://www.nice.org.uk/news/articles/nice-recommends-first-medicine-for-serious-form-of-fatty-liver-disease",
       "title": "Tens of thousands could benefit from first medicine for serious form of fatty liver disease",
       "src": "nice",
@@ -134,38 +174,6 @@
       "title": "We want your views ahead of our joint Section 5 inspection in the Vale of Glamorgan Care Inspectorate Wales, alongside Estyn and His Majesty's Inspectorate of Constabulary and Fire & Rescue Services (HMICFRS) are asking people, practitioners and those in a position of trust in the Vale of Glamorgan to share their views ahead of our inspection in February 2027",
       "src": "ciw",
       "label": "CIW",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/hospital-to-community-shift-difficult-to-see-without-more-gpns-says-mp/",
-      "title": "Hospital to community shift ‘difficult to see’ without more GPNs, says MP",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/patients-urged-to-get-vaccinated-as-flu-hospitalisations-up-80/",
-      "title": "Patients urged to get vaccinated as flu hospitalisations up 80%",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/cardiovascular/new-nurse-event-to-focus-on-tackling-cvd-inequalities-in-deprived-communities/",
-      "title": "New nurse event to focus on tackling CVD inequalities in deprived communities",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/nurse-pay-rise-above-2-4-could-put-workforce-numbers-at-risk-treasury-warns/",
-      "title": "Nurse pay rise above 2.4% could put workforce numbers at risk, Treasury warns",
-      "src": "nip",
-      "label": "Nursing in Practice",
       "iso": "2026-12-03",
       "date": "03 Dec"
     },
@@ -286,14 +294,6 @@
       "title": "NMC responds to CQC maternity survey results 2026",
       "src": "nmc",
       "label": "NMC",
-      "iso": "2026-11-30",
-      "date": "30 Nov"
-    },
-    {
-      "url": "https://www.cqc.org.uk/news/how-cqc-regulates-during-local-government-reorganisation-november-2026-update",
-      "title": "How CQC regulates during local government reorganisation – November 2026 update",
-      "src": "cqc",
-      "label": "CQC",
       "iso": "2026-11-30",
       "date": "30 Nov"
     },
