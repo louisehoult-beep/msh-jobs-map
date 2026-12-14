@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Ombudsman helps councils to consider human rights in complaint handling",
+      "url": "https://www.lgo.org.uk/information-centre/news/2026/dec/ombudsman-helps-councils-to-consider-human-rights-in-complaint-handling",
+      "src": "mail",
+      "iso": "2026-12-10",
+      "aud": "care"
+    },
+    {
       "title": "Ombudsman publishes Annual Report and Accounts 2025-26",
       "url": "https://www.lgo.org.uk/information-centre/news/2026/nov/ombudsman-publishes-annual-report-and-accounts-2025-26",
       "src": "mail",
@@ -29,7 +36,7 @@
       "aud": "all"
     },
     {
-      "title": "ICB job losses cost \u00a3500m while risking expertise and staff morale",
+      "title": "ICB job losses cost £500m while risking expertise and staff morale",
       "url": "https://www.nursingtimes.net/policies-and-guidance/report-icb-job-losses-cost-500m-while-risking-expertise-and-morale-04-11-2026/",
       "src": "mail",
       "iso": "2026-11-04",
