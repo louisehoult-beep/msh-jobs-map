@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-14",
+  "refreshed": "2026-12-15",
   "items": [
     {
       "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-anti-racism-principles-inspire-action-across-universities-and-health-and-care-six-months-on/",
@@ -18,10 +18,10 @@
       "date": "14 Dec"
     },
     {
-      "url": "https://www.rcn.org.uk/news-and-events/news/pain-exhibition-artists-callout",
-      "title": "Open call for artists: The History of Pain in Nursing",
-      "src": "rcn",
-      "label": "RCN",
+      "url": "https://www.careinspectorate.wales/261214-christmas-opening-hours",
+      "title": "Christmas opening hours Information about our opening hours over the Christmas and New Year period and how you can contact us",
+      "src": "ciw",
+      "label": "CIW",
       "iso": "2026-12-14",
       "date": "14 Dec"
     },
@@ -42,26 +42,82 @@
       "date": "14 Dec"
     },
     {
-      "url": "https://www.nursingtimes.net/musculoskeletal-and-orthopaedics/systemic-lupus-erythematosus-clinical-manifestations-treatment-and-care-14-12-2026/",
-      "title": "Systemic lupus erythematosus: clinical manifestations, treatment and care",
+      "url": "https://www.nursingtimes.net/nurse-wellbeing/charity-launches-coaching-service-to-aid-nurses-on-money-matters-14-12-2026/",
+      "title": "Charity launches ‘coaching service’ to aid nurses on money matters",
       "src": "nt",
       "label": "Nursing Times",
       "iso": "2026-12-14",
       "date": "14 Dec"
     },
     {
-      "url": "https://www.nursingtimes.net/learning-units-and-portfolio/test-your-knowledge-on-systemic-lupus-erythematosus-clinical-manifestations-treatment-and-care-14-12-2026/",
-      "title": "Test your knowledge on systemic lupus erythematosus: clinical manifestations, treatment and care",
+      "url": "https://www.nursingtimes.net/emergency-and-critical-care/new-play-weaves-together-stories-of-icu-nurses-during-pandemic-14-12-2026/",
+      "title": "New play weaves together stories of ICU nurses during pandemic",
       "src": "nt",
       "label": "Nursing Times",
       "iso": "2026-12-14",
       "date": "14 Dec"
     },
     {
-      "url": "https://www.nursingtimes.net/digital-and-technology/nursing-times-awards-2026-technology-and-data-in-nursing-winner-and-shortlist-14-12-2026/",
-      "title": "Nursing Times Awards 2026: Technology and Data in Nursing winner and shortlist",
+      "url": "https://www.nursingtimes.net/education-and-training/as-nurses-we-take-pride-in-finding-ways-to-make-things-work-14-12-2026/",
+      "title": "‘As nurses, we take pride in finding ways to make things work’",
       "src": "nt",
       "label": "Nursing Times",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/professional-regulation/as-we-build-a-new-nmc-weve-been-clear-that-we-are-an-anti-racist-organisation-14-12-2026/",
+      "title": "‘As we build a new NMC, we’ve been clear that we are an anti-racist organisation’",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/emergency-and-critical-care/ae-sister-who-helped-bring-us-trauma-training-to-uk-retires-14-12-2026/",
+      "title": "A&E sister who helped bring US trauma training to UK retires",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/rcn-chief-criticises-limited-scope-of-agenda-for-change-pay-offer/",
+      "title": "RCN chief criticises limited scope of Agenda for Change pay offer",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/respiratory/respiratory-medicine-recalled-over-active-ingredient-release-concerns/",
+      "title": "Respiratory medicine recalled over active ingredient release concerns",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/professional/policy/government-extends-visa-renewal-arrangements-for-nursing-support-staff/",
+      "title": "Government extends visa renewal arrangements for nursing support staff",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/trust-acts-after-patient-death-following-missed-district-nurse-referral/",
+      "title": "Trust acts after patient death following missed district nurse referral",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-14",
+      "date": "14 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/cancer/nhs-rolls-out-genomic-blood-test-for-cancers-of-unknown-origin/",
+      "title": "NHS rolls out genomic blood test for cancers of unknown origin",
+      "src": "nip",
+      "label": "Nursing in Practice",
       "iso": "2026-12-14",
       "date": "14 Dec"
     },
@@ -86,30 +142,6 @@
       "title": "Chair of Healthwatch England and CQC non-executive director stands down",
       "src": "cqc",
       "label": "CQC",
-      "iso": "2026-12-11",
-      "date": "11 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/policies-and-guidance/victory-as-visa-protections-granted-for-nursing-support-workers-11-12-2026/",
-      "title": "‘Victory’ as visa protections granted for nursing support workers",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-11",
-      "date": "11 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/community-nursing/wales-latest-to-announce-care-closer-to-home-ambitions-11-12-2026/",
-      "title": "Wales latest to announce care closer to home ambitions",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-11",
-      "date": "11 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/nmc-says-no-registrant-data-compromised-after-website-security-checks/",
-      "title": "NMC says no registrant data compromised after website security checks",
-      "src": "nip",
-      "label": "Nursing in Practice",
       "iso": "2026-12-11",
       "date": "11 Dec"
     },
@@ -142,38 +174,6 @@
       "title": "Ombudsman helps councils to consider human rights in complaint handling",
       "src": "mail",
       "label": "Sector news",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/nmc-temporarily-withdraws-access-to-website/",
-      "title": "NMC temporarily withdraws access to website",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/nursing-student-acceptances-rise-across-uk-but-fall-in-wales-ucas-data-shows/",
-      "title": "Nursing student acceptances rise across UK but fall in Wales, UCAS data shows",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/winter-viruses-stacking-up-as-nhs-leaders-warn-of-really-tough-times-ahead/",
-      "title": "Winter viruses ‘stacking up’ as NHS leaders warn of ‘really tough’ times ahead",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/paediatrics/nurses-told-to-advise-parents-to-avoid-tummy-belts-after-serious-burn-reports/",
-      "title": "Nurses told to advise parents to avoid ‘tummy belts’ after serious burn reports",
-      "src": "nip",
-      "label": "Nursing in Practice",
       "iso": "2026-12-10",
       "date": "10 Dec"
     },
@@ -402,14 +402,6 @@
       "date": "01 Dec"
     },
     {
-      "url": "https://www.careinspectorate.wales/care-inspectorate-wales-publishes-its-approach-artificial-intelligence",
-      "title": "Care Inspectorate Wales publishes its approach to artificial intelligence Care Inspectorate Wales (CIW) has today published two statements setting out its approach to artificial intelligence",
-      "src": "ciw",
-      "label": "CIW",
-      "iso": "2026-12-01",
-      "date": "01 Dec"
-    },
-    {
       "url": "https://www.england.nhs.uk/2026/12/nhs-aes-screen-20-million-blood-tests-to-uncover-thousands-of-hidden-hiv-and-hepatitis-cases/",
       "title": "NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases",
       "src": "nhse",
@@ -472,6 +464,14 @@
       "label": "RCM",
       "iso": "2026-11-26",
       "date": "26 Nov"
+    },
+    {
+      "url": "https://www.rcn.org.uk/news-and-events/news/uk-bring-your-voice-join-an-edi-member-network-251126",
+      "title": "Bring your voice: join an EDI member network",
+      "src": "rcn",
+      "label": "RCN",
+      "iso": "2026-11-25",
+      "date": "25 Nov"
     },
     {
       "url": "https://www.nice.org.uk/news/articles/nice-and-launch-pioneering-partnership-with-manchester-university-nhs-foundation-trust-to-help-shape-the-future-of-evidence-based-care",

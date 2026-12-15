@@ -1,10 +1,64 @@
 {
-  "refreshed": "2026-12-14",
+  "refreshed": "2026-12-15",
   "groups": [
     {
       "key": "nurse",
       "label": "Nursing roles",
       "items": [
+        {
+          "title": "Senior Theatre Practitioner",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Derby/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Recovery/Recovery-v8396504",
+          "source": "NHS Jobs",
+          "county": "Derbyshire",
+          "town": "Derby",
+          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
+          "specialty": "Recovery"
+        },
+        {
+          "title": "Registered Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/BurtononTrent/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Haemodialysis/Haemodialysis-v8448141",
+          "source": "NHS Jobs",
+          "county": "Derbyshire",
+          "town": "BurtononTrent",
+          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
+          "specialty": "Haemodialysis"
+        },
+        {
+          "title": "Band 5 Community Staff Nurse Central Unplanned",
+          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Birmingham/Birmingham_Community_Healthcare_NHS_Foundation_Trust/Adult_Community_Services/Adult_Community_Services-v8458090",
+          "source": "NHS Jobs",
+          "county": "Birmingham Black Country",
+          "town": "Birmingham",
+          "employer": "Birmingham Community Healthcare NHS Foundation Trust",
+          "specialty": "Adult Community Services"
+        },
+        {
+          "title": "Sister/Charge Nurse - Acute Stroke",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Derby/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Acute_Stroke/Acute_Stroke-v8460475",
+          "source": "NHS Jobs",
+          "county": "Derbyshire",
+          "town": "Derby",
+          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
+          "specialty": "Acute Stroke"
+        },
+        {
+          "title": "Cultural Safety Midwife",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Derby/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Maternity/Maternity-v8470428",
+          "source": "NHS Jobs",
+          "county": "Derbyshire",
+          "town": "Derby",
+          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
+          "specialty": "Maternity"
+        },
+        {
+          "title": "Paediatric Sister / Charge Nurse - Paediatric Urgent Care",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Derby/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Paediatrics/Paediatrics-v8478236",
+          "source": "NHS Jobs",
+          "county": "Derbyshire",
+          "town": "Derby",
+          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
+          "specialty": "Paediatrics"
+        },
         {
           "title": "Continuity of Carer Midwife - EMS Team",
           "url": "https://www.healthjobsuk.com/job/UK/East_Sussex/Brighton/University_Hospitals_Sussex_NHS_Foundation_Trust/Midwife/Midwife-v8147589",
@@ -13,6 +67,78 @@
           "town": "Brighton",
           "employer": "University Hospitals Sussex NHS Foundation Trust",
           "specialty": "Midwife"
+        },
+        {
+          "title": "ADHD Nurse Specialist – Developmental Paediatrics",
+          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/St_Helens/Mersey_West_Lancashire_Teaching_Hospitals_NHS_Trust/Developmental_Paediatrics/Developmental_Paediatrics-v8283080",
+          "source": "NHS Jobs",
+          "county": "Merseyside",
+          "town": "St Helens",
+          "employer": "Mersey West Lancashire Teaching Hospitals NHS Trust",
+          "specialty": "Developmental Paediatrics"
+        },
+        {
+          "title": "Nursing Associate",
+          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/preston/Lancashire_Teaching_Hospitals_NHS_Foundation_Trust/Clinical_Night_Team/Clinical_Night_Team-v8325976",
+          "source": "NHS Jobs",
+          "county": "Lancashire",
+          "town": "preston",
+          "employer": "Lancashire Teaching Hospitals NHS Foundation Trust",
+          "specialty": "Clinical Night Team"
+        },
+        {
+          "title": "Children’s Staff Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Oxfordshire/Oxford/Oxford_University_Hospitals_NHS_Foundation_Trust/Nursing_Paediatrics_Childrens/Nursing_Paediatrics_Childrens-v8329372",
+          "source": "NHS Jobs",
+          "county": "Oxfordshire",
+          "town": "Oxford",
+          "employer": "Oxford University Hospitals NHS Foundation Trust",
+          "specialty": "Nursing Paediatrics Childrens"
+        },
+        {
+          "title": "Emergency Department Paediatric Staff Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Walsall/Walsall_Healthcare_NHS_Trust/Emergency_Care/Emergency_Care-v8378338",
+          "source": "NHS Jobs",
+          "county": "Birmingham Black Country",
+          "town": "Walsall",
+          "employer": "Walsall Healthcare NHS Trust",
+          "specialty": "Emergency Care"
+        },
+        {
+          "title": "Trainee Clinical Nurse Specialist (APOA / Sedation)",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Great_Ormond_Street_Hospital_Children_NHS_Foundation_Trust/Anaesthetic_PreAssessmentSedation/Anaesthetic_PreAssessmentSedation-v8404979",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Great Ormond Street Hospital Children NHS Foundation Trust",
+          "specialty": "Anaesthetic PreAssessmentSedation"
+        },
+        {
+          "title": "Junior Sister/Charge Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Newborn_Services_MCS/Newborn_Services_MCS-v8407964",
+          "source": "NHS Jobs",
+          "county": "Manchester",
+          "town": "Manchester",
+          "employer": "Manchester University NHS Foundation Trust",
+          "specialty": "Newborn Services MCS"
+        },
+        {
+          "title": "Community Nurse - Band 5",
+          "url": "https://www.healthjobsuk.com/job/UK/Lincolnshire/Lincoln/Lincolnshire_Community_Health_Services_NHS_Trust/Community_nursing/Community_nursing-v8411805",
+          "source": "NHS Jobs",
+          "county": "Lincolnshire",
+          "town": "Lincoln",
+          "employer": "Lincolnshire Community Health Services NHS Trust",
+          "specialty": "Community nursing"
+        },
+        {
+          "title": "Perioperative Practitioners Nurse/ODP",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Imperial_College_Healthcare_NHS_Trust/Theatres/Theatres-v8413003",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Imperial College Healthcare NHS Trust",
+          "specialty": "Theatres"
         },
         {
           "title": "Nurse Practitioner",
@@ -33,6 +159,24 @@
           "specialty": "Respiratory"
         },
         {
+          "title": "Triage Nurse for Cancer Exclusion Pathway - Fixed Term 12 Months",
+          "url": "https://www.healthjobsuk.com/job/UK/Berkshire/Reading/Royal_Berkshire_NHS_Foundation_Trust/Gastroenterology_Exclusion_Pathway/Gastroenterology_Exclusion_Pathway-v8422067",
+          "source": "NHS Jobs",
+          "county": "Berkshire",
+          "town": "Reading",
+          "employer": "Royal Berkshire NHS Foundation Trust",
+          "specialty": "Gastroenterology Exclusion Pathway"
+        },
+        {
+          "title": "Paediatric Staff Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Lewisham_Greenwich_NHS_Trust/Paediatrics/Paediatrics-v8425868",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Lewisham Greenwich NHS Trust",
+          "specialty": "Paediatrics"
+        },
+        {
           "title": "Paediatric Sister/Charge Nurse",
           "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Smethwick/Sandwell_West_Birmingham_NHS_Trust/Paediatrics/Paediatrics-v8426699",
           "source": "NHS Jobs",
@@ -40,6 +184,60 @@
           "town": "Smethwick",
           "employer": "Sandwell West Birmingham NHS Trust",
           "specialty": "Paediatrics"
+        },
+        {
+          "title": "Paediatric Staff Nurse ED",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Chelsea_Westminster_Hospital_NHS_Foundation_Trust/Emergency_Department_Urgent_Care_Centre/Emergency_Department_Urgent_Care_Centre-v8427126",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Chelsea Westminster Hospital NHS Foundation Trust",
+          "specialty": "Emergency Department Urgent Care Centre"
+        },
+        {
+          "title": "Chemotherapy Sister",
+          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Walsall/Walsall_Healthcare_NHS_Trust/Chemotherapy/Chemotherapy-v8431473",
+          "source": "NHS Jobs",
+          "county": "Birmingham Black Country",
+          "town": "Walsall",
+          "employer": "Walsall Healthcare NHS Trust",
+          "specialty": "Chemotherapy"
+        },
+        {
+          "title": "Staff Nurse - Older Adult Inpatient Services",
+          "url": "https://www.healthjobsuk.com/job/UK/Essex/Grays/Essex_Partnership_University_NHS_Foundation_Trust/Older_Adult_Inpatient_Services/Older_Adult_Inpatient_Services-v8432276",
+          "source": "NHS Jobs",
+          "county": "Essex",
+          "town": "Grays",
+          "employer": "Essex Partnership University NHS Foundation Trust",
+          "specialty": "Older Adult Inpatient Services"
+        },
+        {
+          "title": "Neonatal Outreach Sister",
+          "url": "https://www.healthjobsuk.com/job/UK/Surrey/Redhill/Surrey_Sussex_Healthcare_NHS_Trust/Neonatal/Neonatal-v8432585",
+          "source": "NHS Jobs",
+          "county": "Surrey",
+          "town": "Redhill",
+          "employer": "Surrey Sussex Healthcare NHS Trust",
+          "specialty": "Neonatal"
+        },
+        {
+          "title": "Nurse Specialist Palliative Care",
+          "url": "https://www.healthjobsuk.com/job/UK/Leicestershire/Leicester/University_Hospitals_Leicester_NHS_Trust/Specialist_Palliative_Care/Specialist_Palliative_Care-v8435392",
+          "source": "NHS Jobs",
+          "county": "Leicestershire",
+          "town": "Leicester",
+          "employer": "University Hospitals Leicester NHS Trust",
+          "specialty": "Specialist Palliative Care"
+        },
+        {
+          "title": "Specialist Community Public Health Nurse (SCPHN) Health visitor",
+          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/Blackburn/East_Lancashire_Hospitals_NHS_Trust/Family_Community_Care_Group/Family_Community_Care_Group-v8436998",
+          "source": "NHS Jobs",
+          "county": "Lancashire",
+          "town": "Blackburn",
+          "employer": "East Lancashire Hospitals NHS Trust",
+          "specialty": "Family Community Care Group"
         },
         {
           "title": "Senior School Nurse (Cheshire East)",
@@ -51,13 +249,40 @@
           "specialty": "School Nursing"
         },
         {
-          "title": "Nursing Assistant",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Nursing_Assistant/Nursing_Assistant-v8446260",
+          "title": "Band 5 Staff Nurse - Bristol",
+          "url": "https://www.healthjobsuk.com/job/UK/Somerset/Bristol/Avon_Wiltshire_Mental_Health_Partnership_NHS_Trust/Inpatient_unit/Inpatient_unit-v8441344",
+          "source": "NHS Jobs",
+          "county": "Somerset",
+          "town": "Bristol",
+          "employer": "Avon Wiltshire Mental Health Partnership NHS Trust",
+          "specialty": "Inpatient unit"
+        },
+        {
+          "title": "Nurse Practitioner",
+          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Reproductive_Health/Reproductive_Health-v8443567",
           "source": "NHS Jobs",
           "county": "Manchester",
           "town": "Manchester",
           "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Nursing Assistant"
+          "specialty": "Reproductive Health"
+        },
+        {
+          "title": "Clinical Nurse Specialist - Paediatric Epilepsy Specialist Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Birmingham/Birmingham_Womens_Childrens_NHS_Foundation_Trust/Paediatric_Neurology/Paediatric_Neurology-v8449714",
+          "source": "NHS Jobs",
+          "county": "Birmingham Black Country",
+          "town": "Birmingham",
+          "employer": "Birmingham Womens Childrens NHS Foundation Trust",
+          "specialty": "Paediatric Neurology"
+        },
+        {
+          "title": "Matron – Children’s Services",
+          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/Halifax_West_Yorkshire/Calderdale_Huddersfield_NHS_Foundation_Trust/Childrens_Services/Childrens_Services-v8450236",
+          "source": "NHS Jobs",
+          "county": "West Yorkshire",
+          "town": "Halifax West Yorkshire",
+          "employer": "Calderdale Huddersfield NHS Foundation Trust",
+          "specialty": "Childrens Services"
         },
         {
           "title": "Theatre Practitioner",
@@ -69,6 +294,15 @@
           "specialty": "Theatre Practitioner"
         },
         {
+          "title": "Community Nursing Auxiliary / Health Care Assistant",
+          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Derby_Road/Wirral_Community_Health_Care_NHS_Foundation_Trust/Community_Nursing/Community_Nursing-v8453059",
+          "source": "NHS Jobs",
+          "county": "Merseyside",
+          "town": "Derby Road",
+          "employer": "Wirral Community Health Care NHS Foundation Trust",
+          "specialty": "Community Nursing"
+        },
+        {
           "title": "Head and Neck Clinical Nurse Specialist",
           "url": "https://www.healthjobsuk.com/job/UK/South_Yorkshire/Sheffield/Sheffield_Teaching_Hospitals_NHS_Foundation_Trust/Head_Neck_Clinical_Nurse_Specialist/Head_Neck_Clinical_Nurse_Specialist-v8456809",
           "source": "NHS Jobs",
@@ -78,292 +312,58 @@
           "specialty": "Head Neck Clinical Nurse Specialist"
         },
         {
-          "title": "Clinical Research Midwife/ Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/London/London/University_College_London_Hospitals_NHS_Foundation_Trust/Womens_Health/Womens_Health-v8469915",
+          "title": "Homebirth Specialist Community Team Midwife",
+          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Community_Midwives/Community_Midwives-v8457361",
           "source": "NHS Jobs",
-          "county": "London",
-          "town": "London",
-          "employer": "University College London Hospitals NHS Foundation Trust",
-          "specialty": "Womens Health"
+          "county": "Manchester",
+          "town": "Manchester",
+          "employer": "Manchester University NHS Foundation Trust",
+          "specialty": "Community Midwives"
         },
         {
-          "title": "Health Visitor",
-          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Knowsley/Wirral_Community_Health_Care_NHS_Foundation_Trust/Health_Visitor/Health_Visitor-v8476540",
+          "title": "Assistant Theatre Practitioner",
+          "url": "https://www.healthjobsuk.com/job/UK/East_Sussex/St_Leonards_on_Sea/East_Sussex_Healthcare_NHS_Trust/Trauma_Orthopaedics/Trauma_Orthopaedics-v8458010",
           "source": "NHS Jobs",
-          "county": "Merseyside",
-          "town": "Knowsley",
-          "employer": "Wirral Community Health Care NHS Foundation Trust",
-          "specialty": "Health Visitor"
-        },
-        {
-          "title": "Sister/Charge Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/BurtononTrent/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Short_Stay_Unit/Short_Stay_Unit-v8477462",
-          "source": "NHS Jobs",
-          "county": "Derbyshire",
-          "town": "BurtononTrent",
-          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
-          "specialty": "Short Stay Unit"
-        },
-        {
-          "title": "Chemotherapy Nurse - Oncology and Palliative Care",
-          "url": "https://www.healthjobsuk.com/job/UK/London/London/Imperial_College_Healthcare_NHS_Trust/Chemotherapy/Chemotherapy-v8477728",
-          "source": "NHS Jobs",
-          "county": "London",
-          "town": "London",
-          "employer": "Imperial College Healthcare NHS Trust",
-          "specialty": "Chemotherapy"
-        },
-        {
-          "title": "Inclusion Team Community Midwife",
-          "url": "https://www.healthjobsuk.com/job/UK/Surrey/Redhill/Surrey_Sussex_Healthcare_NHS_Trust/Midwifery/Midwifery-v8488321",
-          "source": "NHS Jobs",
-          "county": "Surrey",
-          "town": "Redhill",
-          "employer": "Surrey Sussex Healthcare NHS Trust",
-          "specialty": "Midwifery"
-        },
-        {
-          "title": "Cardiac Rehabilitation Specialist Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/East_Yorkshire/Hull/City_Health_Care_Partnership_CIC/Cardiac_Pulmonary_Rehabilitation/Cardiac_Pulmonary_Rehabilitation-v8492053",
-          "source": "NHS Jobs",
-          "county": "East Yorkshire",
-          "town": "Hull",
-          "employer": "City Health Care Partnership CIC",
-          "specialty": "Cardiac Pulmonary Rehabilitation"
-        },
-        {
-          "title": "Senior Nurse Practitioner",
-          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/RUNCORN/Mersey_Care_NHS_Foundation_Trust/Older_Adults_Mental_Health_Community_Mental_Health_Services/Older_Adults_Mental_Health_Community_Mental_Health_Services-v8496448",
-          "source": "NHS Jobs",
-          "county": "Merseyside",
-          "town": "RUNCORN",
-          "employer": "Mersey Care NHS Foundation Trust",
-          "specialty": "Older Adults Mental Health Community Mental Health Services"
-        },
-        {
-          "title": "Research Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/London/London/University_College_London_Hospitals_NHS_Foundation_Trust/Research_Development/Research_Development-v8500289",
-          "source": "NHS Jobs",
-          "county": "London",
-          "town": "London",
-          "employer": "University College London Hospitals NHS Foundation Trust",
-          "specialty": "Research Development"
-        },
-        {
-          "title": "Band 7 Advanced Nurse Practitioner - North Birmingham NMHT",
-          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Birmingham/Birmingham_Solihull_Mental_Health_NHS_Foundation_Trust/Mental_Health/Mental_Health-v8501781",
-          "source": "NHS Jobs",
-          "county": "Birmingham Black Country",
-          "town": "Birmingham",
-          "employer": "Birmingham Solihull Mental Health NHS Foundation Trust",
-          "specialty": "Mental Health"
-        },
-        {
-          "title": "Bank Registered Nurse &amp; Registered Nursing Associate",
-          "url": "https://www.healthjobsuk.com/job/UK/Norfolk/Norwich/Norfolk_Norwich_University_Hospitals_NHS_Foundation_Trust/Temporary_Staffing/Temporary_Staffing-v8501905",
-          "source": "NHS Jobs",
-          "county": "Norfolk",
-          "town": "Norwich",
-          "employer": "Norfolk Norwich University Hospitals NHS Foundation Trust",
-          "specialty": "Temporary Staffing"
-        },
-        {
-          "title": "(**) Charge Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Essex/Chelmsford/Mid_South_Essex_NHS_Foundation_Trust/Trauma_Orthopaedics/Trauma_Orthopaedics-v8501919",
-          "source": "NHS Jobs",
-          "county": "Essex",
-          "town": "Chelmsford",
-          "employer": "Mid South Essex NHS Foundation Trust",
+          "county": "East Sussex",
+          "town": "St Leonards on Sea",
+          "employer": "East Sussex Healthcare NHS Trust",
           "specialty": "Trauma Orthopaedics"
         },
         {
-          "title": "Nurse Case Manager (Band 6)",
-          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/Keighley/Airedale_NHS_Foundation_Trust/Patient_Flow_Team/Patient_Flow_Team-v8501962",
+          "title": "Newly Qualified Nurse - Preceptee Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Staffordshire/StokeonTrent/North_Staffordshire_Combined_Healthcare_NHS_Trust/Newly_Qualified_Nurse_Preceptee_Nurse/Newly_Qualified_Nurse_Preceptee_Nurse-v8459280",
           "source": "NHS Jobs",
-          "county": "West Yorkshire",
-          "town": "Keighley",
-          "employer": "Airedale NHS Foundation Trust",
-          "specialty": "Patient Flow Team"
+          "county": "Staffordshire",
+          "town": "StokeonTrent",
+          "employer": "North Staffordshire Combined Healthcare NHS Trust",
+          "specialty": "Newly Qualified Nurse Preceptee Nurse"
         },
         {
-          "title": "Registered Mental Health Nurse - People Flexi-Bank",
-          "url": "https://www.healthjobsuk.com/job/UK/Surrey/Guildford_Chertsey/Royal_Surrey_NHS_Foundation_Trust/Registered_Mental_Health_Nurse/Registered_Mental_Health_Nurse-v8501999",
-          "source": "NHS Jobs",
-          "county": "Surrey",
-          "town": "Guildford Chertsey",
-          "employer": "Royal Surrey NHS Foundation Trust",
-          "specialty": "Registered Mental Health Nurse"
-        },
-        {
-          "title": "Community Mental Health Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Surrey/Leatherhead/Royal_Surrey_NHS_Foundation_Trust/Community_Mental_Health_Nurse/Community_Mental_Health_Nurse-v8502043",
-          "source": "NHS Jobs",
-          "county": "Surrey",
-          "town": "Leatherhead",
-          "employer": "Royal Surrey NHS Foundation Trust",
-          "specialty": "Community Mental Health Nurse"
-        },
-        {
-          "title": "Bank Staff Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Merthyr_Tydfil/CTM_Wide/Cwm_Taf_Morgannwg_University_Health_Board/Nursing/Nursing-v8502063",
-          "source": "NHS Jobs",
-          "county": "Merthyr Tydfil",
-          "town": "CTM Wide",
-          "employer": "Cwm Taf Morgannwg University Health Board",
-          "specialty": "Nursing"
-        },
-        {
-          "title": "Head of Nursing, Cancer and End of Life Care",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Cancer_End_Life_Care/Cancer_End_Life_Care-v8502076",
+          "title": "Rotational Band 6 Midwife",
+          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Maternity/Maternity-v8462766",
           "source": "NHS Jobs",
           "county": "Manchester",
           "town": "Manchester",
           "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Cancer End Life Care"
+          "specialty": "Maternity"
         },
         {
-          "title": "Staff Nurse - Cardiac Cath Lab",
-          "url": "https://www.healthjobsuk.com/job/UK/Dorset/Dorchester/Dorset_County_Hospital_NHS_Foundation_Trust/Cardiology/Cardiology-v8502086",
+          "title": "Staff Nurse General Medicine (Ward 3)- Band 5",
+          "url": "https://www.healthjobsuk.com/job/UK/Cheshire/Victoria_Road_Macclesfield/East_Cheshire_NHS_Trust/General_Medicine/General_Medicine-v8464426",
           "source": "NHS Jobs",
-          "county": "Dorset",
-          "town": "Dorchester",
-          "employer": "Dorset County Hospital NHS Foundation Trust",
-          "specialty": "Cardiology"
+          "county": "Cheshire",
+          "town": "Victoria Road Macclesfield",
+          "employer": "East Cheshire NHS Trust",
+          "specialty": "General Medicine"
         },
         {
-          "title": "Neonatal Staff Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Wolverhampton/The_Royal_Wolverhampton_NHS_Trust/Neonatal_Unit/Neonatal_Unit-v7358696",
-          "source": "NHS Jobs",
-          "county": "Birmingham Black Country",
-          "town": "Wolverhampton",
-          "employer": "The Royal Wolverhampton NHS Trust",
-          "specialty": "Neonatal Unit"
-        },
-        {
-          "title": "Haematology Sister/Charge Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Haematology/Haematology-v8367235",
+          "title": "Registered Mental Health Nurse (Secondary team)",
+          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Salford/Greater_Manchester_Mental_Health_NHS_Foundation_Trust/Mental_Health/Mental_Health-v8466122",
           "source": "NHS Jobs",
           "county": "Manchester",
-          "town": "Manchester",
-          "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Haematology"
-        },
-        {
-          "title": "Midwife",
-          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/Halifax/Calderdale_Huddersfield_NHS_Foundation_Trust/Midwifery/Midwifery-v8381008",
-          "source": "NHS Jobs",
-          "county": "West Yorkshire",
-          "town": "Halifax",
-          "employer": "Calderdale Huddersfield NHS Foundation Trust",
-          "specialty": "Midwifery"
-        },
-        {
-          "title": "Paediatric Staff Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Birmingham_Black_Country/Smethwick/Sandwell_West_Birmingham_NHS_Trust/Paediatrics/Paediatrics-v8394490",
-          "source": "NHS Jobs",
-          "county": "Birmingham Black Country",
-          "town": "Smethwick",
-          "employer": "Sandwell West Birmingham NHS Trust",
-          "specialty": "Paediatrics"
-        },
-        {
-          "title": "Community Nurse, Integrated Neighbourhood Teams",
-          "url": "https://www.healthjobsuk.com/job/UK/Warwickshire/Coventry/University_Hospitals_Coventry_Warwickshire_NHS_Trust/Community_Nursing/Community_Nursing-v8396577",
-          "source": "NHS Jobs",
-          "county": "Warwickshire",
-          "town": "Coventry",
-          "employer": "University Hospitals Coventry Warwickshire NHS Trust",
-          "specialty": "Community Nursing"
-        },
-        {
-          "title": "Rotational Midwife - Huntingdon/Peterborough (12 month Fixed term)",
-          "url": "https://www.healthjobsuk.com/job/UK/Cambridgeshire/PeterboroughHuntingdon/North_West_Anglia_NHS_Foundation_Trust/Midwifery/Midwifery-v8404074",
-          "source": "NHS Jobs",
-          "county": "Cambridgeshire",
-          "town": "PeterboroughHuntingdon",
-          "employer": "North West Anglia NHS Foundation Trust",
-          "specialty": "Midwifery"
-        },
-        {
-          "title": "Community Palliative Care Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Northamptonshire/Northampton/Northamptonshire_Healthcare_NHS_Foundation_Trust/Palliative_Care/Palliative_Care-v8407286",
-          "source": "NHS Jobs",
-          "county": "Northamptonshire",
-          "town": "Northampton",
-          "employer": "Northamptonshire Healthcare NHS Foundation Trust",
-          "specialty": "Palliative Care"
-        },
-        {
-          "title": "CAR-T and Gene Therapy Specialist Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Haematology/Haematology-v8409691",
-          "source": "NHS Jobs",
-          "county": "Manchester",
-          "town": "Manchester",
-          "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Haematology"
-        },
-        {
-          "title": "Clinical Educator for Midwifery - Peterborough/Huntingdon",
-          "url": "https://www.healthjobsuk.com/job/UK/Cambridgeshire/Peterborough/North_West_Anglia_NHS_Foundation_Trust/Midwifery/Midwifery-v8410862",
-          "source": "NHS Jobs",
-          "county": "Cambridgeshire",
-          "town": "Peterborough",
-          "employer": "North West Anglia NHS Foundation Trust",
-          "specialty": "Midwifery"
-        },
-        {
-          "title": "Senior Community Nurse/District Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Cambridgeshire/Doddington/Cambridgeshire_Peterborough_NHS_Foundation_Trust/Physical_Health/Physical_Health-v8415438",
-          "source": "NHS Jobs",
-          "county": "Cambridgeshire",
-          "town": "Doddington",
-          "employer": "Cambridgeshire Peterborough NHS Foundation Trust",
-          "specialty": "Physical Health"
-        },
-        {
-          "title": "Registered Children&#039;s Nurse - Peterborough",
-          "url": "https://www.healthjobsuk.com/job/UK/Cambridgeshire/Peterborough/North_West_Anglia_NHS_Foundation_Trust/Registered_Childrens_Nurse/Registered_Childrens_Nurse-v8418123",
-          "source": "NHS Jobs",
-          "county": "Cambridgeshire",
-          "town": "Peterborough",
-          "employer": "North West Anglia NHS Foundation Trust",
-          "specialty": "Registered Childrens Nurse"
-        },
-        {
-          "title": "Rheumatology Specialist Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Rheumatology/Rheumatology-v8421266",
-          "source": "NHS Jobs",
-          "county": "Manchester",
-          "town": "Manchester",
-          "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Rheumatology"
-        },
-        {
-          "title": "Associate Director Nursing and Professional Practice Planned Care",
-          "url": "https://www.healthjobsuk.com/job/UK/Devon/Torquay/Torbay_South_Devon_NHS_Foundation_Trust/Planned_Care_Surgery/Planned_Care_Surgery-v8422631",
-          "source": "NHS Jobs",
-          "county": "Devon",
-          "town": "Torquay",
-          "employer": "Torbay South Devon NHS Foundation Trust",
-          "specialty": "Planned Care Surgery"
-        },
-        {
-          "title": "Sister/Charge Nurse -  Apheresis Haematology Day Unit",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/Haematology/Haematology-v8428913",
-          "source": "NHS Jobs",
-          "county": "Manchester",
-          "town": "Manchester",
-          "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Haematology"
-        },
-        {
-          "title": "Cancer Research Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Warwickshire/Warwick/South_Warwickshire_University_NHS_Foundation_Trust/Research_Development/Research_Development-v8438029",
-          "source": "NHS Jobs",
-          "county": "Warwickshire",
-          "town": "Warwick",
-          "employer": "South Warwickshire University NHS Foundation Trust",
-          "specialty": "Research Development"
+          "town": "Salford",
+          "employer": "Greater Manchester Mental Health NHS Foundation Trust",
+          "specialty": "Mental Health"
         }
       ]
     },
@@ -372,13 +372,31 @@
       "label": "Care &amp; support roles",
       "items": [
         {
-          "title": "Theatre Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/BurtononTrent_Staffordshire/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Theatre_Support_Worker/Theatre_Support_Worker-v8416821",
+          "title": "Healthcare Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Derby/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Paediatrics/Paediatrics-v8168728",
           "source": "NHS Jobs",
           "county": "Derbyshire",
-          "town": "BurtononTrent Staffordshire",
+          "town": "Derby",
           "employer": "University Hospitals Derby Burton NHS Foundation Trust",
-          "specialty": "Theatre Support Worker"
+          "specialty": "Paediatrics"
+        },
+        {
+          "title": "Rehabilitation Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Central_London_Community_Healthcare_NHS_Trust/Rehabilitation_Support_Worker/Rehabilitation_Support_Worker-v8430171",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Central London Community Healthcare NHS Trust",
+          "specialty": "Rehabilitation Support Worker"
+        },
+        {
+          "title": "Senior Healthcare Support Worker - Dermatology",
+          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/Leigh/Wrightington_Wigan_Leigh_Teaching_Hospitals_NHS_Foundation_Trust/Dermatology/Dermatology-v8435830",
+          "source": "NHS Jobs",
+          "county": "Lancashire",
+          "town": "Leigh",
+          "employer": "Wrightington Wigan Leigh Teaching Hospitals NHS Foundation Trust",
+          "specialty": "Dermatology"
         },
         {
           "title": "Band 3 Health Care Assistant - The Barberry",
@@ -390,6 +408,42 @@
           "specialty": "Eating Disorders"
         },
         {
+          "title": "Healthcare Assistant (Ophthalmology - PCEU Windsor)",
+          "url": "https://www.healthjobsuk.com/job/UK/Berkshire/Windsor/Royal_Berkshire_NHS_Foundation_Trust/Ophthalmology_Outpatients/Ophthalmology_Outpatients-v8449994",
+          "source": "NHS Jobs",
+          "county": "Berkshire",
+          "town": "Windsor",
+          "employer": "Royal Berkshire NHS Foundation Trust",
+          "specialty": "Ophthalmology Outpatients"
+        },
+        {
+          "title": "Healthcare Assistant (Bracknell Outpatients) - Part Time 20 hrs",
+          "url": "https://www.healthjobsuk.com/job/UK/Berkshire/Bracknell/Royal_Berkshire_NHS_Foundation_Trust/Bracknell_Outpatients/Bracknell_Outpatients-v8450246",
+          "source": "NHS Jobs",
+          "county": "Berkshire",
+          "town": "Bracknell",
+          "employer": "Royal Berkshire NHS Foundation Trust",
+          "specialty": "Bracknell Outpatients"
+        },
+        {
+          "title": "Generic Support Worker (CAU)",
+          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/Wigan/Wrightington_Wigan_Leigh_Teaching_Hospitals_NHS_Foundation_Trust/Support_Worker/Support_Worker-v8451943",
+          "source": "NHS Jobs",
+          "county": "Lancashire",
+          "town": "Wigan",
+          "employer": "Wrightington Wigan Leigh Teaching Hospitals NHS Foundation Trust",
+          "specialty": "Support Worker"
+        },
+        {
+          "title": "Clinical Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Upton/Wirral_University_Teaching_Hospital_NHS_Foundation_Trust/Acute_Medicine/Acute_Medicine-v8452803",
+          "source": "NHS Jobs",
+          "county": "Merseyside",
+          "town": "Upton",
+          "employer": "Wirral University Teaching Hospital NHS Foundation Trust",
+          "specialty": "Acute Medicine"
+        },
+        {
           "title": "Health Care Support Worker - Drop In Sessions",
           "url": "https://www.healthjobsuk.com/job/UK/Herefordshire/Hereford/Wye_Valley_NHS_Trust/Health_Care_Assistant/Health_Care_Assistant-v8455376",
           "source": "NHS Jobs",
@@ -399,13 +453,103 @@
           "specialty": "Health Care Assistant"
         },
         {
-          "title": "Healthcare Assistant",
-          "url": "https://www.healthjobsuk.com/job/UK/London/Carshalton/Epsom_St_Helier_University_Hospitals_NHS_Trust/Renal/Renal-v8455991",
+          "title": "Physiotherapy Senior Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Chesterfield/Chesterfield_Royal_Hospital_NHS_Foundation_Trust/Physiotherapy/Physiotherapy-v8460027",
+          "source": "NHS Jobs",
+          "county": "Derbyshire",
+          "town": "Chesterfield",
+          "employer": "Chesterfield Royal Hospital NHS Foundation Trust",
+          "specialty": "Physiotherapy"
+        },
+        {
+          "title": "Healthcare Support Worker -  Fortuneswell Ward",
+          "url": "https://www.healthjobsuk.com/job/UK/Dorset/Dorchester/Dorset_County_Hospital_NHS_Foundation_Trust/Acute_Oncology/Acute_Oncology-v8464308",
+          "source": "NHS Jobs",
+          "county": "Dorset",
+          "town": "Dorchester",
+          "employer": "Dorset County Hospital NHS Foundation Trust",
+          "specialty": "Acute Oncology"
+        },
+        {
+          "title": "Health Care Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/London/Enfield/Royal_Free_London_NHS_Foundation_Trust/Sexual_Health/Sexual_Health-v8468854",
           "source": "NHS Jobs",
           "county": "London",
-          "town": "Carshalton",
-          "employer": "Epsom St Helier University Hospitals NHS Trust",
-          "specialty": "Renal"
+          "town": "Enfield",
+          "employer": "Royal Free London NHS Foundation Trust",
+          "specialty": "Sexual Health"
+        },
+        {
+          "title": "Clinical Support Worker - Radiology Reception",
+          "url": "https://www.healthjobsuk.com/job/UK/Cumbria/BarrowinFurness/University_Hospitals_Morecambe_Bay_NHS_Foundation_Trust/Radiology/Radiology-v8473105",
+          "source": "NHS Jobs",
+          "county": "Cumbria",
+          "town": "BarrowinFurness",
+          "employer": "University Hospitals Morecambe Bay NHS Foundation Trust",
+          "specialty": "Radiology"
+        },
+        {
+          "title": "Band 3 Healthcare Assistant - 439 Ipswich Road",
+          "url": "https://www.healthjobsuk.com/job/UK/Essex/Colchester/Essex_Partnership_University_NHS_Foundation_Trust/Mental_Health/Mental_Health-v8478854",
+          "source": "NHS Jobs",
+          "county": "Essex",
+          "town": "Colchester",
+          "employer": "Essex Partnership University NHS Foundation Trust",
+          "specialty": "Mental Health"
+        },
+        {
+          "title": "Ambulance Care Assistant 1 - Powys",
+          "url": "https://www.healthjobsuk.com/job/UK/Denbighshire/Powys_Area/Welsh_Ambulance_Service_University_NHS_Trust/Ambulance/Ambulance-v8479714",
+          "source": "NHS Jobs",
+          "county": "Denbighshire",
+          "town": "Powys Area",
+          "employer": "Welsh Ambulance Service University NHS Trust",
+          "specialty": "Ambulance"
+        },
+        {
+          "title": "Theatre Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/Oxfordshire/Oxford/Oxford_University_Hospitals_NHS_Foundation_Trust/Theatres/Theatres-v8480133",
+          "source": "NHS Jobs",
+          "county": "Oxfordshire",
+          "town": "Oxford",
+          "employer": "Oxford University Hospitals NHS Foundation Trust",
+          "specialty": "Theatres"
+        },
+        {
+          "title": "Ambulance Care Assistant 1 - Swansea",
+          "url": "https://www.healthjobsuk.com/job/UK/Denbighshire/Various_stations_Swansea_Bay_Area/Welsh_Ambulance_Service_University_NHS_Trust/Ambulance/Ambulance-v8480943",
+          "source": "NHS Jobs",
+          "county": "Denbighshire",
+          "town": "Various stations Swansea Bay Area",
+          "employer": "Welsh Ambulance Service University NHS Trust",
+          "specialty": "Ambulance"
+        },
+        {
+          "title": "Higher Biomedical Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/Cardiff/Swansea/Public_Health_Wales_NHS_Trust/MicrobiologyVirology/MicrobiologyVirology-v8488568",
+          "source": "NHS Jobs",
+          "county": "Cardiff",
+          "town": "Swansea",
+          "employer": "Public Health Wales NHS Trust",
+          "specialty": "MicrobiologyVirology"
+        },
+        {
+          "title": "Healthcare Assistant",
+          "url": "https://www.healthjobsuk.com/job/UK/London/Portland/Oxleas_NHS_Foundation_Trust/Offender_Healthcare/Offender_Healthcare-v8495213",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "Portland",
+          "employer": "Oxleas NHS Foundation Trust",
+          "specialty": "Offender Healthcare"
+        },
+        {
+          "title": "Healthcare Assistant - Female Enhanced Care Unit",
+          "url": "https://www.healthjobsuk.com/job/UK/East_Yorkshire/Hull/Humber_Teaching_NHS_Foundation_Trust/Band_HCA/Band_HCA-v8496489",
+          "source": "NHS Jobs",
+          "county": "East Yorkshire",
+          "town": "Hull",
+          "employer": "Humber Teaching NHS Foundation Trust",
+          "specialty": "Band HCA"
         },
         {
           "title": "Maternity Support Worker",
@@ -424,24 +568,6 @@
           "town": "Hull East Riding",
           "employer": "Humber Teaching NHS Foundation Trust",
           "specialty": "Mental Health Services"
-        },
-        {
-          "title": "Recovery Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/London/Wallington/South_West_London_St_Georges_Mental_Health_NHS_Trust/Integrated_Recovery_Hub/Integrated_Recovery_Hub-v8501818",
-          "source": "NHS Jobs",
-          "county": "London",
-          "town": "Wallington",
-          "employer": "South West London St Georges Mental Health NHS Trust",
-          "specialty": "Integrated Recovery Hub"
-        },
-        {
-          "title": "Health Care Assistant",
-          "url": "https://www.healthjobsuk.com/job/UK/Essex/Chelmsford/Mid_South_Essex_NHS_Foundation_Trust/Plastics/Plastics-v8501936",
-          "source": "NHS Jobs",
-          "county": "Essex",
-          "town": "Chelmsford",
-          "employer": "Mid South Essex NHS Foundation Trust",
-          "specialty": "Plastics"
         },
         {
           "title": "Care Support Worker - People Flexi-Bank",
@@ -498,238 +624,112 @@
           "specialty": "Learning Disabilities Health Care Assistants"
         },
         {
+          "title": "Healthcare Assistant - Grange Ward",
+          "url": "https://www.healthjobsuk.com/job/UK/London/Uxbridge/The_Hillingdon_Hospitals_NHS_Foundation_Trust/Gastroenterology/Gastroenterology-v8502973",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "Uxbridge",
+          "employer": "The Hillingdon Hospitals NHS Foundation Trust",
+          "specialty": "Gastroenterology"
+        },
+        {
+          "title": "Healthcare Assistant - Bevan ward",
+          "url": "https://www.healthjobsuk.com/job/UK/London/Uxbridge/The_Hillingdon_Hospitals_NHS_Foundation_Trust/Endocrine_Haematology/Endocrine_Haematology-v8502992",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "Uxbridge",
+          "employer": "The Hillingdon Hospitals NHS Foundation Trust",
+          "specialty": "Endocrine Haematology"
+        },
+        {
           "title": "Healthcare Assistant",
-          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/Blackpool/Blackpool_Teaching_Hospitals_NHS_Foundation_Trust/Healthcare_Assistant/Healthcare_Assistant-v8499910",
+          "url": "https://www.healthjobsuk.com/job/UK/Hertfordshire/Colchester_Essex/Hertfordshire_Partnership_NHS_Foundation_Trust/Learning_Disabilities/Learning_Disabilities-v8503286",
+          "source": "NHS Jobs",
+          "county": "Hertfordshire",
+          "town": "Colchester Essex",
+          "employer": "Hertfordshire Partnership NHS Foundation Trust",
+          "specialty": "Learning Disabilities"
+        },
+        {
+          "title": "Healthcare Support Worker (Band 2)",
+          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/Keighley/Airedale_NHS_Foundation_Trust/All_areas/All_areas-v8503301",
+          "source": "NHS Jobs",
+          "county": "West Yorkshire",
+          "town": "Keighley",
+          "employer": "Airedale NHS Foundation Trust",
+          "specialty": "All areas"
+        },
+        {
+          "title": "Paediatric ED Health Care Assistant",
+          "url": "https://www.healthjobsuk.com/job/UK/London/Croydon/Croydon_Health_Services_NHS_Trust/Paediatric_ED_Band_Health_Care_Assistant/Paediatric_ED_Band_Health_Care_Assistant-v8503472",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "Croydon",
+          "employer": "Croydon Health Services NHS Trust",
+          "specialty": "Paediatric ED Band Health Care Assistant"
+        },
+        {
+          "title": "Recovery Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/London/Tolworth/South_West_London_St_Georges_Mental_Health_NHS_Trust/Integrated_Recovery_Hub/Integrated_Recovery_Hub-v8503691",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "Tolworth",
+          "employer": "South West London St Georges Mental Health NHS Trust",
+          "specialty": "Integrated Recovery Hub"
+        },
+        {
+          "title": "Peer Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/Staffordshire/StokeonTrent/North_Staffordshire_Combined_Healthcare_NHS_Trust/Peer_Support_Worker/Peer_Support_Worker-v8503700",
+          "source": "NHS Jobs",
+          "county": "Staffordshire",
+          "town": "StokeonTrent",
+          "employer": "North Staffordshire Combined Healthcare NHS Trust",
+          "specialty": "Peer Support Worker"
+        },
+        {
+          "title": "Senior Health Care Assistant - Dermatology",
+          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Ormskirk/Mersey_West_Lancashire_Teaching_Hospitals_NHS_Trust/Dermatology/Dermatology-v8503774",
+          "source": "NHS Jobs",
+          "county": "Merseyside",
+          "town": "Ormskirk",
+          "employer": "Mersey West Lancashire Teaching Hospitals NHS Trust",
+          "specialty": "Dermatology"
+        },
+        {
+          "title": "RRIC Community Healthcare Assistant Practitioner",
+          "url": "https://www.healthjobsuk.com/job/UK/Buckinghamshire/Marlow/Buckinghamshire_Healthcare_NHS_Trust/Community/Community-v8503971",
+          "source": "NHS Jobs",
+          "county": "Buckinghamshire",
+          "town": "Marlow",
+          "employer": "Buckinghamshire Healthcare NHS Trust",
+          "specialty": "Community"
+        },
+        {
+          "title": "Health Care Support Worker",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Central_London_Community_Healthcare_NHS_Trust/HEALTH_CARE_SUPPORT_WORKER/HEALTH_CARE_SUPPORT_WORKER-v8504139",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Central London Community Healthcare NHS Trust",
+          "specialty": "HEALTH CARE SUPPORT WORKER"
+        },
+        {
+          "title": "Band 3 Healthcare Assistant - Recruitment Information Webinar",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/University_College_London_Hospitals_NHS_Foundation_Trust/Various_Departments/Various_Departments-v8504240",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "University College London Hospitals NHS Foundation Trust",
+          "specialty": "Various Departments"
+        },
+        {
+          "title": "Bank Healthcare Assistant",
+          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/Blackpool/Blackpool_Teaching_Hospitals_NHS_Foundation_Trust/Bank/Bank-v8504245",
           "source": "NHS Jobs",
           "county": "Lancashire",
           "town": "Blackpool",
           "employer": "Blackpool Teaching Hospitals NHS Foundation Trust",
-          "specialty": "Healthcare Assistant"
-        },
-        {
-          "title": "Advanced Biomedical Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/London/Epsom/St_Georges_University_Hospitals_NHS_Foundation_Trust/Clinical_Blood_Sciences/Clinical_Blood_Sciences-v8437293",
-          "source": "NHS Jobs",
-          "county": "London",
-          "town": "Epsom",
-          "employer": "St Georges University Hospitals NHS Foundation Trust",
-          "specialty": "Clinical Blood Sciences"
-        },
-        {
-          "title": "Senior Health Care Assistant - Renal Home Therapy Service",
-          "url": "https://www.healthjobsuk.com/job/UK/Lancashire/Kendal/Lancashire_Teaching_Hospitals_NHS_Foundation_Trust/Renal/Renal-v8292572",
-          "source": "NHS Jobs",
-          "county": "Lancashire",
-          "town": "Kendal",
-          "employer": "Lancashire Teaching Hospitals NHS Foundation Trust",
-          "specialty": "Renal"
-        },
-        {
-          "title": "Healthcare Assistant - CAMHS",
-          "url": "https://www.healthjobsuk.com/job/UK/London/Edgware/North_London_NHS_Foundation_Trust/CAMHS/CAMHS-v8371579",
-          "source": "NHS Jobs",
-          "county": "London",
-          "town": "Edgware",
-          "employer": "North London NHS Foundation Trust",
-          "specialty": "CAMHS"
-        },
-        {
-          "title": "Maternity Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/Devon/Torquay/Torbay_South_Devon_NHS_Foundation_Trust/Midwifery/Midwifery-v8419353",
-          "source": "NHS Jobs",
-          "county": "Devon",
-          "town": "Torquay",
-          "employer": "Torbay South Devon NHS Foundation Trust",
-          "specialty": "Midwifery"
-        },
-        {
-          "title": "Health Care Assistant - Oak ward",
-          "url": "https://www.healthjobsuk.com/job/UK/Hertfordshire/Radlett/Hertfordshire_Partnership_NHS_Foundation_Trust/Health_Care_Assistant/Health_Care_Assistant-v8419928",
-          "source": "NHS Jobs",
-          "county": "Hertfordshire",
-          "town": "Radlett",
-          "employer": "Hertfordshire Partnership NHS Foundation Trust",
-          "specialty": "Health Care Assistant"
-        },
-        {
-          "title": "Health Care Assistant - Robin Ward",
-          "url": "https://www.healthjobsuk.com/job/UK/Hertfordshire/Radlett/Hertfordshire_Partnership_NHS_Foundation_Trust/Acute_Inpatient/Acute_Inpatient-v8443825",
-          "source": "NHS Jobs",
-          "county": "Hertfordshire",
-          "town": "Radlett",
-          "employer": "Hertfordshire Partnership NHS Foundation Trust",
-          "specialty": "Acute Inpatient"
-        },
-        {
-          "title": "Urology Cancer Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/Herefordshire/Hereford/Wye_Valley_NHS_Trust/sur/sur-v8450954",
-          "source": "NHS Jobs",
-          "county": "Herefordshire",
-          "town": "Hereford",
-          "employer": "Wye Valley NHS Trust",
-          "specialty": "sur"
-        },
-        {
-          "title": "Health Care Assistant",
-          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Upton/Wirral_University_Teaching_Hospital_NHS_Foundation_Trust/Health_Care_Assistant/Health_Care_Assistant-v8452659",
-          "source": "NHS Jobs",
-          "county": "Merseyside",
-          "town": "Upton",
-          "employer": "Wirral University Teaching Hospital NHS Foundation Trust",
-          "specialty": "Health Care Assistant"
-        },
-        {
-          "title": "Radiology Care Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/Oxfordshire/OXFORD/Oxford_University_Hospitals_NHS_Foundation_Trust/Care_support_worker_Radiology/Care_support_worker_Radiology-v8455757",
-          "source": "NHS Jobs",
-          "county": "Oxfordshire",
-          "town": "OXFORD",
-          "employer": "Oxford University Hospitals NHS Foundation Trust",
-          "specialty": "Care support worker Radiology"
-        },
-        {
-          "title": "Clinical Support Worker *internal*",
-          "url": "https://www.healthjobsuk.com/job/UK/Cumbria/Whitehaven/North_Cumbria_Integrated_Care_NHS_Foundation_Trust/CIC_Dermatology/CIC_Dermatology-v8459395",
-          "source": "NHS Jobs",
-          "county": "Cumbria",
-          "town": "Whitehaven",
-          "employer": "North Cumbria Integrated Care NHS Foundation Trust",
-          "specialty": "CIC Dermatology"
-        },
-        {
-          "title": "Health Care Support Worker - Lugg",
-          "url": "https://www.healthjobsuk.com/job/UK/Herefordshire/Hereford/Wye_Valley_NHS_Trust/Medical_Division/Medical_Division-v8477288",
-          "source": "NHS Jobs",
-          "county": "Herefordshire",
-          "town": "Hereford",
-          "employer": "Wye Valley NHS Trust",
-          "specialty": "Medical Division"
-        },
-        {
-          "title": "Ambulance Care Assistant (ACA) 1 - (CTM)",
-          "url": "https://www.healthjobsuk.com/job/UK/Denbighshire/Various_stations_across_CTM/Welsh_Ambulance_Service_University_NHS_Trust/Ambulance/Ambulance-v8477963",
-          "source": "NHS Jobs",
-          "county": "Denbighshire",
-          "town": "Various stations across CTM",
-          "employer": "Welsh Ambulance Service University NHS Trust",
-          "specialty": "Ambulance"
-        },
-        {
-          "title": "(**) Healthcare Assistant - Theatres",
-          "url": "https://www.healthjobsuk.com/job/UK/Essex/Chelmsford/Mid_South_Essex_NHS_Foundation_Trust/Orthopaedic_Theatres/Orthopaedic_Theatres-v8478123",
-          "source": "NHS Jobs",
-          "county": "Essex",
-          "town": "Chelmsford",
-          "employer": "Mid South Essex NHS Foundation Trust",
-          "specialty": "Orthopaedic Theatres"
-        },
-        {
-          "title": "Microbiology Support Worker - Warrington Hospital",
-          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Warrington/Mersey_West_Lancashire_Teaching_Hospitals_NHS_Trust/Microbiology/Microbiology-v8479768",
-          "source": "NHS Jobs",
-          "county": "Merseyside",
-          "town": "Warrington",
-          "employer": "Mersey West Lancashire Teaching Hospitals NHS Trust",
-          "specialty": "Microbiology"
-        },
-        {
-          "title": "Ambulance Care Assistant 1 - Hywel Dda Health Board Area",
-          "url": "https://www.healthjobsuk.com/job/UK/Denbighshire/Various_stations_Hywel_Dda_Area/Welsh_Ambulance_Service_University_NHS_Trust/Ambulance/Ambulance-v8479872",
-          "source": "NHS Jobs",
-          "county": "Denbighshire",
-          "town": "Various stations Hywel Dda Area",
-          "employer": "Welsh Ambulance Service University NHS Trust",
-          "specialty": "Ambulance"
-        },
-        {
-          "title": "(**) Healthcare Assistant - Lister Ward/Discharge Lounge",
-          "url": "https://www.healthjobsuk.com/job/UK/Essex/Chelmsford/Mid_South_Essex_NHS_Foundation_Trust/Elderly_Care/Elderly_Care-v8483265",
-          "source": "NHS Jobs",
-          "county": "Essex",
-          "town": "Chelmsford",
-          "employer": "Mid South Essex NHS Foundation Trust",
-          "specialty": "Elderly Care"
-        },
-        {
-          "title": "Health Care Support Worker (Braintree)",
-          "url": "https://www.healthjobsuk.com/job/UK/Essex/Braintree/Provide_CIC/Community_Nursing/Community_Nursing-v8494448",
-          "source": "NHS Jobs",
-          "county": "Essex",
-          "town": "Braintree",
-          "employer": "Provide CIC",
-          "specialty": "Community Nursing"
-        },
-        {
-          "title": "Community Health Care Assistant (Cockermouth) *Internal*",
-          "url": "https://www.healthjobsuk.com/job/UK/Cumbria/Cockermouth/North_Cumbria_Integrated_Care_NHS_Foundation_Trust/Cockermouth_Maryport_ICC/Cockermouth_Maryport_ICC-v8497336",
-          "source": "NHS Jobs",
-          "county": "Cumbria",
-          "town": "Cockermouth",
-          "employer": "North Cumbria Integrated Care NHS Foundation Trust",
-          "specialty": "Cockermouth Maryport ICC"
-        },
-        {
-          "title": "Peer Support Worker with CMHS",
-          "url": "https://www.healthjobsuk.com/job/UK/Staffordshire/Market_Drayton/Midlands_Partnership_University_NHS_Foundation_Trust/Peer_Support_Lived_Experience/Peer_Support_Lived_Experience-v8498195",
-          "source": "NHS Jobs",
-          "county": "Staffordshire",
-          "town": "Market Drayton",
-          "employer": "Midlands Partnership University NHS Foundation Trust",
-          "specialty": "Peer Support Lived Experience"
-        },
-        {
-          "title": "Senior Community Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/Cheshire/Chester/Countess_Chester_Hospital_NHS_Foundation_Trust/ICP_Therapies/ICP_Therapies-v8499055",
-          "source": "NHS Jobs",
-          "county": "Cheshire",
-          "town": "Chester",
-          "employer": "Countess Chester Hospital NHS Foundation Trust",
-          "specialty": "ICP Therapies"
-        },
-        {
-          "title": "Community Support Worker - End of Life Care N&amp;E",
-          "url": "https://www.healthjobsuk.com/job/UK/Cornwall/To_be_confirmed/Cornwall_Partnership_NHS_Foundation_Trust/Support_Worker/Support_Worker-v8499913",
-          "source": "NHS Jobs",
-          "county": "Cornwall",
-          "town": "To be confirmed",
-          "employer": "Cornwall Partnership NHS Foundation Trust",
-          "specialty": "Support Worker"
-        },
-        {
-          "title": "Female Support Worker York Outreach",
-          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/York/St_Annes_Community_Services/Adult_Social_Care/Adult_Social_Care-v8500147",
-          "source": "NHS Jobs",
-          "county": "West Yorkshire",
-          "town": "York",
-          "employer": "St Annes Community Services",
-          "specialty": "Adult Social Care"
-        },
-        {
-          "title": "Substance Misuse Healthcare Support Worker - HMP Styal",
-          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/Wilmslow/Spectrum_Community_Health_CIC/Prison_Substance_Misuse/Prison_Substance_Misuse-v8500163",
-          "source": "NHS Jobs",
-          "county": "West Yorkshire",
-          "town": "Wilmslow",
-          "employer": "Spectrum Community Health CIC",
-          "specialty": "Prison Substance Misuse"
-        },
-        {
-          "title": "Senior Health Care Support Worker",
-          "url": "https://www.healthjobsuk.com/job/UK/Lincolnshire/Lincoln/Lincolnshire_Partnership_NHS_Foundation_Trust/Castle_Ward/Castle_Ward-v8500758",
-          "source": "NHS Jobs",
-          "county": "Lincolnshire",
-          "town": "Lincoln",
-          "employer": "Lincolnshire Partnership NHS Foundation Trust",
-          "specialty": "Castle Ward"
-        },
-        {
-          "title": "Community Support Worker - Falls Response",
-          "url": "https://www.healthjobsuk.com/job/UK/Herefordshire/Hereford/Wye_Valley_NHS_Trust/Integrated_Services_Directorate/Integrated_Services_Directorate-v8500987",
-          "source": "NHS Jobs",
-          "county": "Herefordshire",
-          "town": "Hereford",
-          "employer": "Wye Valley NHS Trust",
-          "specialty": "Integrated Services Directorate"
+          "specialty": "Bank"
         }
       ]
     },
@@ -738,6 +738,42 @@
       "label": "Leadership &amp; management",
       "items": [
         {
+          "title": "Clinical Lead Psychologist",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London/Central_North_West_London_NHS_Foundation_Trust/Clinical_Health_Psychology_Gender_Affirming_Surgery/Clinical_Health_Psychology_Gender_Affirming_Surgery-v8250476",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London",
+          "employer": "Central North West London NHS Foundation Trust",
+          "specialty": "Clinical Health Psychology Gender Affirming Surgery"
+        },
+        {
+          "title": "Clinical Lead",
+          "url": "https://www.healthjobsuk.com/job/UK/Tyne_Wear/Newcastle_Upon_Tyne/North_East_North_Cumbria_Integrated_Care_Board/Clinical_Lead/Clinical_Lead-v8438411",
+          "source": "NHS Jobs",
+          "county": "Tyne Wear",
+          "town": "Newcastle Upon Tyne",
+          "employer": "North East North Cumbria Integrated Care Board",
+          "specialty": "Clinical Lead"
+        },
+        {
+          "title": "Paediatric Clinical Lead Occupational Therapy",
+          "url": "https://www.healthjobsuk.com/job/UK/East_Yorkshire/Hull/Hull_University_Teaching_Hospitals_NHS_Trust/Paediatric_Occupational_Therapy/Paediatric_Occupational_Therapy-v8485033",
+          "source": "NHS Jobs",
+          "county": "East Yorkshire",
+          "town": "Hull",
+          "employer": "Hull University Teaching Hospitals NHS Trust",
+          "specialty": "Paediatric Occupational Therapy"
+        },
+        {
+          "title": "Senior Clinical Lead (RMN)",
+          "url": "https://www.healthjobsuk.com/job/UK/Surrey/Leatherhead/Surrey_Borders_Partnership_NHS_Foundation_Trust/Childrens/Childrens-v8504059",
+          "source": "NHS Jobs",
+          "county": "Surrey",
+          "town": "Leatherhead",
+          "employer": "Surrey Borders Partnership NHS Foundation Trust",
+          "specialty": "Childrens"
+        },
+        {
           "title": "Clinical Lead Therapist",
           "url": "https://www.healthjobsuk.com/job/UK/East_Yorkshire/Hull/Hull_University_Teaching_Hospitals_NHS_Trust/Physiotherapy/Physiotherapy-v8478855",
           "source": "NHS Jobs",
@@ -745,15 +781,6 @@
           "town": "Hull",
           "employer": "Hull University Teaching Hospitals NHS Trust",
           "specialty": "Physiotherapy"
-        },
-        {
-          "title": "Children&#039;s Occupational Therapist Experts at Hand Clinical Lead",
-          "url": "https://www.healthjobsuk.com/job/UK/Kent/Bromley/Bromley_Healthcare/Occupational_Therapy/Occupational_Therapy-v8501162",
-          "source": "NHS Jobs",
-          "county": "Kent",
-          "town": "Bromley",
-          "employer": "Bromley Healthcare",
-          "specialty": "Occupational Therapy"
         },
         {
           "title": "Clinical Lead –LTC Preventative Commissioning including OPIP",
@@ -900,15 +927,6 @@
           "specialty": "Learning Disabilities"
         },
         {
-          "title": "Clinical Lead - Onyx Ward",
-          "url": "https://www.healthjobsuk.com/job/UK/Warwickshire/Marston_Green/Coventry_Warwickshire_Partnership_NHS_Trust/Learning_Disability_Autism/Learning_Disability_Autism-v8473244",
-          "source": "NHS Jobs",
-          "county": "Warwickshire",
-          "town": "Marston Green",
-          "employer": "Coventry Warwickshire Partnership NHS Trust",
-          "specialty": "Learning Disability Autism"
-        },
-        {
           "title": "Clinical Lead – Community Dental Service",
           "url": "https://www.healthjobsuk.com/job/UK/Cumbria/Cleator_Moor_Cumbria/North_Cumbria_Integrated_Care_NHS_Foundation_Trust/Dental/Dental-v8470779",
           "source": "NHS Jobs",
@@ -961,6 +979,110 @@
           "town": "London",
           "employer": "East London NHS Foundation Trust",
           "specialty": "Pharmacy"
+        },
+        {
+          "title": "Clinical Service Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6004388972?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "St Barnabas Hospice",
+          "town": "Greetwell",
+          "county": "Lincolnshire"
+        },
+        {
+          "title": "Unit Manager Clinical",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6004104590?se=zMz85C_48RGIhOg3dYSEEA&utm_medium=api&utm_source=85fd3d77&v=93C8FCC98FAFC18006B3B9ADDA24ED9817B385D3",
+          "source": "Adzuna",
+          "employer": "Care UK",
+          "town": "Larbert",
+          "county": "Falkirk County"
+        },
+        {
+          "title": "Adult Clinical Lead",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6004056440?se=zMz85C_48RGIhOg3dYSEEA&utm_medium=api&utm_source=85fd3d77&v=A289CD261E9757E4977AD1897FF7E96989A01353",
+          "source": "Adzuna",
+          "employer": "Leaders In Care Recruitment Ltd",
+          "town": "UK",
+          "county": ""
+        },
+        {
+          "title": "Clinical Deputy Manager",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6003976505?se=zMz85C_48RGIhOg3dYSEEA&utm_medium=api&utm_source=85fd3d77&v=C0B5EE4DC17E1582AE821A208835B7E7F3F4F92A",
+          "source": "Adzuna",
+          "employer": "Career Makers",
+          "town": "Somerleyton",
+          "county": "Suffolk"
+        },
+        {
+          "title": "Assistant Dental Practice Manager",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6003897144?se=Ek5n5S_48RGZ-NEqdcbBeg&utm_medium=api&utm_source=85fd3d77&v=CE4D51235C03FF83574C15D294A2952836B89E32",
+          "source": "Adzuna",
+          "employer": "MBR Dental",
+          "town": "Pillaton",
+          "county": "Cornwall"
+        },
+        {
+          "title": "Clinical Deputy Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6003526318?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Aria Care",
+          "town": "Whippingham",
+          "county": "Isle Of Wight"
+        },
+        {
+          "title": "Theatre Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6003345643?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Affidea UK",
+          "town": "Wimbledon",
+          "county": "South West London"
+        },
+        {
+          "title": "Deputy Clinical Manager",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6002860816?se=Bpq95S_48RGoxJz9hCnq6w&utm_medium=api&utm_source=85fd3d77&v=16C3014EEF9B43084B9DED02E3B0124AE782B3C0",
+          "source": "Adzuna",
+          "employer": "Innov8staffing",
+          "town": "Headingley",
+          "county": "West Yorkshire"
+        },
+        {
+          "title": "Clinical Team Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6002752157?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Leeds and York Partnership NHS Foundation Trust",
+          "town": "UK",
+          "county": ""
+        },
+        {
+          "title": "Clinical Deputy Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6002751606?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Bupa",
+          "town": "UK",
+          "county": ""
+        },
+        {
+          "title": "Deputy Manager",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6004143611?se=4ulA5i_48RGoxJz9hCnq6w&utm_medium=api&utm_source=85fd3d77&v=32E0857B2A086ABF6FAF2073EA9603C669DBC92E",
+          "source": "Adzuna",
+          "employer": "Agincare Group",
+          "town": "Charlton Kings",
+          "county": "Gloucestershire"
+        },
+        {
+          "title": "Support Manager – Brain Injury & Neurological Conditions",
+          "url": "https://www.adzuna.co.uk/jobs/land/ad/6003834560?se=RoCv5i_48RG6D96C5TkZQA&utm_medium=api&utm_source=85fd3d77&v=456CB0423DE1670298D56D632732D76FB9859F14",
+          "source": "Adzuna",
+          "employer": "Domus Recruitment",
+          "town": "North West London",
+          "county": "North West London"
+        },
+        {
+          "title": "Deputy Manager – Children's Residential Home",
+          "url": "https://www.adzuna.co.uk/jobs/details/6003551828?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Spero Recruitment",
+          "town": "Grantham",
+          "county": "Lincolnshire"
         }
       ]
     }
