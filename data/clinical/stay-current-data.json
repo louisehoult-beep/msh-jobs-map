@@ -1,13 +1,141 @@
 {
-  "refreshed": "2026-12-15",
+  "refreshed": "2026-12-16",
   "items": [
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/icbs-urged-to-involve-community-nursing-in-30m-funding-for-flu-hit-hospitals/",
+      "title": "ICBs urged to involve community nursing in £30m funding for flu hit hospitals",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-16",
+      "date": "16 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/community-pharmacies-to-offer-catch-up-vaccinations-to-young-people/",
+      "title": "Community pharmacies to offer catch-up vaccinations to young people",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-16",
+      "date": "16 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/charity-offers-free-financial-coaching-for-nursing-staff/",
+      "title": "Charity offers free financial coaching for nursing staff",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-16",
+      "date": "16 Dec"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/",
+      "title": "NHS calls ‘last orders’ for drug prescriptions ahead of Christmas",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-12-16",
+      "date": "16 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/uk-eu-sps-agreement-targeted-consultation-on-food-and-feed-law",
+      "title": "UK-EU SPS Agreement: targeted consultation on food and feed law",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-12-16",
+      "date": "16 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/flu-hit-hospitals-to-get-30-million-boost",
+      "title": "Flu hit hospitals to get £30 million boost",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-12-16",
+      "date": "16 Dec"
+    },
+    {
+      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-proposes-stronger-standards-on-anti-racism-patient-safety-and-ai-use-in-draft-new-code/",
+      "title": "NMC proposes stronger standards on anti-racism, patient safety and AI use in draft new Code",
+      "src": "nmc",
+      "label": "NMC",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
     {
       "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-anti-racism-principles-inspire-action-across-universities-and-health-and-care-six-months-on/",
       "title": "NMC anti-racism principles inspire action across universities and health and care six months on",
       "src": "nmc",
       "label": "NMC",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.rcn.org.uk/news-and-events/news/uk-pay-consultations-open-in-england-and-wales-151226",
+      "title": "It’s time to vote: pay offer consultations open in England and Wales",
+      "src": "rcn",
+      "label": "RCN",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/rcn-asks-nurses-in-england-and-wales-to-vote-on-agenda-for-change-pay-proposals/",
+      "title": "RCN asks nurses in England and Wales to vote on Agenda for Change pay proposals",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/campaign-for-nurse-provision-at-specialist-school-in-wales-takes-step-forward/",
+      "title": "Campaign for nurse provision at specialist school in Wales takes step forward",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/casey-commission-interim-report-care-englands-response-analysis-and-media-coverage/",
+      "title": "Casey Commission Interim Report – Care England’s Response, Analysis and Media Coverage",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/adult-social-care-should-be-something-we-all-understand-value-and-can-be-proud-of-care-england-response-to-casey-commissions-interim-report/",
+      "title": "Adult social care should be something we all understand, value and can be proud of – Care England Response to Casey Commission’s interim Report",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/falling-council-overspends-must-not-mask-the-financial-pressures-facing-adult-social-care/",
+      "title": "Falling council overspends must not mask the financial pressures facing adult social care",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.scie.org.uk/news/scie-and-tlap-respond-to-casey-commissions-interim-report/",
+      "title": "SCIE and TLAP respond to Casey Commission’s interim report",
+      "src": "scie",
+      "label": "SCIE",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.scie.org.uk/news/scie-responds-to-adass-2026-autumn-survey/",
+      "title": "SCIE responds to ADASS 2026 Autumn Survey",
+      "src": "scie",
+      "label": "SCIE",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/funding-for-projects-designed-to-tackle-addiction",
+      "title": "Funding for projects designed to tackle addiction",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-12-15",
+      "date": "15 Dec"
     },
     {
       "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-welcomes-maternity-and-neonatal-taskforce-action-plan/",
@@ -146,6 +274,22 @@
       "date": "11 Dec"
     },
     {
+      "url": "https://www.nursingtimes.net/policies-and-guidance/victory-as-visa-protections-granted-for-nursing-support-workers-11-12-2026/",
+      "title": "‘Victory’ as visa protections granted for nursing support workers",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-11",
+      "date": "11 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/community-nursing/wales-latest-to-announce-care-closer-to-home-ambitions-11-12-2026/",
+      "title": "Wales latest to announce care closer to home ambitions",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-11",
+      "date": "11 Dec"
+    },
+    {
       "url": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
       "title": "More clinical trials in the UK to help tackle conditions like obesity and diabetes",
       "src": "dhsc",
@@ -218,14 +362,6 @@
       "date": "10 Dec"
     },
     {
-      "url": "https://www.gov.uk/government/news/70-million-to-boost-safety-and-care-for-women-and-babies",
-      "title": "£70 million to boost safety and care for women and babies",
-      "src": "dhsc",
-      "label": "DHSC",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
       "url": "https://www.rcn.org.uk/news-and-events/news/uk-welsh-government-publishes-final-nhs-pay-reform-offer-091226",
       "title": "Welsh government publishes final NHS pay reform offer",
       "src": "rcn",
@@ -238,22 +374,6 @@
       "title": "UKHSA cold-health alerts winter 2026/27",
       "src": "ukhsa",
       "label": "UKHSA",
-      "iso": "2026-12-09",
-      "date": "09 Dec"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/sussex-review-sets-out-terms-of-reference-for-investigation",
-      "title": "Sussex review sets out terms of reference for investigation",
-      "src": "dhsc",
-      "label": "DHSC",
-      "iso": "2026-12-09",
-      "date": "09 Dec"
-    },
-    {
-      "url": "https://www.gov.uk/government/speeches/minister-frith-speech-at-antimicrobial-resistance-conference",
-      "title": "Building lasting health security",
-      "src": "dhsc",
-      "label": "DHSC",
       "iso": "2026-12-09",
       "date": "09 Dec"
     },
@@ -370,14 +490,6 @@
       "date": "03 Dec"
     },
     {
-      "url": "https://www.careengland.org.uk/wcs-care/",
-      "title": "WCS Care",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
       "url": "https://www.gov.uk/government/news/record-number-of-hepatitis-b-diagnoses-in-2025",
       "title": "Record number of hepatitis B diagnoses in 2025",
       "src": "ukhsa",
@@ -398,22 +510,6 @@
       "title": "Cataract lens choice could mean fewer patients needing further treatment",
       "src": "nice",
       "label": "NICE",
-      "iso": "2026-12-01",
-      "date": "01 Dec"
-    },
-    {
-      "url": "https://www.england.nhs.uk/2026/12/nhs-aes-screen-20-million-blood-tests-to-uncover-thousands-of-hidden-hiv-and-hepatitis-cases/",
-      "title": "NHS A&Es screen 20 million blood tests to uncover thousands of ‘hidden’ HIV and hepatitis cases",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-12-01",
-      "date": "01 Dec"
-    },
-    {
-      "url": "https://www.careengland.org.uk/members/care-agenda-december-2026-january-2027/",
-      "title": "Care Agenda – December 2026 January 2027",
-      "src": "careeng",
-      "label": "Care England",
       "iso": "2026-12-01",
       "date": "01 Dec"
     },
@@ -440,22 +536,6 @@
       "label": "UKHSA",
       "iso": "2026-12-01",
       "date": "01 Dec"
-    },
-    {
-      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-responds-to-cqc-maternity-survey-results-2026/",
-      "title": "NMC responds to CQC maternity survey results 2026",
-      "src": "nmc",
-      "label": "NMC",
-      "iso": "2026-11-30",
-      "date": "30 Nov"
-    },
-    {
-      "url": "https://www.careengland.org.uk/fairlie-healthcare-group-2/",
-      "title": "Fairlie Healthcare Group",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-11-30",
-      "date": "30 Nov"
     },
     {
       "url": "https://rcm.org.uk/media-releases/2026/11/staff-providing-improved-maternity-experience-for-women-but-spread-too-thinly/",
@@ -618,22 +698,6 @@
       "date": "12 Nov"
     },
     {
-      "url": "https://www.scie.org.uk/news/scie-responds-to-new-report-on-governance-in-social-care/",
-      "title": "SCIE responds to new report on governance in social care",
-      "src": "scie",
-      "label": "SCIE",
-      "iso": "2026-11-11",
-      "date": "11 Nov"
-    },
-    {
-      "url": "https://www.scie.org.uk/news/scie-responds-to-new-report-on-injustice-faced-by-self-funders/",
-      "title": "SCIE responds to new report on injustice faced by self-funders",
-      "src": "scie",
-      "label": "SCIE",
-      "iso": "2026-11-10",
-      "date": "10 Nov"
-    },
-    {
       "url": "https://socialcare.wales/news-stories/review-of-safeguarding-resources",
       "title": "Review of safeguarding resources through a trauma- and ACE-informed lens",
       "src": "scw",
@@ -718,6 +782,14 @@
       "title": "Blog Let’s think about flex Enabling managerial mindsets towards decent, agile approaches to flexible work arrangements.",
       "src": "nhsemp",
       "label": "NHS Employers",
+      "iso": null,
+      "date": ""
+    },
+    {
+      "url": "https://www.ihpn.org.uk/blog/nhs-payment-scheme",
+      "title": "Blog The 2027/28 NHS Payment Scheme and Standard Contract Consultation: What to expect – and what we hope to see 15/12/2026 Ahead of the 2027/28 NHS Payment Scheme and Standard Contract consultation, IHPN looks at what updated NHS prices could mean for independent providers delivering NHS-funded care. We also explain why the Standard Contract should reinforce the rules that protect patient choice and help commissioners make full use of available capacity. Read more",
+      "src": "ihpn",
+      "label": "IHPN",
       "iso": null,
       "date": ""
     },
