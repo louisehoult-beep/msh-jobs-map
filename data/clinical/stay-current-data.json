@@ -1,29 +1,165 @@
 {
-  "refreshed": "2026-12-16",
+  "refreshed": "2026-12-21",
   "items": [
     {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/icbs-urged-to-involve-community-nursing-in-30m-funding-for-flu-hit-hospitals/",
-      "title": "ICBs urged to involve community nursing in £30m funding for flu hit hospitals",
+      "url": "https://www.nursinginpractice.com/clinical/respiratory/asthma-drug-recall-upgraded-amid-five-safety-reports-including-two-fatalities/",
+      "title": "Asthma drug recall upgraded amid five safety reports including two fatalities",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-12-16",
-      "date": "16 Dec"
+      "iso": "2026-12-21",
+      "date": "21 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/community-pharmacies-to-offer-catch-up-vaccinations-to-young-people/",
-      "title": "Community pharmacies to offer catch-up vaccinations to young people",
+      "url": "https://www.nursinginpractice.com/latest-news/rcn-president-praises-practice-nurses-after-college-secures-gp-contract-breakthrough/",
+      "title": "RCN president praises practice nurses after college secures GP contract breakthrough",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-12-16",
-      "date": "16 Dec"
+      "iso": "2026-12-21",
+      "date": "21 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/latest-news/charity-offers-free-financial-coaching-for-nursing-staff/",
-      "title": "Charity offers free financial coaching for nursing staff",
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/deprivation-is-a-key-driver-of-low-vaccine-uptake-among-ethnic-minorities-expert-says/",
+      "title": "Deprivation is a key driver of low vaccine uptake among ethnic minorities, expert says",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-12-16",
-      "date": "16 Dec"
+      "iso": "2026-12-21",
+      "date": "21 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/nurse-challenges-prime-minister-over-pay-and-warns-profession-deserves-better/",
+      "title": "Nurse challenges Prime Minister over pay and warns profession ‘deserves better’",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-21",
+      "date": "21 Dec"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/",
+      "title": "Christmas ice rink advice after sharp rise in over 60s skating injuries",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-12-19",
+      "date": "19 Dec"
+    },
+    {
+      "url": "https://www.rcn.org.uk/news-and-events/news/uk-rcn-secures-historic-role-in-consulting-on-gp-contracts-181226",
+      "title": "RCN secures historic role in consulting on GP contracts",
+      "src": "rcn",
+      "label": "RCN",
+      "iso": "2026-12-18",
+      "date": "18 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/kickstart-your-2027-learning-with-nursing-in-practice-virtual-respiratory-and-public-health/",
+      "title": "Kickstart your 2027 learning with Nursing in Practice Virtual: Respiratory and Public Health",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-18",
+      "date": "18 Dec"
+    },
+    {
+      "url": "https://www.nice.org.uk/news/articles/ai-could-help-nhs-pathologists-detect-more-prostate-cancers",
+      "title": "AI could help NHS pathologists detect more prostate cancers",
+      "src": "nice",
+      "label": "NICE",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.nice.org.uk/news/articles/nice-recommends-first-medicine-for-serious-form-of-fatty-liver-disease",
+      "title": "Tens of thousands could benefit from first medicine for serious form of fatty liver disease",
+      "src": "nice",
+      "label": "NICE",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://socialcare.wales/news-stories/new-report-provides-most-complete-picture-yet-of-the-social-care-workforce",
+      "title": "New report provides most complete picture yet of the make-up of the social care workforce",
+      "src": "scw",
+      "label": "Social Care Wales",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/",
+      "title": "‘No time for public to be complacent on flu’ warns top doctor",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/",
+      "title": "Celebrities back NHS campaign as 1 in 3 admit to avoidable A&E visit",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/strategic-priorities/",
+      "title": "Strategic Priorities",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/hope-for-br/",
+      "title": "Hope for Britain – Press Release",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/elizabeth-finn-homes-wins-two-major-national-awards/",
+      "title": "Elizabeth Finn Homes wins two major national awards",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/hope-for-britain/",
+      "title": "Hope for Britain",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.careengland.org.uk/adult-social-care-priorities-for-2027-28/",
+      "title": "Adult Social Care Priorities for 2027/28",
+      "src": "careeng",
+      "label": "Care England",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "title": "Latest weekly winter virus surveillance data",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/2027-rate-published-as-government-saves-from-off-patent-medicines",
+      "title": "2027 rate published as government saves from off-patent medicines",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
+      "title": "Young people urged to get free MenB jab as deadline extended",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-12-17",
+      "date": "17 Dec"
     },
     {
       "url": "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/",
@@ -43,7 +179,7 @@
     },
     {
       "url": "https://www.gov.uk/government/news/flu-hit-hospitals-to-get-30-million-boost",
-      "title": "Flu hit hospitals to get £30 million boost",
+      "title": "Flu-hit hospitals to get £30 million boost",
       "src": "dhsc",
       "label": "DHSC",
       "iso": "2026-12-16",
@@ -70,46 +206,6 @@
       "title": "It’s time to vote: pay offer consultations open in England and Wales",
       "src": "rcn",
       "label": "RCN",
-      "iso": "2026-12-15",
-      "date": "15 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/rcn-asks-nurses-in-england-and-wales-to-vote-on-agenda-for-change-pay-proposals/",
-      "title": "RCN asks nurses in England and Wales to vote on Agenda for Change pay proposals",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-15",
-      "date": "15 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/campaign-for-nurse-provision-at-specialist-school-in-wales-takes-step-forward/",
-      "title": "Campaign for nurse provision at specialist school in Wales takes step forward",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-15",
-      "date": "15 Dec"
-    },
-    {
-      "url": "https://www.careengland.org.uk/casey-commission-interim-report-care-englands-response-analysis-and-media-coverage/",
-      "title": "Casey Commission Interim Report – Care England’s Response, Analysis and Media Coverage",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-12-15",
-      "date": "15 Dec"
-    },
-    {
-      "url": "https://www.careengland.org.uk/adult-social-care-should-be-something-we-all-understand-value-and-can-be-proud-of-care-england-response-to-casey-commissions-interim-report/",
-      "title": "Adult social care should be something we all understand, value and can be proud of – Care England Response to Casey Commission’s interim Report",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-12-15",
-      "date": "15 Dec"
-    },
-    {
-      "url": "https://www.careengland.org.uk/falling-council-overspends-must-not-mask-the-financial-pressures-facing-adult-social-care/",
-      "title": "Falling council overspends must not mask the financial pressures facing adult social care",
-      "src": "careeng",
-      "label": "Care England",
       "iso": "2026-12-15",
       "date": "15 Dec"
     },
@@ -210,46 +306,6 @@
       "date": "14 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/latest-news/rcn-chief-criticises-limited-scope-of-agenda-for-change-pay-offer/",
-      "title": "RCN chief criticises limited scope of Agenda for Change pay offer",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/respiratory/respiratory-medicine-recalled-over-active-ingredient-release-concerns/",
-      "title": "Respiratory medicine recalled over active ingredient release concerns",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/professional/policy/government-extends-visa-renewal-arrangements-for-nursing-support-staff/",
-      "title": "Government extends visa renewal arrangements for nursing support staff",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/trust-acts-after-patient-death-following-missed-district-nurse-referral/",
-      "title": "Trust acts after patient death following missed district nurse referral",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/cancer/nhs-rolls-out-genomic-blood-test-for-cancers-of-unknown-origin/",
-      "title": "NHS rolls out genomic blood test for cancers of unknown origin",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
       "url": "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/",
       "title": "NHS drive to get surgery patients home up to 2 days earlier",
       "src": "nhse",
@@ -290,14 +346,6 @@
       "date": "11 Dec"
     },
     {
-      "url": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
-      "title": "More clinical trials in the UK to help tackle conditions like obesity and diabetes",
-      "src": "dhsc",
-      "label": "DHSC",
-      "iso": "2026-12-11",
-      "date": "11 Dec"
-    },
-    {
       "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-statement-in-response-to-the-somerset-coroners-judgment-on-the-death-of-amelia-morten-scott/",
       "title": "NMC statement in response to the Somerset Coroner’s judgment on the death of Amelia Morten-Scott in October 2023",
       "src": "nmc",
@@ -322,42 +370,10 @@
       "date": "10 Dec"
     },
     {
-      "url": "https://www.england.nhs.uk/2026/12/huge-flu-jump-heaps-pressure-on-nhs/",
-      "title": "Huge flu jump heaps pressure on NHS",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.careengland.org.uk/thurlaston-meadows-care-home-ltd/",
-      "title": "Thurlaston Meadows Care Home Ltd",
-      "src": "careeng",
-      "label": "Care England",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
       "url": "https://rcm.org.uk/media-releases/2026/12/maternity-action-plan-marks-important-first-step-towards-wider-reform-says-rcm/",
       "title": "Maternity action plan marks important first step towards wider reform, says RCM",
       "src": "rcm",
       "label": "RCM",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-      "title": "Latest weekly winter virus surveillance data",
-      "src": "ukhsa",
-      "label": "UKHSA",
-      "iso": "2026-12-10",
-      "date": "10 Dec"
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/letter-to-the-chair-of-the-advisory-committee-on-resource-allocation",
-      "title": "Letter to the chair of the Advisory Committee on Resource Allocation",
-      "src": "dhsc",
-      "label": "DHSC",
       "iso": "2026-12-10",
       "date": "10 Dec"
     },
@@ -382,30 +398,6 @@
       "title": "England pay talks: government releases final reform offer to NHS staff",
       "src": "rcn",
       "label": "RCN",
-      "iso": "2026-12-08",
-      "date": "08 Dec"
-    },
-    {
-      "url": "https://www.rcn.org.uk/news-and-events/news/uk-climate-crisis-is-a-health-crisis-warns-rcn-report-081226",
-      "title": "Climate crisis is a health crisis, RCN report warns",
-      "src": "rcn",
-      "label": "RCN",
-      "iso": "2026-12-08",
-      "date": "08 Dec"
-    },
-    {
-      "url": "https://www.england.nhs.uk/2026/12/pioneering-nhs-scheme-to-help-develop-new-treatment-for-bowel-cancer-patients/",
-      "title": "Pioneering NHS scheme to help develop new treatment for bowel cancer patients",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-12-08",
-      "date": "08 Dec"
-    },
-    {
-      "url": "https://www.careengland.org.uk/care-that-matters-recognising-the-true-value-of-specialist-social-care/",
-      "title": "Care that Matters: Recognising the true value of specialist social care",
-      "src": "careeng",
-      "label": "Care England",
       "iso": "2026-12-08",
       "date": "08 Dec"
     },
@@ -450,14 +442,6 @@
       "date": "04 Dec"
     },
     {
-      "url": "https://www.nice.org.uk/news/articles/nice-recommends-first-medicine-for-serious-form-of-fatty-liver-disease",
-      "title": "Tens of thousands could benefit from first medicine for serious form of fatty liver disease",
-      "src": "nice",
-      "label": "NICE",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
       "url": "https://www.nice.org.uk/news/articles/health-and-care-teams-should-create-safe-opportunities-for-people-to-talk-about-domestic-abuse",
       "title": "Health and care teams should create safe opportunities for people to talk about domestic abuse",
       "src": "nice",
@@ -478,14 +462,6 @@
       "title": "We want your views ahead of our joint Section 5 inspection in the Vale of Glamorgan Care Inspectorate Wales, alongside Estyn and His Majesty's Inspectorate of Constabulary and Fire & Rescue Services (HMICFRS) are asking people, practitioners and those in a position of trust in the Vale of Glamorgan to share their views ahead of our inspection in February 2027",
       "src": "ciw",
       "label": "CIW",
-      "iso": "2026-12-03",
-      "date": "03 Dec"
-    },
-    {
-      "url": "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/",
-      "title": "Early flu surge sees record cases as NHS urges people to get vaccinated",
-      "src": "nhse",
-      "label": "NHS England",
       "iso": "2026-12-03",
       "date": "03 Dec"
     },
@@ -544,14 +520,6 @@
       "label": "RCM",
       "iso": "2026-11-26",
       "date": "26 Nov"
-    },
-    {
-      "url": "https://www.rcn.org.uk/news-and-events/news/uk-bring-your-voice-join-an-edi-member-network-251126",
-      "title": "Bring your voice: join an EDI member network",
-      "src": "rcn",
-      "label": "RCN",
-      "iso": "2026-11-25",
-      "date": "25 Nov"
     },
     {
       "url": "https://www.nice.org.uk/news/articles/nice-and-launch-pioneering-partnership-with-manchester-university-nhs-foundation-trust-to-help-shape-the-future-of-evidence-based-care",
@@ -658,14 +626,6 @@
       "date": "18 Nov"
     },
     {
-      "url": "https://www.nice.org.uk/news/articles/less-invasive-capsule-sponge-tests-could-help-detect-oesophageal-cancer-earlier",
-      "title": "Less invasive capsule sponge tests could help detect oesophageal cancer earlier",
-      "src": "nice",
-      "label": "NICE",
-      "iso": "2026-11-17",
-      "date": "17 Nov"
-    },
-    {
       "url": "https://socialcare.wales/news-stories/thank-you-personal-assistants",
       "title": "Thank you, Personal Assistants",
       "src": "scw",
@@ -722,30 +682,6 @@
       "date": "09 Nov"
     },
     {
-      "url": "https://www.lgo.org.uk/information-centre/news/2026/nov/york-council-left-disabled-boy-without-the-support-to-communicate-for-more-than-a-year/",
-      "title": "York council left disabled boy without the support to communicate for more than a year",
-      "src": "mail",
-      "label": "Sector news",
-      "iso": "2026-11-05",
-      "date": "05 Nov"
-    },
-    {
-      "url": "https://www.nursingtimes.net/policies-and-guidance/report-icb-job-losses-cost-500m-while-risking-expertise-and-morale-04-11-2026/",
-      "title": "ICB job losses cost £500m while risking expertise and staff morale",
-      "src": "mail",
-      "label": "Sector news",
-      "iso": "2026-11-04",
-      "date": "04 Nov"
-    },
-    {
-      "url": "https://socialcare.wales/news-stories/exciting-opportunity-to-transform-your-organisations-culture",
-      "title": "Exciting opportunity to transform your organisation’s culture",
-      "src": "scw",
-      "label": "Social Care Wales",
-      "iso": "2026-11-03",
-      "date": "03 Nov"
-    },
-    {
       "url": "https://www.rqia.org.uk/chief-executive-recruitment",
       "title": "Chief Executive Recruitment – Lead the Future of Health and Social Care Regulation and Improvement in Northern Ireland",
       "src": "rqia",
@@ -760,6 +696,14 @@
       "label": "RQIA",
       "iso": "2026-09-15",
       "date": "15 Sep"
+    },
+    {
+      "url": "https://www.nhsemployers.org/articles/time-rethink-who-owns-workforce-planning",
+      "title": "Blog Time to rethink who owns workforce planning This blog by Bronwen Hall of Skills for Health explores how workforce planning shouldn't just be left to people teams.",
+      "src": "nhsemp",
+      "label": "NHS Employers",
+      "iso": null,
+      "date": ""
     },
     {
       "url": "https://www.nhsemployers.org/articles/asbestos-nhs-buildings-what-nhs-staff-need-know",
@@ -778,10 +722,10 @@
       "date": ""
     },
     {
-      "url": "https://www.nhsemployers.org/articles/lets-think-about-flex",
-      "title": "Blog Let’s think about flex Enabling managerial mindsets towards decent, agile approaches to flexible work arrangements.",
-      "src": "nhsemp",
-      "label": "NHS Employers",
+      "url": "https://www.ihpn.org.uk/blog/reflections-on-2026",
+      "title": "Blog Reflections on 2026 17/12/2026 Despite a tough year for independent healthcare, IHPN looks ahead to 2027 with optimism. This year-end reflection highlights IHPN’s work to champion patient choice and strengthen patient safety, and explores how independent providers can help tackle NHS waiting lists and support neighbourhood healthcare. Read more",
+      "src": "ihpn",
+      "label": "IHPN",
       "iso": null,
       "date": ""
     },
@@ -812,14 +756,6 @@
     {
       "url": "https://www.ihpn.org.uk/blog/choice-is-the-missing-ingredient-in-the-nhss-community-care-soup",
       "title": "Blog Choice is the Missing Ingredient in the NHS’s Community Care “Soup” 15/10/2026 The NHS’s ambition to shift care into the community will only succeed if the right conditions are in place. This blog explores how national pricing, activity-based funding and greater patient choice can help unlock existing capacity, reduce waiting times and make care closer to home a reality. Read more",
-      "src": "ihpn",
-      "label": "IHPN",
-      "iso": null,
-      "date": ""
-    },
-    {
-      "url": "https://www.ihpn.org.uk/blog/fonagy-review-and-what-it-means",
-      "title": "Blog Driving consistency in ADHD, autism and mental health care: What does Professor Fonagy’s review propose? 12/10/2026 IHPN welcomes Professor Peter Fonagy’s review into ADHD, autism and mental health, including its call for consistent quality standards, stronger oversight and better data across all providers. We explore what the recommendations mean for independent healthcare, and why harnessing high-quality provider capacity will be essential to improving access and reducing waiting times. Read more",
       "src": "ihpn",
       "label": "IHPN",
       "iso": null,
