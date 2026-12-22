@@ -1,33 +1,73 @@
 {
-  "refreshed": "2026-12-21",
+  "refreshed": "2026-12-22",
   "items": [
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/nurses-issue-christmas-wish-list-appeal-for-hospice-equipment/",
+      "title": "Nurses issue Christmas wish list appeal for hospice equipment",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-22",
+      "date": "22 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/dermatology-and-wound-care/mhra-approves-botulinum-toxin-type-e-product-for-frown-lines/",
+      "title": "MHRA approves botulinum toxin type E product for frown lines",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-22",
+      "date": "22 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/nurses-must-receive-greater-protection-and-support-in-2027-says-icn-president/",
+      "title": "Nurses must receive greater protection and support in 2027, says ICN president",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-22",
+      "date": "22 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/plea-for-nurses-and-pregnant-women-to-have-flu-jab/",
+      "title": "Plea for nurses and pregnant women to have flu jab",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-22",
+      "date": "22 Dec"
+    },
+    {
+      "url": "https://rcm.org.uk/media-releases/2026/12/leading-royal-colleges-are-urging-pregnant-women-to-get-their-flu-vaccination-as-soon-as-possible-to-protect-themselves-and-their-babies/",
+      "title": "Leading Royal Colleges urge pregnant women to get their flu vaccination",
+      "src": "rcm",
+      "label": "RCM",
+      "iso": "2026-12-22",
+      "date": "22 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels",
+      "title": "Life-saving overdose medicine to be available at homeless hostels",
+      "src": "dhsc",
+      "label": "DHSC",
+      "iso": "2026-12-22",
+      "date": "22 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/workforce/filipino-nurses-are-increasingly-influencing-how-services-are-designed-delivered-researched-led-and-governed-21-12-2026/",
+      "title": "‘Filipino nurses are increasingly influencing how services are designed, delivered, researched, led and governed’",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-21",
+      "date": "21 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/assessment-skills/recognising-and-managing-hyperglycaemia-in-people-with-diabetes-21-12-2026/",
+      "title": "Recognising and managing hyperglycaemia in people with diabetes",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-21",
+      "date": "21 Dec"
+    },
     {
       "url": "https://www.nursinginpractice.com/clinical/respiratory/asthma-drug-recall-upgraded-amid-five-safety-reports-including-two-fatalities/",
       "title": "Asthma drug recall upgraded amid five safety reports including two fatalities",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-21",
-      "date": "21 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/rcn-president-praises-practice-nurses-after-college-secures-gp-contract-breakthrough/",
-      "title": "RCN president praises practice nurses after college secures GP contract breakthrough",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-21",
-      "date": "21 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/deprivation-is-a-key-driver-of-low-vaccine-uptake-among-ethnic-minorities-expert-says/",
-      "title": "Deprivation is a key driver of low vaccine uptake among ethnic minorities, expert says",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-21",
-      "date": "21 Dec"
-    },
-    {
-      "url": "https://www.nursinginpractice.com/latest-news/nurse-challenges-prime-minister-over-pay-and-warns-profession-deserves-better/",
-      "title": "Nurse challenges Prime Minister over pay and warns profession ‘deserves better’",
       "src": "nip",
       "label": "Nursing in Practice",
       "iso": "2026-12-21",
@@ -50,10 +90,26 @@
       "date": "18 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/kickstart-your-2027-learning-with-nursing-in-practice-virtual-respiratory-and-public-health/",
-      "title": "Kickstart your 2027 learning with Nursing in Practice Virtual: Respiratory and Public Health",
-      "src": "nip",
-      "label": "Nursing in Practice",
+      "url": "https://www.nursingtimes.net/students/transitioning-between-two-different-worlds-can-be-one-of-the-hardest-parts-of-nurse-training-18-12-2026/",
+      "title": "‘Transitioning between two different worlds can be one of the hardest parts of nurse training’",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-18",
+      "date": "18 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/leadership/cnos-thank-profession-after-another-very-difficult-year-18-12-2026/",
+      "title": "CNOs thank profession after another ‘very difficult’ year",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-18",
+      "date": "18 Dec"
+    },
+    {
+      "url": "https://www.nursingtimes.net/opinion/final-panel-decision-what-should-happen-to-a-nurse-who-created-a-false-gp-appointment-for-a-friend-18-12-2026/",
+      "title": "Final panel decision: What should happen to a nurse who created a false GP appointment for a friend?",
+      "src": "nt",
+      "label": "Nursing Times",
       "iso": "2026-12-18",
       "date": "18 Dec"
     },
@@ -226,14 +282,6 @@
       "date": "15 Dec"
     },
     {
-      "url": "https://www.gov.uk/government/news/funding-for-projects-designed-to-tackle-addiction",
-      "title": "Funding for projects designed to tackle addiction",
-      "src": "dhsc",
-      "label": "DHSC",
-      "iso": "2026-12-15",
-      "date": "15 Dec"
-    },
-    {
       "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-welcomes-maternity-and-neonatal-taskforce-action-plan/",
       "title": "NMC welcomes Maternity and Neonatal Taskforce action plan",
       "src": "nmc",
@@ -266,46 +314,6 @@
       "date": "14 Dec"
     },
     {
-      "url": "https://www.nursingtimes.net/nurse-wellbeing/charity-launches-coaching-service-to-aid-nurses-on-money-matters-14-12-2026/",
-      "title": "Charity launches ‘coaching service’ to aid nurses on money matters",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/emergency-and-critical-care/new-play-weaves-together-stories-of-icu-nurses-during-pandemic-14-12-2026/",
-      "title": "New play weaves together stories of ICU nurses during pandemic",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/education-and-training/as-nurses-we-take-pride-in-finding-ways-to-make-things-work-14-12-2026/",
-      "title": "‘As nurses, we take pride in finding ways to make things work’",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/professional-regulation/as-we-build-a-new-nmc-weve-been-clear-that-we-are-an-anti-racist-organisation-14-12-2026/",
-      "title": "‘As we build a new NMC, we’ve been clear that we are an anti-racist organisation’",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/emergency-and-critical-care/ae-sister-who-helped-bring-us-trauma-training-to-uk-retires-14-12-2026/",
-      "title": "A&E sister who helped bring US trauma training to UK retires",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-14",
-      "date": "14 Dec"
-    },
-    {
       "url": "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/",
       "title": "NHS drive to get surgery patients home up to 2 days earlier",
       "src": "nhse",
@@ -326,22 +334,6 @@
       "title": "Chair of Healthwatch England and CQC non-executive director stands down",
       "src": "cqc",
       "label": "CQC",
-      "iso": "2026-12-11",
-      "date": "11 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/policies-and-guidance/victory-as-visa-protections-granted-for-nursing-support-workers-11-12-2026/",
-      "title": "‘Victory’ as visa protections granted for nursing support workers",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-11",
-      "date": "11 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/community-nursing/wales-latest-to-announce-care-closer-to-home-ambitions-11-12-2026/",
-      "title": "Wales latest to announce care closer to home ambitions",
-      "src": "nt",
-      "label": "Nursing Times",
       "iso": "2026-12-11",
       "date": "11 Dec"
     },
@@ -590,14 +582,6 @@
       "title": "Issue 15: Protecting people during activities",
       "src": "mail",
       "label": "Sector news",
-      "iso": "2026-11-19",
-      "date": "19 Nov"
-    },
-    {
-      "url": "https://rcm.org.uk/media-releases/2026/11/a-deepening-crisis-unemployed-graduate-midwives-in-wales-set-to-rise/",
-      "title": "‘A deepening crisis’: Unemployed graduate midwives in Wales set to rise",
-      "src": "rcm",
-      "label": "RCM",
       "iso": "2026-11-19",
       "date": "19 Nov"
     },
