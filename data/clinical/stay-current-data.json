@@ -1,37 +1,77 @@
 {
-  "refreshed": "2026-12-22",
+  "refreshed": "2026-12-28",
   "items": [
     {
-      "url": "https://www.nursinginpractice.com/latest-news/nurses-issue-christmas-wish-list-appeal-for-hospice-equipment/",
-      "title": "Nurses issue Christmas wish list appeal for hospice equipment",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-22",
-      "date": "22 Dec"
+      "url": "https://www.england.nhs.uk/2026/12/nhs-gears-up-to-send-more-patients-home-for-christmas/",
+      "title": "NHS gears up to send more patients home for Christmas",
+      "src": "nhse",
+      "label": "NHS England",
+      "iso": "2026-12-24",
+      "date": "24 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/dermatology-and-wound-care/mhra-approves-botulinum-toxin-type-e-product-for-frown-lines/",
-      "title": "MHRA approves botulinum toxin type E product for frown lines",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-22",
-      "date": "22 Dec"
+      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "title": "Latest weekly winter virus surveillance data",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-12-24",
+      "date": "24 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/latest-news/nurses-must-receive-greater-protection-and-support-in-2027-says-icn-president/",
-      "title": "Nurses must receive greater protection and support in 2027, says ICN president",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-22",
-      "date": "22 Dec"
+      "url": "https://www.nursingtimes.net/hospital-nursing/if-we-still-had-more-beds-no-one-would-be-cared-for-in-a-corridor-23-12-2026/",
+      "title": "‘If we still had more beds, no one would be cared for in a corridor’",
+      "src": "nt",
+      "label": "Nursing Times",
+      "iso": "2026-12-23",
+      "date": "23 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/vaccination-and-infection/plea-for-nurses-and-pregnant-women-to-have-flu-jab/",
-      "title": "Plea for nurses and pregnant women to have flu jab",
+      "url": "https://www.nursinginpractice.com/latest-news/practice-nurses-in-wales-to-receive-3-5-pay-rise-under-2026-27-contract-agreement/",
+      "title": "Practice nurses in Wales to receive 3.5% pay rise under 2026/27 contract agreement",
       "src": "nip",
       "label": "Nursing in Practice",
-      "iso": "2026-12-22",
-      "date": "22 Dec"
+      "iso": "2026-12-23",
+      "date": "23 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/analysis/practice-nurse-pay/practice-nurse-pay-what-happened-in-2026/",
+      "title": "Practice nurse pay: What happened in 2026?",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-23",
+      "date": "23 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/analysis/a-year-in-review-what-did-2026-bring-for-nurses/",
+      "title": "A year in review: What did 2026 bring for nurses?",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-23",
+      "date": "23 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/latest-news/patient-record-snooping-targeted-in-proposed-nhs-contract-changes-for-2027-28/",
+      "title": "Patient record snooping targeted in proposed NHS contract changes for 2027/28",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-23",
+      "date": "23 Dec"
+    },
+    {
+      "url": "https://www.nursinginpractice.com/analysis/interviews/clear-vision-needed-for-how-nursing-uses-and-develops-technology/",
+      "title": "‘Clear vision’ needed for how nursing uses and develops technology",
+      "src": "nip",
+      "label": "Nursing in Practice",
+      "iso": "2026-12-23",
+      "date": "23 Dec"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/meningococcal-b-menb-time-limited-vaccination-offer-letter",
+      "title": "Meningococcal B (MenB) time-limited vaccination offer letter",
+      "src": "ukhsa",
+      "label": "UKHSA",
+      "iso": "2026-12-23",
+      "date": "23 Dec"
     },
     {
       "url": "https://rcm.org.uk/media-releases/2026/12/leading-royal-colleges-are-urging-pregnant-women-to-get-their-flu-vaccination-as-soon-as-possible-to-protect-themselves-and-their-babies/",
@@ -66,14 +106,6 @@
       "date": "21 Dec"
     },
     {
-      "url": "https://www.nursinginpractice.com/clinical/respiratory/asthma-drug-recall-upgraded-amid-five-safety-reports-including-two-fatalities/",
-      "title": "Asthma drug recall upgraded amid five safety reports including two fatalities",
-      "src": "nip",
-      "label": "Nursing in Practice",
-      "iso": "2026-12-21",
-      "date": "21 Dec"
-    },
-    {
       "url": "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/",
       "title": "Christmas ice rink advice after sharp rise in over 60s skating injuries",
       "src": "nhse",
@@ -100,14 +132,6 @@
     {
       "url": "https://www.nursingtimes.net/leadership/cnos-thank-profession-after-another-very-difficult-year-18-12-2026/",
       "title": "CNOs thank profession after another ‘very difficult’ year",
-      "src": "nt",
-      "label": "Nursing Times",
-      "iso": "2026-12-18",
-      "date": "18 Dec"
-    },
-    {
-      "url": "https://www.nursingtimes.net/opinion/final-panel-decision-what-should-happen-to-a-nurse-who-created-a-false-gp-appointment-for-a-friend-18-12-2026/",
-      "title": "Final panel decision: What should happen to a nurse who created a false GP appointment for a friend?",
       "src": "nt",
       "label": "Nursing Times",
       "iso": "2026-12-18",
@@ -190,14 +214,6 @@
       "title": "Adult Social Care Priorities for 2027/28",
       "src": "careeng",
       "label": "Care England",
-      "iso": "2026-12-17",
-      "date": "17 Dec"
-    },
-    {
-      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-      "title": "Latest weekly winter virus surveillance data",
-      "src": "ukhsa",
-      "label": "UKHSA",
       "iso": "2026-12-17",
       "date": "17 Dec"
     },
@@ -312,14 +328,6 @@
       "label": "CIW",
       "iso": "2026-12-14",
       "date": "14 Dec"
-    },
-    {
-      "url": "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/",
-      "title": "NHS drive to get surgery patients home up to 2 days earlier",
-      "src": "nhse",
-      "label": "NHS England",
-      "iso": "2026-12-12",
-      "date": "12 Dec"
     },
     {
       "url": "https://www.cqc.org.uk/news/our-new-business-plan-2026-2028",
@@ -498,14 +506,6 @@
       "date": "01 Dec"
     },
     {
-      "url": "https://www.gov.uk/government/news/cluster-of-meningitis-cases-in-south-east-london",
-      "title": "Cluster of meningitis cases in South East London",
-      "src": "ukhsa",
-      "label": "UKHSA",
-      "iso": "2026-12-01",
-      "date": "01 Dec"
-    },
-    {
       "url": "https://rcm.org.uk/media-releases/2026/11/staff-providing-improved-maternity-experience-for-women-but-spread-too-thinly/",
       "title": "Staff providing improved maternity experience for women, but spread too thinly",
       "src": "rcm",
@@ -646,14 +646,6 @@
       "title": "Review of safeguarding resources through a trauma- and ACE-informed lens",
       "src": "scw",
       "label": "Social Care Wales",
-      "iso": "2026-11-09",
-      "date": "09 Nov"
-    },
-    {
-      "url": "https://www.nursingtimes.net/social-care/pioneering-icb-scheme-enables-care-home-nurses-to-vaccinate-residents-09-11-2026/",
-      "title": "Unique scheme enables care home nurses to vaccinate residents",
-      "src": "mail",
-      "label": "Sector news",
       "iso": "2026-11-09",
       "date": "09 Nov"
     },
