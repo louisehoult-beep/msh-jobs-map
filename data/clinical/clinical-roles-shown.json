@@ -24,15 +24,6 @@
           "specialty": "Anticoagulant Service"
         },
         {
-          "title": "Registered Nurse",
-          "url": "https://www.healthjobsuk.com/job/UK/Derbyshire/Burton_on_Trent/University_Hospitals_Derby_Burton_NHS_Foundation_Trust/Respiratory/Respiratory-v8469649",
-          "source": "NHS Jobs",
-          "county": "Derbyshire",
-          "town": "Burton on Trent",
-          "employer": "University Hospitals Derby Burton NHS Foundation Trust",
-          "specialty": "Respiratory"
-        },
-        {
           "title": "Band 5 Staff Nurse Recovery",
           "url": "https://www.healthjobsuk.com/job/UK/London/London/St_Georges_University_Hospitals_NHS_Foundation_Trust/St_JAMES_LANESBOROUGH_PAUL_CALVERT_RECOVERY/St_JAMES_LANESBOROUGH_PAUL_CALVERT_RECOVERY-v8474087",
           "source": "NHS Jobs",
@@ -148,15 +139,6 @@
           "town": "Winchester",
           "employer": "Hampshire Hospitals NHS Foundation Trust",
           "specialty": "Dental Nurse"
-        },
-        {
-          "title": "Nursing Assistant - INRU",
-          "url": "https://www.healthjobsuk.com/job/UK/Manchester/Moorside_Road_Urmston/Manchester_University_NHS_Foundation_Trust/Intermediate_Neuro_Rehabilitation_Unit/Intermediate_Neuro_Rehabilitation_Unit-v8429878",
-          "source": "NHS Jobs",
-          "county": "Manchester",
-          "town": "Moorside Road Urmston",
-          "employer": "Manchester University NHS Foundation Trust",
-          "specialty": "Intermediate Neuro Rehabilitation Unit"
         },
         {
           "title": "Sister/Charge Nurse - Acute Medical Unit",
@@ -348,15 +330,6 @@
           "specialty": "Midwifery"
         },
         {
-          "title": "Community Nurse Twilight &amp; Night Service",
-          "url": "https://www.healthjobsuk.com/job/UK/London/Morden/Central_London_Community_Healthcare_NHS_Trust/Community_Nursing/Community_Nursing-v8505426",
-          "source": "NHS Jobs",
-          "county": "London",
-          "town": "Morden",
-          "employer": "Central London Community Healthcare NHS Trust",
-          "specialty": "Community Nursing"
-        },
-        {
           "title": "District Nurse - Community Specialist Practitioner",
           "url": "https://www.healthjobsuk.com/job/UK/Manchester/Manchester/Manchester_University_NHS_Foundation_Trust/District_nursing/District_nursing-v8505453",
           "source": "NHS Jobs",
@@ -364,6 +337,33 @@
           "town": "Manchester",
           "employer": "Manchester University NHS Foundation Trust",
           "specialty": "District nursing"
+        },
+        {
+          "title": "Specialist Nurse for Children Looked After",
+          "url": "https://www.healthjobsuk.com/job/UK/London/London_Borough_Camden/Central_North_West_London_NHS_Foundation_Trust/Nursing/Nursing-v8505896",
+          "source": "NHS Jobs",
+          "county": "London",
+          "town": "London Borough Camden",
+          "employer": "Central North West London NHS Foundation Trust",
+          "specialty": "Nursing"
+        },
+        {
+          "title": "Cardiac Rehabilitation Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/West_Yorkshire/Bradford/Bradford_Teaching_Hospitals_NHS_Foundation_Trust/Cardiac_Rehabilitation/Cardiac_Rehabilitation-v8508177",
+          "source": "NHS Jobs",
+          "county": "West Yorkshire",
+          "town": "Bradford",
+          "employer": "Bradford Teaching Hospitals NHS Foundation Trust",
+          "specialty": "Cardiac Rehabilitation"
+        },
+        {
+          "title": "Community Psychiatric Nurse",
+          "url": "https://www.healthjobsuk.com/job/UK/Kent/Canterbury/Kent_Medway_Mental_Health_NHS_Trust/East_Kent_Directorate/East_Kent_Directorate-v8510250",
+          "source": "NHS Jobs",
+          "county": "Kent",
+          "town": "Canterbury",
+          "employer": "Kent Medway Mental Health NHS Trust",
+          "specialty": "East Kent Directorate"
         }
       ]
     },
@@ -397,6 +397,15 @@
           "town": "Broomfield Chelmsford",
           "employer": "Mid South Essex NHS Foundation Trust",
           "specialty": "Breast"
+        },
+        {
+          "title": "Healthcare Assistant - Ward 3 BGH",
+          "url": "https://www.healthjobsuk.com/job/UK/Merseyside/Liverpool/Liverpool_University_Hospitals_NHS_Foundation_Trust/Orthopaedics/Orthopaedics-v8529236",
+          "source": "NHS Jobs",
+          "county": "Merseyside",
+          "town": "Liverpool",
+          "employer": "Liverpool University Hospitals NHS Foundation Trust",
+          "specialty": "Orthopaedics"
         },
         {
           "title": "Apprentice Healthcare Assistant",
@@ -721,15 +730,6 @@
           "town": "Grays",
           "employer": "Mid South Essex NHS Foundation Trust",
           "specialty": "Haematology"
-        },
-        {
-          "title": "Healthcare Assistant",
-          "url": "https://www.healthjobsuk.com/job/UK/Kent/Ashford/Kent_Community_Health_NHS_Foundation_Trust/healthcare_assistant/healthcare_assistant-v8524900",
-          "source": "NHS Jobs",
-          "county": "Kent",
-          "town": "Ashford",
-          "employer": "Kent Community Health NHS Foundation Trust",
-          "specialty": "healthcare assistant"
         }
       ]
     },
@@ -1060,6 +1060,38 @@
           "town": "RedruthBodmin",
           "employer": "Cornwall Partnership NHS Foundation Trust",
           "specialty": "Clinical Lead"
+        },
+        {
+          "title": "Registered Home Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6023598528?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Meallmore",
+          "town": "Dollar",
+          "county": "Clackmannanshire"
+        },
+        {
+          "title": "Head of Operations & Quality SOW",
+          "url": "https://www.adzuna.co.uk/jobs/details/6022908751?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Marie Curie",
+          "town": "UK",
+          "county": ""
+        },
+        {
+          "title": "Home Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6022426961?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Willowbrook Care Home",
+          "town": "Perry Barr",
+          "county": "Birmingham"
+        },
+        {
+          "title": "Practice Manager",
+          "url": "https://www.adzuna.co.uk/jobs/details/6022028199?utm_medium=api&utm_source=85fd3d77",
+          "source": "Adzuna",
+          "employer": "Pets at Home",
+          "town": "UK",
+          "county": ""
         }
       ]
     }
