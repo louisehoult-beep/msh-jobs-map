@@ -307,7 +307,7 @@ def main():
             got = scrape(s)
         except Exception as e:
             print('  %s: FETCH FAILED (%s)' % (s['label'], e))
-            if ' 403' in str(e) or ' 429' in str(e):
+            if ' 403' in str(e) or ' 429' in str(e) or 'timed out' in str(e):
                 blocked.add(s['label'])
             got = []
         if got:
@@ -317,7 +317,7 @@ def main():
             kept = [i for i in prev_items if i.get('src') == s['key']]
             print('  %s: nothing parsed, keeping %d previous item(s)' % (s['label'], len(kept)))
             if s['label'] in blocked:
-                print('::warning::%s blocked this runner (HTTP 403/429); kept previous items.' % s['label'])
+                print('::warning::%s blocked this runner or timed out (HTTP 403/429/timeout); kept previous items.' % s['label'])
             else:
                 failed.append(s['label'])
             collected += kept
@@ -335,7 +335,7 @@ def main():
             got = scrape_rss(s)
         except Exception as e:
             print('  %s: FETCH FAILED (%s)' % (s['label'], e))
-            if ' 403' in str(e) or ' 429' in str(e):
+            if ' 403' in str(e) or ' 429' in str(e) or 'timed out' in str(e):
                 blocked.add(s['label'])
             got = []
         if got:
@@ -345,7 +345,7 @@ def main():
             kept = [i for i in prev_items if i.get('src') == s['key']]
             print('  %s: nothing parsed, keeping %d previous item(s)' % (s['label'], len(kept)))
             if s['label'] in blocked:
-                print('::warning::%s blocked this runner (HTTP 403/429); kept previous items.' % s['label'])
+                print('::warning::%s blocked this runner or timed out (HTTP 403/429/timeout); kept previous items.' % s['label'])
             else:
                 failed.append(s['label'])
             collected += kept
@@ -355,7 +355,7 @@ def main():
             got = scrape_govuk_api(s)
         except Exception as e:
             print('  %s: FETCH FAILED (%s)' % (s['label'], e))
-            if ' 403' in str(e) or ' 429' in str(e):
+            if ' 403' in str(e) or ' 429' in str(e) or 'timed out' in str(e):
                 blocked.add(s['label'])
             got = []
         if got:
@@ -365,7 +365,7 @@ def main():
             kept = [i for i in prev_items if i.get('src') == s['key']]
             print('  %s: nothing parsed, keeping %d previous item(s)' % (s['label'], len(kept)))
             if s['label'] in blocked:
-                print('::warning::%s blocked this runner (HTTP 403/429); kept previous items.' % s['label'])
+                print('::warning::%s blocked this runner or timed out (HTTP 403/429/timeout); kept previous items.' % s['label'])
             else:
                 failed.append(s['label'])
             collected += kept
